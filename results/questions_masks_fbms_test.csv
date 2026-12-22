@@ -1,0 +1,1945 @@
+object,group,system,way,0,1,2,3
+0,camel01,sam21_l,expected overlap,0.683,0.956,0.956,0.956
+1,camel01,sam21_l,expected overlap,0.788,0.949,0.949,0.949
+2,camel01,sam21_l,expected overlap,0.943,0.943,0.943,0.943
+3,cars1,sam21_l,expected overlap,0.979,0.979,0.979,0.979
+4,cars1,sam21_l,expected overlap,0.951,0.951,0.951,0.951
+5,cars1,sam21_l,expected overlap,0.982,0.982,0.982,0.982
+6,cars1,sam21_l,expected overlap,0.986,0.986,0.986,0.986
+7,cars10,sam21_l,expected overlap,0.966,0.966,0.966,0.966
+8,cars10,sam21_l,expected overlap,0.967,0.967,0.967,0.967
+9,cars10,sam21_l,expected overlap,0.953,0.953,0.953,0.953
+10,cars10,sam21_l,expected overlap,0.972,0.972,0.972,0.972
+11,cars10,sam21_l,expected overlap,0.961,0.961,0.961,0.961
+12,cars10,sam21_l,expected overlap,0.982,0.982,0.982,0.982
+13,cars10,sam21_l,expected overlap,0.969,0.969,0.969,0.969
+14,cars4,sam21_l,expected overlap,0.960,0.960,0.960,0.960
+15,cars4,sam21_l,expected overlap,0.970,0.970,0.970,0.970
+16,cars4,sam21_l,expected overlap,0.973,0.973,0.973,0.973
+17,cars4,sam21_l,expected overlap,0.902,0.902,0.902,0.902
+18,cars5,sam21_l,expected overlap,0.949,0.949,0.949,0.949
+19,cars5,sam21_l,expected overlap,0.976,0.976,0.976,0.976
+20,cars5,sam21_l,expected overlap,0.967,0.967,0.967,0.967
+21,cars5,sam21_l,expected overlap,0.979,0.979,0.979,0.979
+22,cars5,sam21_l,expected overlap,0.425,0.575,0.575,0.575
+23,cars5,sam21_l,expected overlap,0.972,0.972,0.972,0.972
+24,cars5,sam21_l,expected overlap,0.980,0.980,0.980,0.980
+25,cars5,sam21_l,expected overlap,0.805,0.824,0.824,0.824
+26,cats01,sam21_l,expected overlap,0.946,0.946,0.946,0.946
+27,cats01,sam21_l,expected overlap,0.930,0.965,0.965,0.965
+28,cats01,sam21_l,expected overlap,0.977,0.977,0.977,0.977
+29,cats03,sam21_l,expected overlap,0.778,0.961,0.961,0.961
+30,cats03,sam21_l,expected overlap,0.942,0.954,0.960,0.960
+31,cats03,sam21_l,expected overlap,0.915,0.915,0.915,0.915
+32,cats03,sam21_l,expected overlap,0.966,0.966,0.966,0.966
+33,cats06,sam21_l,expected overlap,0.935,0.951,0.951,0.951
+34,cats06,sam21_l,expected overlap,0.851,0.919,0.919,0.919
+35,cats06,sam21_l,expected overlap,0.579,0.816,0.816,0.816
+36,cats06,sam21_l,expected overlap,0.853,0.868,0.868,0.868
+37,cats06,sam21_l,expected overlap,0.097,0.364,0.364,0.364
+38,cats06,sam21_l,expected overlap,0.922,0.922,0.922,0.922
+39,dogs01,sam21_l,expected overlap,0.954,0.954,0.954,0.954
+40,dogs01,sam21_l,expected overlap,0.956,0.956,0.956,0.956
+41,dogs01,sam21_l,expected overlap,0.830,0.847,0.847,0.847
+42,dogs02,sam21_l,expected overlap,0.923,0.923,0.923,0.923
+43,dogs02,sam21_l,expected overlap,0.957,0.957,0.957,0.957
+44,dogs02,sam21_l,expected overlap,0.976,0.976,0.976,0.976
+45,farm01,sam21_l,expected overlap,0.974,0.974,0.974,0.974
+46,farm01,sam21_l,expected overlap,0.852,0.852,0.852,0.852
+47,farm01,sam21_l,expected overlap,0.938,0.938,0.938,0.938
+48,farm01,sam21_l,expected overlap,0.510,0.514,0.514,0.514
+49,farm01,sam21_l,expected overlap,0.964,0.964,0.964,0.964
+50,giraffes01,sam21_l,expected overlap,0.861,0.861,0.861,0.861
+51,giraffes01,sam21_l,expected overlap,0.789,0.937,0.937,0.937
+52,giraffes01,sam21_l,expected overlap,0.923,0.947,0.947,0.947
+53,giraffes01,sam21_l,expected overlap,0.946,0.946,0.946,0.946
+54,giraffes01,sam21_l,expected overlap,0.925,0.925,0.925,0.925
+55,giraffes01,sam21_l,expected overlap,0.905,0.905,0.905,0.905
+56,goats01,sam21_l,expected overlap,0.799,0.799,0.799,0.799
+57,goats01,sam21_l,expected overlap,0.887,0.887,0.887,0.887
+58,goats01,sam21_l,expected overlap,0.938,0.938,0.938,0.938
+59,goats01,sam21_l,expected overlap,0.821,0.915,0.915,0.915
+60,goats01,sam21_l,expected overlap,0.918,0.826,0.826,0.826
+61,goats01,sam21_l,expected overlap,0.957,0.956,0.956,0.956
+62,goats01,sam21_l,expected overlap,0.102,0.631,0.631,0.845
+63,goats01,sam21_l,expected overlap,0.932,0.932,0.932,0.932
+64,goats01,sam21_l,expected overlap,0.955,0.952,0.951,0.951
+65,horses02,sam21_l,expected overlap,0.899,0.899,0.899,0.899
+66,horses02,sam21_l,expected overlap,0.908,0.908,0.908,0.908
+67,horses02,sam21_l,expected overlap,0.944,0.944,0.944,0.944
+68,horses02,sam21_l,expected overlap,0.932,0.945,0.945,0.945
+69,horses02,sam21_l,expected overlap,0.888,0.888,0.888,0.888
+70,horses02,sam21_l,expected overlap,0.954,0.954,0.954,0.954
+71,horses04,sam21_l,expected overlap,0.510,0.899,0.899,0.899
+72,horses04,sam21_l,expected overlap,0.951,0.951,0.951,0.951
+73,horses04,sam21_l,expected overlap,0.936,0.936,0.936,0.936
+74,horses04,sam21_l,expected overlap,0.946,0.947,0.947,0.947
+75,horses04,sam21_l,expected overlap,0.939,0.967,0.967,0.967
+76,horses04,sam21_l,expected overlap,0.642,0.927,0.927,0.927
+77,horses04,sam21_l,expected overlap,0.893,0.893,0.893,0.893
+78,horses04,sam21_l,expected overlap,0.913,0.915,0.915,0.915
+79,horses05,sam21_l,expected overlap,0.871,0.871,0.871,0.871
+80,horses05,sam21_l,expected overlap,0.588,0.658,0.658,0.658
+81,horses05,sam21_l,expected overlap,0.825,0.947,0.948,0.948
+82,horses05,sam21_l,expected overlap,0.829,0.829,0.829,0.829
+83,horses05,sam21_l,expected overlap,0.910,0.933,0.910,0.910
+84,horses05,sam21_l,expected overlap,0.825,0.825,0.825,0.825
+85,horses05,sam21_l,expected overlap,0.631,0.677,0.677,0.677
+86,horses05,sam21_l,expected overlap,0.977,0.977,0.977,0.977
+87,horses05,sam21_l,expected overlap,0.769,0.879,0.879,0.879
+88,horses05,sam21_l,expected overlap,0.968,0.947,0.989,0.989
+89,horses05,sam21_l,expected overlap,0.758,0.823,0.823,0.823
+90,horses05,sam21_l,expected overlap,0.692,0.914,0.914,0.914
+91,lion01,sam21_l,expected overlap,0.947,0.969,0.969,0.969
+92,lion01,sam21_l,expected overlap,0.575,0.575,0.575,0.575
+93,lion01,sam21_l,expected overlap,0.804,0.950,0.950,0.950
+94,lion01,sam21_l,expected overlap,0.630,0.735,0.700,0.700
+95,lion01,sam21_l,expected overlap,0.958,0.958,0.958,0.958
+96,lion01,sam21_l,expected overlap,0.500,0.843,0.843,0.843
+97,marple12,sam21_l,expected overlap,0.931,0.931,0.931,0.931
+98,marple12,sam21_l,expected overlap,0.254,0.770,0.770,0.770
+99,marple12,sam21_l,expected overlap,0.882,0.882,0.882,0.882
+100,marple12,sam21_l,expected overlap,0.924,0.924,0.924,0.924
+101,marple12,sam21_l,expected overlap,0.754,0.754,0.754,0.754
+102,marple12,sam21_l,expected overlap,0.777,0.777,0.777,0.777
+103,marple12,sam21_l,expected overlap,0.962,0.962,0.962,0.962
+104,marple12,sam21_l,expected overlap,0.773,0.773,0.773,0.773
+105,marple12,sam21_l,expected overlap,0.794,0.794,0.794,0.794
+106,marple2,sam21_l,expected overlap,0.848,0.848,0.848,0.848
+107,marple2,sam21_l,expected overlap,0.138,0.460,0.460,0.460
+108,marple2,sam21_l,expected overlap,0.754,0.754,0.754,0.754
+109,marple2,sam21_l,expected overlap,0.486,0.486,0.486,0.486
+110,marple2,sam21_l,expected overlap,0.492,0.887,0.887,0.887
+111,marple2,sam21_l,expected overlap,0.037,0.370,0.370,0.370
+112,marple4,sam21_l,expected overlap,0.937,0.937,0.937,0.937
+113,marple4,sam21_l,expected overlap,0.946,0.946,0.946,0.946
+114,marple4,sam21_l,expected overlap,0.958,0.958,0.958,0.958
+115,marple6,sam21_l,expected overlap,0.968,0.968,0.968,0.968
+116,marple6,sam21_l,expected overlap,0.512,0.981,0.981,0.981
+117,marple6,sam21_l,expected overlap,0.953,0.953,0.953,0.953
+118,marple6,sam21_l,expected overlap,0.982,0.982,0.982,0.982
+119,marple6,sam21_l,expected overlap,0.607,0.981,0.981,0.981
+120,marple7,sam21_l,expected overlap,0.648,0.914,0.914,0.914
+121,marple7,sam21_l,expected overlap,0.977,0.977,0.977,0.977
+122,marple7,sam21_l,expected overlap,0.640,0.640,0.640,0.640
+123,marple7,sam21_l,expected overlap,0.877,0.877,0.877,0.877
+124,marple9,sam21_l,expected overlap,0.986,0.986,0.986,0.986
+125,marple9,sam21_l,expected overlap,0.943,0.943,0.943,0.943
+126,marple9,sam21_l,expected overlap,0.639,0.987,0.987,0.987
+127,marple9,sam21_l,expected overlap,0.963,0.963,0.963,0.963
+128,marple9,sam21_l,expected overlap,0.923,0.923,0.923,0.923
+129,marple9,sam21_l,expected overlap,0.987,0.987,0.987,0.987
+130,people03,sam21_l,expected overlap,0.941,0.941,0.941,0.941
+131,people03,sam21_l,expected overlap,0.047,0.047,0.047,0.047
+132,people03,sam21_l,expected overlap,0.966,0.966,0.966,0.966
+133,people03,sam21_l,expected overlap,0.676,0.913,0.913,0.913
+134,people03,sam21_l,expected overlap,0.218,0.561,0.561,0.561
+135,people1,sam21_l,expected overlap,0.432,0.873,0.873,0.873
+136,people1,sam21_l,expected overlap,0.900,0.900,0.900,0.900
+137,people1,sam21_l,expected overlap,0.861,0.861,0.861,0.861
+138,people2,sam21_l,expected overlap,0.914,0.914,0.914,0.914
+139,people2,sam21_l,expected overlap,0.351,0.825,0.929,0.929
+140,people2,sam21_l,expected overlap,0.905,0.905,0.905,0.905
+141,people2,sam21_l,expected overlap,0.685,0.853,0.853,0.853
+142,people2,sam21_l,expected overlap,0.911,0.911,0.911,0.911
+143,rabbits02,sam21_l,expected overlap,0.961,0.961,0.961,0.961
+144,rabbits02,sam21_l,expected overlap,0.297,0.957,0.957,0.957
+145,rabbits02,sam21_l,expected overlap,0.966,0.966,0.966,0.966
+146,rabbits02,sam21_l,expected overlap,0.965,0.965,0.965,0.965
+147,rabbits02,sam21_l,expected overlap,0.967,0.967,0.967,0.967
+148,rabbits03,sam21_l,expected overlap,0.957,0.961,0.961,0.961
+149,rabbits03,sam21_l,expected overlap,0.951,0.964,0.964,0.964
+150,rabbits03,sam21_l,expected overlap,0.966,0.966,0.966,0.966
+151,rabbits03,sam21_l,expected overlap,0.970,0.970,0.972,0.972
+152,rabbits03,sam21_l,expected overlap,0.927,0.806,0.930,0.930
+153,rabbits04,sam21_l,expected overlap,0.960,0.950,0.966,0.966
+154,rabbits04,sam21_l,expected overlap,0.923,0.923,0.923,0.923
+155,rabbits04,sam21_l,expected overlap,0.847,0.847,0.847,0.847
+156,tennis,sam21_l,expected overlap,0.734,0.952,0.952,0.952
+157,tennis,sam21_l,expected overlap,0.939,0.940,0.940,0.940
+158,tennis,sam21_l,expected overlap,0.930,0.930,0.930,0.930
+159,tennis,sam21_l,expected overlap,0.945,0.945,0.945,0.945
+160,tennis,sam21_l,expected overlap,0.372,0.953,0.953,0.953
+161,tennis,sam21_l,expected overlap,0.781,0.781,0.805,0.805
+0,camel01,sam21_l,halving,0.683,0.956,0.956,0.956
+1,camel01,sam21_l,halving,0.788,0.949,0.949,0.949
+2,camel01,sam21_l,halving,0.943,0.943,0.943,0.943
+3,cars1,sam21_l,halving,0.979,0.979,0.979,0.979
+4,cars1,sam21_l,halving,0.951,0.951,0.951,0.951
+5,cars1,sam21_l,halving,0.982,0.982,0.982,0.982
+6,cars1,sam21_l,halving,0.986,0.986,0.986,0.986
+7,cars10,sam21_l,halving,0.966,0.966,0.966,0.966
+8,cars10,sam21_l,halving,0.967,0.967,0.967,0.967
+9,cars10,sam21_l,halving,0.953,0.953,0.953,0.953
+10,cars10,sam21_l,halving,0.972,0.972,0.972,0.972
+11,cars10,sam21_l,halving,0.961,0.961,0.961,0.961
+12,cars10,sam21_l,halving,0.982,0.982,0.982,0.982
+13,cars10,sam21_l,halving,0.969,0.969,0.969,0.969
+14,cars4,sam21_l,halving,0.960,0.960,0.960,0.960
+15,cars4,sam21_l,halving,0.970,0.970,0.970,0.970
+16,cars4,sam21_l,halving,0.973,0.973,0.973,0.973
+17,cars4,sam21_l,halving,0.902,0.902,0.902,0.902
+18,cars5,sam21_l,halving,0.949,0.949,0.949,0.949
+19,cars5,sam21_l,halving,0.976,0.976,0.976,0.976
+20,cars5,sam21_l,halving,0.967,0.967,0.967,0.967
+21,cars5,sam21_l,halving,0.979,0.979,0.979,0.979
+22,cars5,sam21_l,halving,0.425,0.425,0.726,0.575
+23,cars5,sam21_l,halving,0.972,0.972,0.972,0.972
+24,cars5,sam21_l,halving,0.980,0.980,0.980,0.980
+25,cars5,sam21_l,halving,0.805,0.843,0.843,0.863
+26,cats01,sam21_l,halving,0.946,0.946,0.946,0.946
+27,cats01,sam21_l,halving,0.930,0.965,0.965,0.965
+28,cats01,sam21_l,halving,0.977,0.977,0.977,0.977
+29,cats03,sam21_l,halving,0.778,0.839,0.961,0.961
+30,cats03,sam21_l,halving,0.942,0.960,0.960,0.960
+31,cats03,sam21_l,halving,0.915,0.915,0.916,0.916
+32,cats03,sam21_l,halving,0.966,0.966,0.966,0.966
+33,cats06,sam21_l,halving,0.935,0.951,0.951,0.951
+34,cats06,sam21_l,halving,0.851,0.919,0.919,0.919
+35,cats06,sam21_l,halving,0.579,0.341,0.816,0.816
+36,cats06,sam21_l,halving,0.853,0.868,0.868,0.868
+37,cats06,sam21_l,halving,0.097,0.097,0.364,0.364
+38,cats06,sam21_l,halving,0.922,0.922,0.922,0.922
+39,dogs01,sam21_l,halving,0.954,0.954,0.954,0.954
+40,dogs01,sam21_l,halving,0.956,0.956,0.956,0.956
+41,dogs01,sam21_l,halving,0.830,0.847,0.847,0.847
+42,dogs02,sam21_l,halving,0.923,0.923,0.923,0.923
+43,dogs02,sam21_l,halving,0.957,0.957,0.957,0.957
+44,dogs02,sam21_l,halving,0.976,0.976,0.976,0.976
+45,farm01,sam21_l,halving,0.974,0.974,0.974,0.974
+46,farm01,sam21_l,halving,0.852,0.852,0.852,0.852
+47,farm01,sam21_l,halving,0.938,0.938,0.938,0.938
+48,farm01,sam21_l,halving,0.510,0.514,0.518,0.518
+49,farm01,sam21_l,halving,0.964,0.964,0.964,0.964
+50,giraffes01,sam21_l,halving,0.861,0.861,0.861,0.861
+51,giraffes01,sam21_l,halving,0.789,0.888,0.937,0.937
+52,giraffes01,sam21_l,halving,0.923,0.947,0.947,0.947
+53,giraffes01,sam21_l,halving,0.946,0.946,0.946,0.946
+54,giraffes01,sam21_l,halving,0.925,0.936,0.947,0.959
+55,giraffes01,sam21_l,halving,0.905,0.905,0.905,0.905
+56,goats01,sam21_l,halving,0.799,0.792,0.786,0.786
+57,goats01,sam21_l,halving,0.887,0.887,0.887,0.887
+58,goats01,sam21_l,halving,0.938,0.938,0.938,0.938
+59,goats01,sam21_l,halving,0.821,0.915,0.915,0.915
+60,goats01,sam21_l,halving,0.918,0.918,0.918,0.918
+61,goats01,sam21_l,halving,0.957,0.955,0.954,0.954
+62,goats01,sam21_l,halving,0.102,0.102,0.597,0.845
+63,goats01,sam21_l,halving,0.932,0.932,0.932,0.932
+64,goats01,sam21_l,halving,0.955,0.952,0.951,0.951
+65,horses02,sam21_l,halving,0.899,0.899,0.899,0.899
+66,horses02,sam21_l,halving,0.908,0.908,0.908,0.908
+67,horses02,sam21_l,halving,0.944,0.944,0.944,0.944
+68,horses02,sam21_l,halving,0.932,0.945,0.945,0.945
+69,horses02,sam21_l,halving,0.888,0.822,0.888,0.888
+70,horses02,sam21_l,halving,0.954,0.954,0.954,0.954
+71,horses04,sam21_l,halving,0.510,0.510,0.510,0.769
+72,horses04,sam21_l,halving,0.951,0.951,0.951,0.951
+73,horses04,sam21_l,halving,0.936,0.936,0.936,0.936
+74,horses04,sam21_l,halving,0.946,0.888,0.946,0.946
+75,horses04,sam21_l,halving,0.939,0.967,0.967,0.967
+76,horses04,sam21_l,halving,0.642,0.927,0.927,0.927
+77,horses04,sam21_l,halving,0.893,0.900,0.900,0.893
+78,horses04,sam21_l,halving,0.913,0.916,0.916,0.916
+79,horses05,sam21_l,halving,0.871,0.871,0.871,0.871
+80,horses05,sam21_l,halving,0.588,0.658,0.658,0.658
+81,horses05,sam21_l,halving,0.825,0.947,0.947,0.947
+82,horses05,sam21_l,halving,0.829,0.829,0.829,0.829
+83,horses05,sam21_l,halving,0.910,0.925,0.910,0.910
+84,horses05,sam21_l,halving,0.825,0.825,0.825,0.825
+85,horses05,sam21_l,halving,0.631,0.677,0.677,0.677
+86,horses05,sam21_l,halving,0.977,0.977,0.977,0.977
+87,horses05,sam21_l,halving,0.769,0.879,0.879,0.879
+88,horses05,sam21_l,halving,0.968,0.907,0.989,0.989
+89,horses05,sam21_l,halving,0.758,0.856,0.856,0.856
+90,horses05,sam21_l,halving,0.692,0.914,0.914,0.914
+91,lion01,sam21_l,halving,0.947,0.969,0.969,0.969
+92,lion01,sam21_l,halving,0.575,0.575,0.575,0.575
+93,lion01,sam21_l,halving,0.804,0.950,0.950,0.950
+94,lion01,sam21_l,halving,0.630,0.596,0.666,0.700
+95,lion01,sam21_l,halving,0.958,0.959,0.958,0.958
+96,lion01,sam21_l,halving,0.500,0.674,0.843,0.843
+97,marple12,sam21_l,halving,0.931,0.931,0.931,0.931
+98,marple12,sam21_l,halving,0.254,0.770,0.770,0.770
+99,marple12,sam21_l,halving,0.882,0.882,0.882,0.882
+100,marple12,sam21_l,halving,0.924,0.924,0.924,0.924
+101,marple12,sam21_l,halving,0.754,0.754,0.754,0.754
+102,marple12,sam21_l,halving,0.777,0.777,0.777,0.777
+103,marple12,sam21_l,halving,0.962,0.962,0.962,0.962
+104,marple12,sam21_l,halving,0.773,0.773,0.773,0.778
+105,marple12,sam21_l,halving,0.794,0.794,0.794,0.794
+106,marple2,sam21_l,halving,0.848,0.848,0.848,0.848
+107,marple2,sam21_l,halving,0.138,0.460,0.621,0.621
+108,marple2,sam21_l,halving,0.754,0.754,0.754,0.754
+109,marple2,sam21_l,halving,0.486,0.486,0.486,0.554
+110,marple2,sam21_l,halving,0.492,0.887,0.887,0.887
+111,marple2,sam21_l,halving,0.037,0.259,0.370,0.370
+112,marple4,sam21_l,halving,0.937,0.937,0.937,0.937
+113,marple4,sam21_l,halving,0.946,0.946,0.946,0.946
+114,marple4,sam21_l,halving,0.958,0.958,0.958,0.958
+115,marple6,sam21_l,halving,0.968,0.968,0.968,0.968
+116,marple6,sam21_l,halving,0.512,0.981,0.981,0.981
+117,marple6,sam21_l,halving,0.953,0.953,0.953,0.953
+118,marple6,sam21_l,halving,0.982,0.982,0.982,0.982
+119,marple6,sam21_l,halving,0.607,0.981,0.981,0.981
+120,marple7,sam21_l,halving,0.648,0.914,0.914,0.914
+121,marple7,sam21_l,halving,0.977,0.977,0.977,0.977
+122,marple7,sam21_l,halving,0.640,0.640,0.640,0.640
+123,marple7,sam21_l,halving,0.877,0.877,0.877,0.877
+124,marple9,sam21_l,halving,0.986,0.986,0.986,0.986
+125,marple9,sam21_l,halving,0.943,0.943,0.943,0.943
+126,marple9,sam21_l,halving,0.639,0.987,0.987,0.987
+127,marple9,sam21_l,halving,0.963,0.963,0.963,0.963
+128,marple9,sam21_l,halving,0.923,0.923,0.923,0.923
+129,marple9,sam21_l,halving,0.987,0.987,0.987,0.987
+130,people03,sam21_l,halving,0.941,0.941,0.941,0.941
+131,people03,sam21_l,halving,0.047,0.182,0.047,0.047
+132,people03,sam21_l,halving,0.966,0.966,0.966,0.966
+133,people03,sam21_l,halving,0.676,0.913,0.913,0.913
+134,people03,sam21_l,halving,0.218,0.561,0.561,0.561
+135,people1,sam21_l,halving,0.432,0.873,0.873,0.873
+136,people1,sam21_l,halving,0.900,0.900,0.900,0.900
+137,people1,sam21_l,halving,0.861,0.861,0.861,0.861
+138,people2,sam21_l,halving,0.914,0.914,0.914,0.914
+139,people2,sam21_l,halving,0.351,0.929,0.929,0.929
+140,people2,sam21_l,halving,0.905,0.905,0.905,0.905
+141,people2,sam21_l,halving,0.685,0.853,0.853,0.853
+142,people2,sam21_l,halving,0.911,0.911,0.911,0.911
+143,rabbits02,sam21_l,halving,0.961,0.961,0.961,0.961
+144,rabbits02,sam21_l,halving,0.297,0.957,0.957,0.957
+145,rabbits02,sam21_l,halving,0.966,0.966,0.966,0.966
+146,rabbits02,sam21_l,halving,0.965,0.965,0.965,0.965
+147,rabbits02,sam21_l,halving,0.967,0.967,0.967,0.967
+148,rabbits03,sam21_l,halving,0.957,0.693,0.957,0.957
+149,rabbits03,sam21_l,halving,0.951,0.964,0.964,0.964
+150,rabbits03,sam21_l,halving,0.966,0.966,0.966,0.966
+151,rabbits03,sam21_l,halving,0.970,0.634,0.972,0.972
+152,rabbits03,sam21_l,halving,0.927,0.806,0.930,0.687
+153,rabbits04,sam21_l,halving,0.960,0.960,0.966,0.966
+154,rabbits04,sam21_l,halving,0.923,0.923,0.923,0.923
+155,rabbits04,sam21_l,halving,0.847,0.847,0.847,0.847
+156,tennis,sam21_l,halving,0.734,0.952,0.952,0.952
+157,tennis,sam21_l,halving,0.939,0.940,0.940,0.940
+158,tennis,sam21_l,halving,0.930,0.930,0.930,0.930
+159,tennis,sam21_l,halving,0.945,0.945,0.945,0.945
+160,tennis,sam21_l,halving,0.372,0.953,0.953,0.953
+161,tennis,sam21_l,halving,0.781,0.781,0.805,0.805
+0,camel01,sam21_l,random,0.683,0.683,0.865,0.956
+1,camel01,sam21_l,random,0.788,0.947,0.947,0.945
+2,camel01,sam21_l,random,0.943,0.943,0.943,0.943
+3,cars1,sam21_l,random,0.979,0.979,0.979,0.979
+4,cars1,sam21_l,random,0.951,0.951,0.951,0.951
+5,cars1,sam21_l,random,0.982,0.982,0.982,0.982
+6,cars1,sam21_l,random,0.986,0.986,0.986,0.986
+7,cars10,sam21_l,random,0.966,0.966,0.966,0.966
+8,cars10,sam21_l,random,0.967,0.967,0.967,0.967
+9,cars10,sam21_l,random,0.953,0.953,0.953,0.953
+10,cars10,sam21_l,random,0.972,0.972,0.972,0.972
+11,cars10,sam21_l,random,0.961,0.961,0.961,0.961
+12,cars10,sam21_l,random,0.982,0.982,0.982,0.982
+13,cars10,sam21_l,random,0.969,0.969,0.969,0.969
+14,cars4,sam21_l,random,0.960,0.960,0.960,0.960
+15,cars4,sam21_l,random,0.970,0.970,0.970,0.970
+16,cars4,sam21_l,random,0.973,0.973,0.973,0.973
+17,cars4,sam21_l,random,0.902,0.902,0.902,0.902
+18,cars5,sam21_l,random,0.949,0.949,0.949,0.949
+19,cars5,sam21_l,random,0.976,0.976,0.975,0.975
+20,cars5,sam21_l,random,0.967,0.967,0.967,0.967
+21,cars5,sam21_l,random,0.979,0.979,0.979,0.979
+22,cars5,sam21_l,random,0.425,0.425,0.425,0.575
+23,cars5,sam21_l,random,0.972,0.972,0.972,0.972
+24,cars5,sam21_l,random,0.980,0.980,0.980,0.980
+25,cars5,sam21_l,random,0.805,0.805,0.805,0.805
+26,cats01,sam21_l,random,0.946,0.967,0.967,0.967
+27,cats01,sam21_l,random,0.930,0.965,0.965,0.965
+28,cats01,sam21_l,random,0.977,0.977,0.977,0.977
+29,cats03,sam21_l,random,0.778,0.778,0.778,0.900
+30,cats03,sam21_l,random,0.942,0.942,0.942,0.948
+31,cats03,sam21_l,random,0.915,0.915,0.916,0.916
+32,cats03,sam21_l,random,0.966,0.966,0.966,0.966
+33,cats06,sam21_l,random,0.935,0.951,0.951,0.951
+34,cats06,sam21_l,random,0.851,0.919,0.919,0.919
+35,cats06,sam21_l,random,0.579,0.816,0.816,0.816
+36,cats06,sam21_l,random,0.853,0.853,0.868,0.868
+37,cats06,sam21_l,random,0.097,0.097,0.097,0.898
+38,cats06,sam21_l,random,0.922,0.922,0.922,0.922
+39,dogs01,sam21_l,random,0.954,0.954,0.954,0.954
+40,dogs01,sam21_l,random,0.956,0.956,0.956,0.956
+41,dogs01,sam21_l,random,0.830,0.847,0.847,0.847
+42,dogs02,sam21_l,random,0.923,0.923,0.923,0.923
+43,dogs02,sam21_l,random,0.957,0.957,0.957,0.957
+44,dogs02,sam21_l,random,0.976,0.976,0.976,0.976
+45,farm01,sam21_l,random,0.974,0.974,0.974,0.974
+46,farm01,sam21_l,random,0.852,0.852,0.852,0.852
+47,farm01,sam21_l,random,0.938,0.938,0.938,0.938
+48,farm01,sam21_l,random,0.510,0.510,0.510,0.510
+49,farm01,sam21_l,random,0.964,0.964,0.964,0.964
+50,giraffes01,sam21_l,random,0.861,0.861,0.861,0.861
+51,giraffes01,sam21_l,random,0.789,0.789,0.839,0.888
+52,giraffes01,sam21_l,random,0.923,0.947,0.947,0.947
+53,giraffes01,sam21_l,random,0.946,0.946,0.946,0.946
+54,giraffes01,sam21_l,random,0.925,0.925,0.959,0.959
+55,giraffes01,sam21_l,random,0.905,0.905,0.905,0.905
+56,goats01,sam21_l,random,0.799,0.799,0.799,0.779
+57,goats01,sam21_l,random,0.887,0.858,0.887,0.887
+58,goats01,sam21_l,random,0.938,0.938,0.938,0.938
+59,goats01,sam21_l,random,0.821,0.821,0.821,0.821
+60,goats01,sam21_l,random,0.918,0.918,0.918,0.918
+61,goats01,sam21_l,random,0.957,0.957,0.957,0.957
+62,goats01,sam21_l,random,0.102,0.597,0.845,0.845
+63,goats01,sam21_l,random,0.932,0.932,0.932,0.932
+64,goats01,sam21_l,random,0.955,0.951,0.951,0.951
+65,horses02,sam21_l,random,0.899,0.726,0.899,0.899
+66,horses02,sam21_l,random,0.908,0.908,0.908,0.908
+67,horses02,sam21_l,random,0.944,0.944,0.944,0.944
+68,horses02,sam21_l,random,0.932,0.945,0.945,0.945
+69,horses02,sam21_l,random,0.888,0.888,0.888,0.888
+70,horses02,sam21_l,random,0.954,0.962,0.962,0.962
+71,horses04,sam21_l,random,0.510,0.899,0.899,0.899
+72,horses04,sam21_l,random,0.951,0.951,0.951,0.951
+73,horses04,sam21_l,random,0.936,0.936,0.936,0.936
+74,horses04,sam21_l,random,0.946,0.948,0.949,0.949
+75,horses04,sam21_l,random,0.939,0.967,0.967,0.967
+76,horses04,sam21_l,random,0.642,0.500,0.927,0.927
+77,horses04,sam21_l,random,0.893,0.893,0.893,0.893
+78,horses04,sam21_l,random,0.913,0.913,0.913,0.916
+79,horses05,sam21_l,random,0.871,0.871,0.871,0.871
+80,horses05,sam21_l,random,0.588,0.658,0.658,0.658
+81,horses05,sam21_l,random,0.825,0.947,0.948,0.947
+82,horses05,sam21_l,random,0.829,0.829,0.829,0.829
+83,horses05,sam21_l,random,0.910,0.933,0.933,0.933
+84,horses05,sam21_l,random,0.825,0.825,0.825,0.825
+85,horses05,sam21_l,random,0.631,0.677,0.677,0.677
+86,horses05,sam21_l,random,0.977,0.977,0.977,0.977
+87,horses05,sam21_l,random,0.769,0.879,0.879,0.879
+88,horses05,sam21_l,random,0.968,0.948,0.989,0.989
+89,horses05,sam21_l,random,0.758,0.791,0.823,0.856
+90,horses05,sam21_l,random,0.692,0.914,0.914,0.914
+91,lion01,sam21_l,random,0.947,0.969,0.969,0.969
+92,lion01,sam21_l,random,0.575,0.575,0.575,0.575
+93,lion01,sam21_l,random,0.804,0.950,0.950,0.950
+94,lion01,sam21_l,random,0.630,0.630,0.630,0.701
+95,lion01,sam21_l,random,0.958,0.963,0.963,0.963
+96,lion01,sam21_l,random,0.500,0.674,0.843,0.843
+97,marple12,sam21_l,random,0.931,0.931,0.931,0.931
+98,marple12,sam21_l,random,0.254,0.770,0.770,0.770
+99,marple12,sam21_l,random,0.882,0.882,0.882,0.882
+100,marple12,sam21_l,random,0.924,0.924,0.924,0.924
+101,marple12,sam21_l,random,0.754,0.754,0.754,0.754
+102,marple12,sam21_l,random,0.777,0.777,0.777,0.777
+103,marple12,sam21_l,random,0.962,0.962,0.962,0.962
+104,marple12,sam21_l,random,0.773,0.773,0.773,0.773
+105,marple12,sam21_l,random,0.794,0.794,0.794,0.794
+106,marple2,sam21_l,random,0.848,0.848,0.848,0.848
+107,marple2,sam21_l,random,0.138,0.138,0.138,0.138
+108,marple2,sam21_l,random,0.754,0.754,0.754,0.754
+109,marple2,sam21_l,random,0.486,0.486,0.486,0.622
+110,marple2,sam21_l,random,0.492,0.887,0.887,0.887
+111,marple2,sam21_l,random,0.037,0.037,0.370,0.370
+112,marple4,sam21_l,random,0.937,0.937,0.937,0.937
+113,marple4,sam21_l,random,0.946,0.946,0.946,0.946
+114,marple4,sam21_l,random,0.958,0.958,0.958,0.958
+115,marple6,sam21_l,random,0.968,0.968,0.968,0.968
+116,marple6,sam21_l,random,0.512,0.981,0.981,0.981
+117,marple6,sam21_l,random,0.953,0.953,0.953,0.953
+118,marple6,sam21_l,random,0.982,0.982,0.982,0.982
+119,marple6,sam21_l,random,0.607,0.607,0.981,0.981
+120,marple7,sam21_l,random,0.648,0.492,0.516,0.648
+121,marple7,sam21_l,random,0.977,0.977,0.977,0.977
+122,marple7,sam21_l,random,0.640,0.640,0.640,0.640
+123,marple7,sam21_l,random,0.877,0.877,0.877,0.877
+124,marple9,sam21_l,random,0.986,0.986,0.986,0.986
+125,marple9,sam21_l,random,0.943,0.943,0.943,0.943
+126,marple9,sam21_l,random,0.639,0.987,0.755,0.987
+127,marple9,sam21_l,random,0.963,0.963,0.963,0.963
+128,marple9,sam21_l,random,0.923,0.923,0.923,0.923
+129,marple9,sam21_l,random,0.987,0.987,0.987,0.987
+130,people03,sam21_l,random,0.941,0.941,0.941,0.941
+131,people03,sam21_l,random,0.047,0.047,0.182,0.182
+132,people03,sam21_l,random,0.966,0.966,0.966,0.966
+133,people03,sam21_l,random,0.676,0.913,0.913,0.913
+134,people03,sam21_l,random,0.218,0.561,0.561,0.561
+135,people1,sam21_l,random,0.432,0.873,0.873,0.873
+136,people1,sam21_l,random,0.900,0.900,0.900,0.900
+137,people1,sam21_l,random,0.861,0.861,0.861,0.861
+138,people2,sam21_l,random,0.914,0.914,0.914,0.914
+139,people2,sam21_l,random,0.351,0.929,0.929,0.929
+140,people2,sam21_l,random,0.905,0.905,0.905,0.905
+141,people2,sam21_l,random,0.685,0.853,0.853,0.853
+142,people2,sam21_l,random,0.911,0.911,0.911,0.911
+143,rabbits02,sam21_l,random,0.961,0.961,0.961,0.961
+144,rabbits02,sam21_l,random,0.297,0.957,0.957,0.957
+145,rabbits02,sam21_l,random,0.966,0.966,0.966,0.966
+146,rabbits02,sam21_l,random,0.965,0.965,0.965,0.965
+147,rabbits02,sam21_l,random,0.967,0.967,0.967,0.967
+148,rabbits03,sam21_l,random,0.957,0.961,0.961,0.961
+149,rabbits03,sam21_l,random,0.951,0.964,0.964,0.964
+150,rabbits03,sam21_l,random,0.966,0.966,0.966,0.966
+151,rabbits03,sam21_l,random,0.970,0.970,0.970,0.970
+152,rabbits03,sam21_l,random,0.927,0.927,0.927,0.932
+153,rabbits04,sam21_l,random,0.960,0.950,0.950,0.950
+154,rabbits04,sam21_l,random,0.923,0.923,0.923,0.923
+155,rabbits04,sam21_l,random,0.847,0.847,0.847,0.847
+156,tennis,sam21_l,random,0.734,0.952,0.952,0.952
+157,tennis,sam21_l,random,0.939,0.938,0.938,0.938
+158,tennis,sam21_l,random,0.930,0.930,0.930,0.930
+159,tennis,sam21_l,random,0.945,0.945,0.945,0.945
+160,tennis,sam21_l,random,0.372,0.372,0.372,0.953
+161,tennis,sam21_l,random,0.781,0.781,0.781,0.781
+0,camel01,sam21_l,belief from the own scores,0.956,0.956,0.956,0.956
+1,camel01,sam21_l,belief from the own scores,0.945,0.945,0.945,0.945
+2,camel01,sam21_l,belief from the own scores,0.943,0.943,0.943,0.943
+3,cars1,sam21_l,belief from the own scores,0.979,0.979,0.979,0.979
+4,cars1,sam21_l,belief from the own scores,0.951,0.951,0.951,0.951
+5,cars1,sam21_l,belief from the own scores,0.982,0.982,0.982,0.982
+6,cars1,sam21_l,belief from the own scores,0.986,0.986,0.986,0.986
+7,cars10,sam21_l,belief from the own scores,0.966,0.966,0.966,0.966
+8,cars10,sam21_l,belief from the own scores,0.967,0.967,0.967,0.967
+9,cars10,sam21_l,belief from the own scores,0.953,0.953,0.953,0.953
+10,cars10,sam21_l,belief from the own scores,0.973,0.973,0.973,0.973
+11,cars10,sam21_l,belief from the own scores,0.961,0.961,0.961,0.961
+12,cars10,sam21_l,belief from the own scores,0.982,0.982,0.982,0.982
+13,cars10,sam21_l,belief from the own scores,0.969,0.969,0.969,0.969
+14,cars4,sam21_l,belief from the own scores,0.036,0.960,0.960,0.960
+15,cars4,sam21_l,belief from the own scores,0.970,0.970,0.970,0.970
+16,cars4,sam21_l,belief from the own scores,0.973,0.973,0.973,0.973
+17,cars4,sam21_l,belief from the own scores,0.161,0.568,0.568,0.902
+18,cars5,sam21_l,belief from the own scores,0.949,0.949,0.949,0.949
+19,cars5,sam21_l,belief from the own scores,0.976,0.976,0.976,0.976
+20,cars5,sam21_l,belief from the own scores,0.967,0.967,0.967,0.967
+21,cars5,sam21_l,belief from the own scores,0.979,0.979,0.979,0.979
+22,cars5,sam21_l,belief from the own scores,0.876,0.876,0.876,0.876
+23,cars5,sam21_l,belief from the own scores,0.972,0.972,0.972,0.972
+24,cars5,sam21_l,belief from the own scores,0.980,0.980,0.980,0.980
+25,cars5,sam21_l,belief from the own scores,0.863,0.863,0.863,0.863
+26,cats01,sam21_l,belief from the own scores,0.977,0.977,0.977,0.977
+27,cats01,sam21_l,belief from the own scores,0.965,0.965,0.965,0.965
+28,cats01,sam21_l,belief from the own scores,0.977,0.977,0.977,0.977
+29,cats03,sam21_l,belief from the own scores,0.961,0.961,0.961,0.961
+30,cats03,sam21_l,belief from the own scores,0.960,0.960,0.960,0.960
+31,cats03,sam21_l,belief from the own scores,0.916,0.916,0.916,0.916
+32,cats03,sam21_l,belief from the own scores,0.966,0.966,0.966,0.966
+33,cats06,sam21_l,belief from the own scores,0.951,0.951,0.951,0.951
+34,cats06,sam21_l,belief from the own scores,0.919,0.919,0.919,0.919
+35,cats06,sam21_l,belief from the own scores,0.816,0.816,0.816,0.816
+36,cats06,sam21_l,belief from the own scores,0.868,0.868,0.868,0.868
+37,cats06,sam21_l,belief from the own scores,0.898,0.898,0.898,0.898
+38,cats06,sam21_l,belief from the own scores,0.922,0.922,0.922,0.922
+39,dogs01,sam21_l,belief from the own scores,0.954,0.954,0.954,0.954
+40,dogs01,sam21_l,belief from the own scores,0.956,0.956,0.956,0.956
+41,dogs01,sam21_l,belief from the own scores,0.796,0.847,0.847,0.847
+42,dogs02,sam21_l,belief from the own scores,0.923,0.923,0.923,0.923
+43,dogs02,sam21_l,belief from the own scores,0.957,0.957,0.957,0.957
+44,dogs02,sam21_l,belief from the own scores,0.976,0.976,0.976,0.976
+45,farm01,sam21_l,belief from the own scores,0.974,0.974,0.974,0.974
+46,farm01,sam21_l,belief from the own scores,0.852,0.852,0.852,0.852
+47,farm01,sam21_l,belief from the own scores,0.938,0.938,0.938,0.938
+48,farm01,sam21_l,belief from the own scores,0.510,0.510,0.510,0.510
+49,farm01,sam21_l,belief from the own scores,0.250,0.250,0.250,0.250
+50,giraffes01,sam21_l,belief from the own scores,0.861,0.861,0.861,0.861
+51,giraffes01,sam21_l,belief from the own scores,0.937,0.937,0.937,0.937
+52,giraffes01,sam21_l,belief from the own scores,0.947,0.947,0.947,0.947
+53,giraffes01,sam21_l,belief from the own scores,0.946,0.946,0.946,0.946
+54,giraffes01,sam21_l,belief from the own scores,0.959,0.959,0.959,0.959
+55,giraffes01,sam21_l,belief from the own scores,0.905,0.905,0.905,0.905
+56,goats01,sam21_l,belief from the own scores,0.779,0.779,0.779,0.779
+57,goats01,sam21_l,belief from the own scores,0.902,0.902,0.902,0.902
+58,goats01,sam21_l,belief from the own scores,0.938,0.938,0.938,0.938
+59,goats01,sam21_l,belief from the own scores,0.915,0.915,0.915,0.915
+60,goats01,sam21_l,belief from the own scores,0.918,0.925,0.925,0.925
+61,goats01,sam21_l,belief from the own scores,0.954,0.954,0.954,0.954
+62,goats01,sam21_l,belief from the own scores,0.845,0.845,0.845,0.845
+63,goats01,sam21_l,belief from the own scores,0.932,0.932,0.932,0.932
+64,goats01,sam21_l,belief from the own scores,0.951,0.951,0.951,0.951
+65,horses02,sam21_l,belief from the own scores,0.899,0.899,0.899,0.899
+66,horses02,sam21_l,belief from the own scores,0.908,0.908,0.908,0.908
+67,horses02,sam21_l,belief from the own scores,0.938,0.938,0.938,0.938
+68,horses02,sam21_l,belief from the own scores,0.945,0.945,0.945,0.945
+69,horses02,sam21_l,belief from the own scores,0.925,0.888,0.925,0.925
+70,horses02,sam21_l,belief from the own scores,0.962,0.962,0.962,0.962
+71,horses04,sam21_l,belief from the own scores,0.899,0.899,0.899,0.899
+72,horses04,sam21_l,belief from the own scores,0.951,0.951,0.951,0.951
+73,horses04,sam21_l,belief from the own scores,0.936,0.936,0.936,0.936
+74,horses04,sam21_l,belief from the own scores,0.949,0.949,0.949,0.949
+75,horses04,sam21_l,belief from the own scores,0.967,0.967,0.967,0.967
+76,horses04,sam21_l,belief from the own scores,0.927,0.927,0.927,0.927
+77,horses04,sam21_l,belief from the own scores,0.893,0.915,0.915,0.915
+78,horses04,sam21_l,belief from the own scores,0.916,0.916,0.916,0.916
+79,horses05,sam21_l,belief from the own scores,0.886,0.886,0.886,0.886
+80,horses05,sam21_l,belief from the own scores,0.658,0.658,0.658,0.658
+81,horses05,sam21_l,belief from the own scores,0.948,0.948,0.948,0.948
+82,horses05,sam21_l,belief from the own scores,0.829,0.829,0.829,0.829
+83,horses05,sam21_l,belief from the own scores,0.933,0.933,0.933,0.933
+84,horses05,sam21_l,belief from the own scores,0.825,0.825,0.825,0.825
+85,horses05,sam21_l,belief from the own scores,0.644,0.677,0.677,0.677
+86,horses05,sam21_l,belief from the own scores,0.977,0.977,0.977,0.977
+87,horses05,sam21_l,belief from the own scores,0.548,0.879,0.879,0.879
+88,horses05,sam21_l,belief from the own scores,0.989,0.989,0.989,0.989
+89,horses05,sam21_l,belief from the own scores,0.848,0.856,0.856,0.856
+90,horses05,sam21_l,belief from the own scores,0.914,0.914,0.914,0.914
+91,lion01,sam21_l,belief from the own scores,0.969,0.969,0.969,0.969
+92,lion01,sam21_l,belief from the own scores,0.521,0.391,0.391,0.575
+93,lion01,sam21_l,belief from the own scores,0.950,0.950,0.950,0.950
+94,lion01,sam21_l,belief from the own scores,0.770,0.770,0.770,0.770
+95,lion01,sam21_l,belief from the own scores,0.963,0.963,0.963,0.963
+96,lion01,sam21_l,belief from the own scores,0.843,0.843,0.843,0.843
+97,marple12,sam21_l,belief from the own scores,0.931,0.931,0.931,0.931
+98,marple12,sam21_l,belief from the own scores,0.770,0.770,0.770,0.770
+99,marple12,sam21_l,belief from the own scores,0.882,0.882,0.882,0.882
+100,marple12,sam21_l,belief from the own scores,0.924,0.924,0.924,0.924
+101,marple12,sam21_l,belief from the own scores,0.754,0.754,0.754,0.754
+102,marple12,sam21_l,belief from the own scores,0.478,0.498,0.777,0.777
+103,marple12,sam21_l,belief from the own scores,0.962,0.962,0.962,0.962
+104,marple12,sam21_l,belief from the own scores,0.773,0.788,0.788,0.788
+105,marple12,sam21_l,belief from the own scores,0.794,0.794,0.794,0.794
+106,marple2,sam21_l,belief from the own scores,0.848,0.848,0.848,0.848
+107,marple2,sam21_l,belief from the own scores,0.518,0.621,0.621,0.621
+108,marple2,sam21_l,belief from the own scores,0.754,0.754,0.754,0.754
+109,marple2,sam21_l,belief from the own scores,0.690,0.690,0.690,0.690
+110,marple2,sam21_l,belief from the own scores,0.492,0.887,0.887,0.887
+111,marple2,sam21_l,belief from the own scores,0.037,0.037,0.037,0.037
+112,marple4,sam21_l,belief from the own scores,0.526,0.631,0.631,0.937
+113,marple4,sam21_l,belief from the own scores,0.459,0.946,0.946,0.946
+114,marple4,sam21_l,belief from the own scores,0.385,0.958,0.958,0.958
+115,marple6,sam21_l,belief from the own scores,0.968,0.968,0.968,0.968
+116,marple6,sam21_l,belief from the own scores,0.981,0.981,0.981,0.981
+117,marple6,sam21_l,belief from the own scores,0.125,0.125,0.125,0.125
+118,marple6,sam21_l,belief from the own scores,0.982,0.982,0.982,0.982
+119,marple6,sam21_l,belief from the own scores,0.981,0.981,0.981,0.981
+120,marple7,sam21_l,belief from the own scores,0.914,0.516,0.914,0.516
+121,marple7,sam21_l,belief from the own scores,0.977,0.977,0.977,0.977
+122,marple7,sam21_l,belief from the own scores,0.898,0.898,0.898,0.898
+123,marple7,sam21_l,belief from the own scores,0.877,0.877,0.877,0.877
+124,marple9,sam21_l,belief from the own scores,0.986,0.986,0.986,0.986
+125,marple9,sam21_l,belief from the own scores,0.222,0.222,0.222,0.222
+126,marple9,sam21_l,belief from the own scores,0.987,0.987,0.987,0.987
+127,marple9,sam21_l,belief from the own scores,0.226,0.226,0.226,0.226
+128,marple9,sam21_l,belief from the own scores,0.638,0.923,0.923,0.923
+129,marple9,sam21_l,belief from the own scores,0.585,0.585,0.585,0.585
+130,people03,sam21_l,belief from the own scores,0.941,0.941,0.941,0.941
+131,people03,sam21_l,belief from the own scores,0.439,0.453,0.453,0.453
+132,people03,sam21_l,belief from the own scores,0.966,0.966,0.966,0.966
+133,people03,sam21_l,belief from the own scores,0.202,0.913,0.913,0.913
+134,people03,sam21_l,belief from the own scores,0.561,0.561,0.561,0.561
+135,people1,sam21_l,belief from the own scores,0.873,0.873,0.873,0.873
+136,people1,sam21_l,belief from the own scores,0.900,0.900,0.900,0.900
+137,people1,sam21_l,belief from the own scores,0.861,0.861,0.861,0.861
+138,people2,sam21_l,belief from the own scores,0.914,0.914,0.914,0.914
+139,people2,sam21_l,belief from the own scores,0.219,0.219,0.219,0.219
+140,people2,sam21_l,belief from the own scores,0.905,0.905,0.905,0.905
+141,people2,sam21_l,belief from the own scores,0.853,0.853,0.853,0.853
+142,people2,sam21_l,belief from the own scores,0.911,0.911,0.911,0.911
+143,rabbits02,sam21_l,belief from the own scores,0.961,0.961,0.961,0.961
+144,rabbits02,sam21_l,belief from the own scores,0.957,0.957,0.957,0.957
+145,rabbits02,sam21_l,belief from the own scores,0.966,0.966,0.966,0.966
+146,rabbits02,sam21_l,belief from the own scores,0.965,0.965,0.965,0.965
+147,rabbits02,sam21_l,belief from the own scores,0.967,0.967,0.967,0.967
+148,rabbits03,sam21_l,belief from the own scores,0.961,0.961,0.961,0.961
+149,rabbits03,sam21_l,belief from the own scores,0.964,0.964,0.964,0.964
+150,rabbits03,sam21_l,belief from the own scores,0.966,0.966,0.966,0.966
+151,rabbits03,sam21_l,belief from the own scores,0.970,0.970,0.970,0.970
+152,rabbits03,sam21_l,belief from the own scores,0.927,0.935,0.935,0.935
+153,rabbits04,sam21_l,belief from the own scores,0.950,0.966,0.966,0.966
+154,rabbits04,sam21_l,belief from the own scores,0.923,0.923,0.923,0.923
+155,rabbits04,sam21_l,belief from the own scores,0.847,0.847,0.847,0.847
+156,tennis,sam21_l,belief from the own scores,0.952,0.952,0.952,0.952
+157,tennis,sam21_l,belief from the own scores,0.940,0.940,0.940,0.940
+158,tennis,sam21_l,belief from the own scores,0.930,0.930,0.930,0.930
+159,tennis,sam21_l,belief from the own scores,0.945,0.945,0.945,0.945
+160,tennis,sam21_l,belief from the own scores,0.953,0.953,0.953,0.953
+161,tennis,sam21_l,belief from the own scores,0.781,0.805,0.805,0.805
+0,camel01,sam21_l,all masks equally likely,0.952,0.952,0.956,0.956
+1,camel01,sam21_l,all masks equally likely,0.949,0.949,0.945,0.945
+2,camel01,sam21_l,all masks equally likely,0.909,0.909,0.943,0.943
+3,cars1,sam21_l,all masks equally likely,0.859,0.859,0.979,0.979
+4,cars1,sam21_l,all masks equally likely,0.753,0.753,0.951,0.951
+5,cars1,sam21_l,all masks equally likely,0.976,0.976,0.982,0.982
+6,cars1,sam21_l,all masks equally likely,0.847,0.847,0.986,0.986
+7,cars10,sam21_l,all masks equally likely,0.950,0.950,0.966,0.966
+8,cars10,sam21_l,all masks equally likely,0.491,0.967,0.967,0.967
+9,cars10,sam21_l,all masks equally likely,0.699,0.699,0.953,0.953
+10,cars10,sam21_l,all masks equally likely,0.973,0.973,0.973,0.973
+11,cars10,sam21_l,all masks equally likely,0.563,0.563,0.961,0.961
+12,cars10,sam21_l,all masks equally likely,0.925,0.925,0.982,0.982
+13,cars10,sam21_l,all masks equally likely,0.391,0.969,0.969,0.969
+14,cars4,sam21_l,all masks equally likely,0.582,0.582,0.960,0.960
+15,cars4,sam21_l,all masks equally likely,0.972,0.972,0.970,0.970
+16,cars4,sam21_l,all masks equally likely,0.973,0.973,0.972,0.972
+17,cars4,sam21_l,all masks equally likely,0.568,0.568,0.902,0.902
+18,cars5,sam21_l,all masks equally likely,0.821,0.821,0.949,0.949
+19,cars5,sam21_l,all masks equally likely,0.976,0.976,0.976,0.976
+20,cars5,sam21_l,all masks equally likely,0.967,0.967,0.967,0.967
+21,cars5,sam21_l,all masks equally likely,0.979,0.979,0.979,0.979
+22,cars5,sam21_l,all masks equally likely,0.876,0.876,0.876,0.876
+23,cars5,sam21_l,all masks equally likely,0.965,0.965,0.972,0.972
+24,cars5,sam21_l,all masks equally likely,0.864,0.864,0.980,0.980
+25,cars5,sam21_l,all masks equally likely,0.863,0.863,0.863,0.863
+26,cats01,sam21_l,all masks equally likely,0.946,0.946,0.977,0.977
+27,cats01,sam21_l,all masks equally likely,0.912,0.912,0.965,0.965
+28,cats01,sam21_l,all masks equally likely,0.910,0.910,0.977,0.977
+29,cats03,sam21_l,all masks equally likely,0.778,0.778,0.961,0.961
+30,cats03,sam21_l,all masks equally likely,0.942,0.942,0.942,0.942
+31,cats03,sam21_l,all masks equally likely,0.915,0.915,0.916,0.916
+32,cats03,sam21_l,all masks equally likely,0.966,0.966,0.966,0.966
+33,cats06,sam21_l,all masks equally likely,0.935,0.935,0.951,0.951
+34,cats06,sam21_l,all masks equally likely,0.879,0.879,0.919,0.919
+35,cats06,sam21_l,all masks equally likely,0.816,0.816,0.816,0.816
+36,cats06,sam21_l,all masks equally likely,0.853,0.853,0.868,0.868
+37,cats06,sam21_l,all masks equally likely,0.898,0.898,0.898,0.898
+38,cats06,sam21_l,all masks equally likely,0.493,0.493,0.922,0.922
+39,dogs01,sam21_l,all masks equally likely,0.926,0.926,0.954,0.954
+40,dogs01,sam21_l,all masks equally likely,0.925,0.925,0.956,0.956
+41,dogs01,sam21_l,all masks equally likely,0.796,0.796,0.847,0.847
+42,dogs02,sam21_l,all masks equally likely,0.638,0.638,0.923,0.923
+43,dogs02,sam21_l,all masks equally likely,0.336,0.957,0.957,0.957
+44,dogs02,sam21_l,all masks equally likely,0.925,0.925,0.976,0.976
+45,farm01,sam21_l,all masks equally likely,0.921,0.921,0.974,0.974
+46,farm01,sam21_l,all masks equally likely,0.852,0.852,0.852,0.852
+47,farm01,sam21_l,all masks equally likely,0.610,0.610,0.938,0.938
+48,farm01,sam21_l,all masks equally likely,0.510,0.510,0.522,0.522
+49,farm01,sam21_l,all masks equally likely,0.374,0.964,0.964,0.964
+50,giraffes01,sam21_l,all masks equally likely,0.860,0.860,0.861,0.861
+51,giraffes01,sam21_l,all masks equally likely,0.789,0.789,0.937,0.937
+52,giraffes01,sam21_l,all masks equally likely,0.923,0.923,0.947,0.947
+53,giraffes01,sam21_l,all masks equally likely,0.786,0.786,0.946,0.946
+54,giraffes01,sam21_l,all masks equally likely,0.925,0.925,0.959,0.959
+55,giraffes01,sam21_l,all masks equally likely,0.905,0.905,0.905,0.905
+56,goats01,sam21_l,all masks equally likely,0.799,0.799,0.779,0.779
+57,goats01,sam21_l,all masks equally likely,0.902,0.902,0.902,0.902
+58,goats01,sam21_l,all masks equally likely,0.938,0.938,0.938,0.938
+59,goats01,sam21_l,all masks equally likely,0.915,0.915,0.915,0.915
+60,goats01,sam21_l,all masks equally likely,0.925,0.925,0.925,0.925
+61,goats01,sam21_l,all masks equally likely,0.957,0.957,0.954,0.954
+62,goats01,sam21_l,all masks equally likely,0.845,0.845,0.845,0.845
+63,goats01,sam21_l,all masks equally likely,0.932,0.932,0.932,0.932
+64,goats01,sam21_l,all masks equally likely,0.955,0.955,0.951,0.951
+65,horses02,sam21_l,all masks equally likely,0.929,0.929,0.899,0.899
+66,horses02,sam21_l,all masks equally likely,0.918,0.918,0.908,0.908
+67,horses02,sam21_l,all masks equally likely,0.938,0.938,0.938,0.938
+68,horses02,sam21_l,all masks equally likely,0.932,0.932,0.945,0.945
+69,horses02,sam21_l,all masks equally likely,0.925,0.925,0.925,0.925
+70,horses02,sam21_l,all masks equally likely,0.954,0.954,0.954,0.954
+71,horses04,sam21_l,all masks equally likely,0.510,0.899,0.899,0.899
+72,horses04,sam21_l,all masks equally likely,0.914,0.914,0.951,0.951
+73,horses04,sam21_l,all masks equally likely,0.503,0.503,0.936,0.936
+74,horses04,sam21_l,all masks equally likely,0.946,0.946,0.946,0.946
+75,horses04,sam21_l,all masks equally likely,0.939,0.939,0.967,0.967
+76,horses04,sam21_l,all masks equally likely,0.500,0.927,0.927,0.927
+77,horses04,sam21_l,all masks equally likely,0.915,0.915,0.915,0.915
+78,horses04,sam21_l,all masks equally likely,0.912,0.912,0.916,0.916
+79,horses05,sam21_l,all masks equally likely,0.886,0.886,0.886,0.886
+80,horses05,sam21_l,all masks equally likely,0.591,0.658,0.658,0.658
+81,horses05,sam21_l,all masks equally likely,0.947,0.947,0.947,0.947
+82,horses05,sam21_l,all masks equally likely,0.829,0.829,0.829,0.829
+83,horses05,sam21_l,all masks equally likely,0.910,0.910,0.910,0.910
+84,horses05,sam21_l,all masks equally likely,0.825,0.825,0.825,0.825
+85,horses05,sam21_l,all masks equally likely,0.677,0.677,0.677,0.677
+86,horses05,sam21_l,all masks equally likely,0.975,0.975,0.977,0.977
+87,horses05,sam21_l,all masks equally likely,0.548,0.879,0.879,0.879
+88,horses05,sam21_l,all masks equally likely,0.989,0.989,0.989,0.989
+89,horses05,sam21_l,all masks equally likely,0.848,0.848,0.856,0.856
+90,horses05,sam21_l,all masks equally likely,0.580,0.914,0.914,0.914
+91,lion01,sam21_l,all masks equally likely,0.947,0.947,0.969,0.969
+92,lion01,sam21_l,all masks equally likely,0.575,0.575,0.575,0.575
+93,lion01,sam21_l,all masks equally likely,0.935,0.935,0.950,0.950
+94,lion01,sam21_l,all masks equally likely,0.664,0.770,0.770,0.770
+95,lion01,sam21_l,all masks equally likely,0.958,0.958,0.958,0.958
+96,lion01,sam21_l,all masks equally likely,0.336,0.843,0.843,0.843
+97,marple12,sam21_l,all masks equally likely,0.596,0.596,0.931,0.931
+98,marple12,sam21_l,all masks equally likely,0.770,0.770,0.770,0.770
+99,marple12,sam21_l,all masks equally likely,0.882,0.882,0.882,0.882
+100,marple12,sam21_l,all masks equally likely,0.577,0.924,0.924,0.924
+101,marple12,sam21_l,all masks equally likely,0.754,0.754,0.754,0.754
+102,marple12,sam21_l,all masks equally likely,0.777,0.777,0.777,0.777
+103,marple12,sam21_l,all masks equally likely,0.597,0.962,0.962,0.962
+104,marple12,sam21_l,all masks equally likely,0.788,0.788,0.788,0.788
+105,marple12,sam21_l,all masks equally likely,0.794,0.794,0.794,0.794
+106,marple2,sam21_l,all masks equally likely,0.645,0.645,0.848,0.848
+107,marple2,sam21_l,all masks equally likely,0.518,0.518,0.621,0.621
+108,marple2,sam21_l,all masks equally likely,0.483,0.754,0.754,0.754
+109,marple2,sam21_l,all masks equally likely,0.486,0.486,0.690,0.690
+110,marple2,sam21_l,all masks equally likely,0.492,0.887,0.887,0.887
+111,marple2,sam21_l,all masks equally likely,0.370,0.370,0.546,0.546
+112,marple4,sam21_l,all masks equally likely,0.937,0.937,0.937,0.937
+113,marple4,sam21_l,all masks equally likely,0.471,0.946,0.946,0.946
+114,marple4,sam21_l,all masks equally likely,0.382,0.958,0.958,0.958
+115,marple6,sam21_l,all masks equally likely,0.309,0.968,0.968,0.968
+116,marple6,sam21_l,all masks equally likely,0.512,0.981,0.981,0.981
+117,marple6,sam21_l,all masks equally likely,0.125,0.953,0.953,0.953
+118,marple6,sam21_l,all masks equally likely,0.565,0.982,0.982,0.982
+119,marple6,sam21_l,all masks equally likely,0.607,0.607,0.981,0.981
+120,marple7,sam21_l,all masks equally likely,0.516,0.914,0.914,0.914
+121,marple7,sam21_l,all masks equally likely,0.672,0.977,0.977,0.977
+122,marple7,sam21_l,all masks equally likely,0.899,0.899,0.898,0.898
+123,marple7,sam21_l,all masks equally likely,0.600,0.877,0.877,0.877
+124,marple9,sam21_l,all masks equally likely,0.636,0.636,0.986,0.986
+125,marple9,sam21_l,all masks equally likely,0.228,0.943,0.943,0.943
+126,marple9,sam21_l,all masks equally likely,0.639,0.987,0.987,0.987
+127,marple9,sam21_l,all masks equally likely,0.232,0.963,0.963,0.963
+128,marple9,sam21_l,all masks equally likely,0.923,0.923,0.923,0.923
+129,marple9,sam21_l,all masks equally likely,0.773,0.773,0.987,0.987
+130,people03,sam21_l,all masks equally likely,0.826,0.826,0.941,0.941
+131,people03,sam21_l,all masks equally likely,0.453,0.453,0.453,0.453
+132,people03,sam21_l,all masks equally likely,0.805,0.805,0.966,0.966
+133,people03,sam21_l,all masks equally likely,0.355,0.913,0.913,0.913
+134,people03,sam21_l,all masks equally likely,0.561,0.561,0.561,0.561
+135,people1,sam21_l,all masks equally likely,0.432,0.873,0.873,0.873
+136,people1,sam21_l,all masks equally likely,0.457,0.900,0.900,0.900
+137,people1,sam21_l,all masks equally likely,0.383,0.861,0.861,0.861
+138,people2,sam21_l,all masks equally likely,0.392,0.914,0.914,0.914
+139,people2,sam21_l,all masks equally likely,0.615,0.615,0.929,0.929
+140,people2,sam21_l,all masks equally likely,0.277,0.905,0.905,0.905
+141,people2,sam21_l,all masks equally likely,0.488,0.853,0.853,0.853
+142,people2,sam21_l,all masks equally likely,0.321,0.911,0.911,0.911
+143,rabbits02,sam21_l,all masks equally likely,0.759,0.759,0.961,0.961
+144,rabbits02,sam21_l,all masks equally likely,0.957,0.957,0.957,0.957
+145,rabbits02,sam21_l,all masks equally likely,0.940,0.940,0.966,0.966
+146,rabbits02,sam21_l,all masks equally likely,0.965,0.965,0.965,0.965
+147,rabbits02,sam21_l,all masks equally likely,0.967,0.967,0.967,0.967
+148,rabbits03,sam21_l,all masks equally likely,0.955,0.955,0.955,0.955
+149,rabbits03,sam21_l,all masks equally likely,0.944,0.944,0.964,0.964
+150,rabbits03,sam21_l,all masks equally likely,0.945,0.945,0.966,0.966
+151,rabbits03,sam21_l,all masks equally likely,0.972,0.972,0.972,0.972
+152,rabbits03,sam21_l,all masks equally likely,0.935,0.935,0.935,0.935
+153,rabbits04,sam21_l,all masks equally likely,0.966,0.966,0.966,0.966
+154,rabbits04,sam21_l,all masks equally likely,0.923,0.923,0.923,0.923
+155,rabbits04,sam21_l,all masks equally likely,0.847,0.847,0.847,0.847
+156,tennis,sam21_l,all masks equally likely,0.299,0.952,0.952,0.952
+157,tennis,sam21_l,all masks equally likely,0.940,0.940,0.940,0.940
+158,tennis,sam21_l,all masks equally likely,0.194,0.930,0.930,0.930
+159,tennis,sam21_l,all masks equally likely,0.945,0.945,0.945,0.945
+160,tennis,sam21_l,all masks equally likely,0.372,0.372,0.953,0.953
+161,tennis,sam21_l,all masks equally likely,0.781,0.781,0.805,0.805
+0,camel01,sam21_l,best of 2^n masks,0.683,0.956,0.956,0.956
+1,camel01,sam21_l,best of 2^n masks,0.788,0.947,0.949,0.949
+2,camel01,sam21_l,best of 2^n masks,0.943,0.943,0.943,0.943
+3,cars1,sam21_l,best of 2^n masks,0.979,0.979,0.979,0.979
+4,cars1,sam21_l,best of 2^n masks,0.951,0.951,0.951,0.951
+5,cars1,sam21_l,best of 2^n masks,0.982,0.982,0.982,0.982
+6,cars1,sam21_l,best of 2^n masks,0.986,0.986,0.986,0.986
+7,cars10,sam21_l,best of 2^n masks,0.966,0.966,0.966,0.966
+8,cars10,sam21_l,best of 2^n masks,0.967,0.967,0.967,0.967
+9,cars10,sam21_l,best of 2^n masks,0.953,0.953,0.953,0.953
+10,cars10,sam21_l,best of 2^n masks,0.972,0.972,0.973,0.973
+11,cars10,sam21_l,best of 2^n masks,0.961,0.961,0.961,0.961
+12,cars10,sam21_l,best of 2^n masks,0.982,0.982,0.982,0.982
+13,cars10,sam21_l,best of 2^n masks,0.969,0.969,0.969,0.969
+14,cars4,sam21_l,best of 2^n masks,0.960,0.960,0.960,0.960
+15,cars4,sam21_l,best of 2^n masks,0.970,0.970,0.972,0.972
+16,cars4,sam21_l,best of 2^n masks,0.973,0.973,0.973,0.973
+17,cars4,sam21_l,best of 2^n masks,0.902,0.902,0.902,0.902
+18,cars5,sam21_l,best of 2^n masks,0.949,0.949,0.949,0.949
+19,cars5,sam21_l,best of 2^n masks,0.976,0.976,0.976,0.976
+20,cars5,sam21_l,best of 2^n masks,0.967,0.967,0.967,0.967
+21,cars5,sam21_l,best of 2^n masks,0.979,0.979,0.979,0.979
+22,cars5,sam21_l,best of 2^n masks,0.425,0.876,0.876,0.876
+23,cars5,sam21_l,best of 2^n masks,0.972,0.972,0.972,0.972
+24,cars5,sam21_l,best of 2^n masks,0.980,0.980,0.980,0.980
+25,cars5,sam21_l,best of 2^n masks,0.805,0.805,0.863,0.863
+26,cats01,sam21_l,best of 2^n masks,0.946,0.956,0.977,0.977
+27,cats01,sam21_l,best of 2^n masks,0.930,0.930,0.965,0.965
+28,cats01,sam21_l,best of 2^n masks,0.977,0.977,0.977,0.977
+29,cats03,sam21_l,best of 2^n masks,0.778,0.778,0.961,0.961
+30,cats03,sam21_l,best of 2^n masks,0.942,0.942,0.960,0.960
+31,cats03,sam21_l,best of 2^n masks,0.915,0.915,0.916,0.916
+32,cats03,sam21_l,best of 2^n masks,0.966,0.966,0.966,0.966
+33,cats06,sam21_l,best of 2^n masks,0.935,0.935,0.951,0.951
+34,cats06,sam21_l,best of 2^n masks,0.851,0.919,0.919,0.919
+35,cats06,sam21_l,best of 2^n masks,0.579,0.816,0.816,0.816
+36,cats06,sam21_l,best of 2^n masks,0.853,0.858,0.868,0.868
+37,cats06,sam21_l,best of 2^n masks,0.097,0.898,0.898,0.898
+38,cats06,sam21_l,best of 2^n masks,0.922,0.922,0.922,0.922
+39,dogs01,sam21_l,best of 2^n masks,0.954,0.954,0.954,0.954
+40,dogs01,sam21_l,best of 2^n masks,0.956,0.956,0.956,0.956
+41,dogs01,sam21_l,best of 2^n masks,0.830,0.830,0.847,0.847
+42,dogs02,sam21_l,best of 2^n masks,0.923,0.923,0.923,0.923
+43,dogs02,sam21_l,best of 2^n masks,0.957,0.957,0.957,0.957
+44,dogs02,sam21_l,best of 2^n masks,0.976,0.976,0.976,0.976
+45,farm01,sam21_l,best of 2^n masks,0.974,0.974,0.974,0.974
+46,farm01,sam21_l,best of 2^n masks,0.852,0.852,0.852,0.852
+47,farm01,sam21_l,best of 2^n masks,0.938,0.938,0.938,0.938
+48,farm01,sam21_l,best of 2^n masks,0.510,0.514,0.522,0.522
+49,farm01,sam21_l,best of 2^n masks,0.964,0.964,0.964,0.964
+50,giraffes01,sam21_l,best of 2^n masks,0.861,0.861,0.861,0.861
+51,giraffes01,sam21_l,best of 2^n masks,0.789,0.937,0.937,0.937
+52,giraffes01,sam21_l,best of 2^n masks,0.923,0.947,0.947,0.947
+53,giraffes01,sam21_l,best of 2^n masks,0.946,0.946,0.946,0.946
+54,giraffes01,sam21_l,best of 2^n masks,0.925,0.959,0.959,0.959
+55,giraffes01,sam21_l,best of 2^n masks,0.905,0.905,0.905,0.905
+56,goats01,sam21_l,best of 2^n masks,0.799,0.799,0.799,0.799
+57,goats01,sam21_l,best of 2^n masks,0.887,0.887,0.902,0.902
+58,goats01,sam21_l,best of 2^n masks,0.938,0.938,0.938,0.938
+59,goats01,sam21_l,best of 2^n masks,0.821,0.915,0.915,0.915
+60,goats01,sam21_l,best of 2^n masks,0.918,0.918,0.925,0.925
+61,goats01,sam21_l,best of 2^n masks,0.957,0.957,0.957,0.957
+62,goats01,sam21_l,best of 2^n masks,0.102,0.738,0.845,0.845
+63,goats01,sam21_l,best of 2^n masks,0.932,0.932,0.932,0.932
+64,goats01,sam21_l,best of 2^n masks,0.955,0.955,0.955,0.955
+65,horses02,sam21_l,best of 2^n masks,0.899,0.899,0.929,0.929
+66,horses02,sam21_l,best of 2^n masks,0.908,0.908,0.918,0.918
+67,horses02,sam21_l,best of 2^n masks,0.944,0.944,0.944,0.944
+68,horses02,sam21_l,best of 2^n masks,0.932,0.932,0.945,0.945
+69,horses02,sam21_l,best of 2^n masks,0.888,0.888,0.925,0.925
+70,horses02,sam21_l,best of 2^n masks,0.954,0.954,0.962,0.962
+71,horses04,sam21_l,best of 2^n masks,0.510,0.899,0.899,0.899
+72,horses04,sam21_l,best of 2^n masks,0.951,0.951,0.951,0.951
+73,horses04,sam21_l,best of 2^n masks,0.936,0.936,0.936,0.936
+74,horses04,sam21_l,best of 2^n masks,0.946,0.946,0.949,0.949
+75,horses04,sam21_l,best of 2^n masks,0.939,0.939,0.967,0.967
+76,horses04,sam21_l,best of 2^n masks,0.642,0.927,0.927,0.927
+77,horses04,sam21_l,best of 2^n masks,0.893,0.893,0.915,0.915
+78,horses04,sam21_l,best of 2^n masks,0.913,0.916,0.916,0.916
+79,horses05,sam21_l,best of 2^n masks,0.871,0.886,0.886,0.886
+80,horses05,sam21_l,best of 2^n masks,0.588,0.658,0.658,0.658
+81,horses05,sam21_l,best of 2^n masks,0.825,0.948,0.948,0.948
+82,horses05,sam21_l,best of 2^n masks,0.829,0.829,0.829,0.829
+83,horses05,sam21_l,best of 2^n masks,0.910,0.910,0.933,0.933
+84,horses05,sam21_l,best of 2^n masks,0.825,0.825,0.825,0.825
+85,horses05,sam21_l,best of 2^n masks,0.631,0.677,0.677,0.677
+86,horses05,sam21_l,best of 2^n masks,0.977,0.977,0.977,0.977
+87,horses05,sam21_l,best of 2^n masks,0.769,0.879,0.879,0.879
+88,horses05,sam21_l,best of 2^n masks,0.968,0.968,0.989,0.989
+89,horses05,sam21_l,best of 2^n masks,0.758,0.856,0.856,0.856
+90,horses05,sam21_l,best of 2^n masks,0.692,0.914,0.914,0.914
+91,lion01,sam21_l,best of 2^n masks,0.947,0.947,0.969,0.969
+92,lion01,sam21_l,best of 2^n masks,0.575,0.575,0.575,0.575
+93,lion01,sam21_l,best of 2^n masks,0.804,0.945,0.950,0.950
+94,lion01,sam21_l,best of 2^n masks,0.630,0.770,0.770,0.770
+95,lion01,sam21_l,best of 2^n masks,0.958,0.963,0.963,0.963
+96,lion01,sam21_l,best of 2^n masks,0.500,0.843,0.843,0.843
+97,marple12,sam21_l,best of 2^n masks,0.931,0.931,0.931,0.931
+98,marple12,sam21_l,best of 2^n masks,0.254,0.770,0.770,0.770
+99,marple12,sam21_l,best of 2^n masks,0.882,0.882,0.882,0.882
+100,marple12,sam21_l,best of 2^n masks,0.924,0.924,0.924,0.924
+101,marple12,sam21_l,best of 2^n masks,0.754,0.754,0.754,0.754
+102,marple12,sam21_l,best of 2^n masks,0.777,0.777,0.777,0.777
+103,marple12,sam21_l,best of 2^n masks,0.962,0.962,0.962,0.962
+104,marple12,sam21_l,best of 2^n masks,0.773,0.773,0.788,0.788
+105,marple12,sam21_l,best of 2^n masks,0.794,0.794,0.794,0.794
+106,marple2,sam21_l,best of 2^n masks,0.848,0.848,0.848,0.848
+107,marple2,sam21_l,best of 2^n masks,0.138,0.621,0.621,0.621
+108,marple2,sam21_l,best of 2^n masks,0.754,0.754,0.754,0.754
+109,marple2,sam21_l,best of 2^n masks,0.486,0.486,0.690,0.690
+110,marple2,sam21_l,best of 2^n masks,0.492,0.887,0.887,0.887
+111,marple2,sam21_l,best of 2^n masks,0.037,0.370,0.546,0.546
+112,marple4,sam21_l,best of 2^n masks,0.937,0.937,0.937,0.937
+113,marple4,sam21_l,best of 2^n masks,0.946,0.946,0.946,0.946
+114,marple4,sam21_l,best of 2^n masks,0.958,0.958,0.958,0.958
+115,marple6,sam21_l,best of 2^n masks,0.968,0.968,0.968,0.968
+116,marple6,sam21_l,best of 2^n masks,0.512,0.981,0.981,0.981
+117,marple6,sam21_l,best of 2^n masks,0.953,0.953,0.953,0.953
+118,marple6,sam21_l,best of 2^n masks,0.982,0.982,0.982,0.982
+119,marple6,sam21_l,best of 2^n masks,0.607,0.981,0.981,0.981
+120,marple7,sam21_l,best of 2^n masks,0.648,0.914,0.914,0.914
+121,marple7,sam21_l,best of 2^n masks,0.977,0.977,0.977,0.977
+122,marple7,sam21_l,best of 2^n masks,0.640,0.898,0.899,0.899
+123,marple7,sam21_l,best of 2^n masks,0.877,0.877,0.877,0.877
+124,marple9,sam21_l,best of 2^n masks,0.986,0.986,0.986,0.986
+125,marple9,sam21_l,best of 2^n masks,0.943,0.943,0.943,0.943
+126,marple9,sam21_l,best of 2^n masks,0.639,0.987,0.987,0.987
+127,marple9,sam21_l,best of 2^n masks,0.963,0.963,0.963,0.963
+128,marple9,sam21_l,best of 2^n masks,0.923,0.923,0.923,0.923
+129,marple9,sam21_l,best of 2^n masks,0.987,0.987,0.987,0.987
+130,people03,sam21_l,best of 2^n masks,0.941,0.941,0.941,0.941
+131,people03,sam21_l,best of 2^n masks,0.047,0.453,0.453,0.453
+132,people03,sam21_l,best of 2^n masks,0.966,0.966,0.966,0.966
+133,people03,sam21_l,best of 2^n masks,0.676,0.913,0.913,0.913
+134,people03,sam21_l,best of 2^n masks,0.218,0.561,0.561,0.561
+135,people1,sam21_l,best of 2^n masks,0.432,0.873,0.873,0.873
+136,people1,sam21_l,best of 2^n masks,0.900,0.900,0.900,0.900
+137,people1,sam21_l,best of 2^n masks,0.861,0.861,0.861,0.861
+138,people2,sam21_l,best of 2^n masks,0.914,0.914,0.914,0.914
+139,people2,sam21_l,best of 2^n masks,0.351,0.825,0.929,0.929
+140,people2,sam21_l,best of 2^n masks,0.905,0.905,0.905,0.905
+141,people2,sam21_l,best of 2^n masks,0.685,0.853,0.853,0.853
+142,people2,sam21_l,best of 2^n masks,0.911,0.911,0.911,0.911
+143,rabbits02,sam21_l,best of 2^n masks,0.961,0.961,0.961,0.961
+144,rabbits02,sam21_l,best of 2^n masks,0.297,0.957,0.957,0.957
+145,rabbits02,sam21_l,best of 2^n masks,0.966,0.966,0.966,0.966
+146,rabbits02,sam21_l,best of 2^n masks,0.965,0.965,0.965,0.965
+147,rabbits02,sam21_l,best of 2^n masks,0.967,0.967,0.967,0.967
+148,rabbits03,sam21_l,best of 2^n masks,0.957,0.957,0.961,0.961
+149,rabbits03,sam21_l,best of 2^n masks,0.951,0.951,0.964,0.964
+150,rabbits03,sam21_l,best of 2^n masks,0.966,0.966,0.966,0.966
+151,rabbits03,sam21_l,best of 2^n masks,0.970,0.970,0.972,0.972
+152,rabbits03,sam21_l,best of 2^n masks,0.927,0.927,0.935,0.935
+153,rabbits04,sam21_l,best of 2^n masks,0.960,0.960,0.966,0.966
+154,rabbits04,sam21_l,best of 2^n masks,0.923,0.923,0.923,0.923
+155,rabbits04,sam21_l,best of 2^n masks,0.847,0.847,0.847,0.847
+156,tennis,sam21_l,best of 2^n masks,0.734,0.952,0.952,0.952
+157,tennis,sam21_l,best of 2^n masks,0.939,0.939,0.940,0.940
+158,tennis,sam21_l,best of 2^n masks,0.930,0.930,0.930,0.930
+159,tennis,sam21_l,best of 2^n masks,0.945,0.945,0.945,0.945
+160,tennis,sam21_l,best of 2^n masks,0.372,0.953,0.953,0.953
+161,tennis,sam21_l,best of 2^n masks,0.781,0.781,0.805,0.805
+0,camel01,unsamv2,expected overlap,0.788,0.928,0.928,0.928
+1,camel01,unsamv2,expected overlap,0.744,0.869,0.917,0.908
+2,camel01,unsamv2,expected overlap,0.678,0.923,0.914,0.905
+3,cars1,unsamv2,expected overlap,0.976,0.976,0.976,0.976
+4,cars1,unsamv2,expected overlap,0.885,0.885,0.919,0.839
+5,cars1,unsamv2,expected overlap,0.971,0.971,0.971,0.971
+6,cars1,unsamv2,expected overlap,0.972,0.972,0.972,0.972
+7,cars10,unsamv2,expected overlap,0.941,0.941,0.941,0.941
+8,cars10,unsamv2,expected overlap,0.946,0.946,0.946,0.946
+9,cars10,unsamv2,expected overlap,0.827,0.827,0.827,0.827
+10,cars10,unsamv2,expected overlap,0.954,0.954,0.954,0.954
+11,cars10,unsamv2,expected overlap,0.948,0.948,0.948,0.948
+12,cars10,unsamv2,expected overlap,0.965,0.965,0.965,0.965
+13,cars10,unsamv2,expected overlap,0.954,0.954,0.953,0.953
+14,cars4,unsamv2,expected overlap,0.958,0.950,0.950,0.950
+15,cars4,unsamv2,expected overlap,0.938,0.943,0.949,0.949
+16,cars4,unsamv2,expected overlap,0.969,0.970,0.969,0.969
+17,cars4,unsamv2,expected overlap,0.833,0.845,0.845,0.845
+18,cars5,unsamv2,expected overlap,0.904,0.961,0.952,0.961
+19,cars5,unsamv2,expected overlap,0.959,0.951,0.951,0.951
+20,cars5,unsamv2,expected overlap,0.944,0.944,0.926,0.926
+21,cars5,unsamv2,expected overlap,0.966,0.960,0.960,0.960
+22,cars5,unsamv2,expected overlap,0.250,0.250,0.418,0.418
+23,cars5,unsamv2,expected overlap,0.956,0.955,0.955,0.955
+24,cars5,unsamv2,expected overlap,0.958,0.958,0.958,0.958
+25,cars5,unsamv2,expected overlap,0.206,0.546,0.546,0.646
+26,cats01,unsamv2,expected overlap,0.913,0.913,0.914,0.914
+27,cats01,unsamv2,expected overlap,0.725,0.964,0.962,0.962
+28,cats01,unsamv2,expected overlap,0.960,0.960,0.960,0.960
+29,cats03,unsamv2,expected overlap,0.798,0.798,0.923,0.923
+30,cats03,unsamv2,expected overlap,0.948,0.948,0.948,0.948
+31,cats03,unsamv2,expected overlap,0.869,0.843,0.869,0.869
+32,cats03,unsamv2,expected overlap,0.918,0.945,0.945,0.945
+33,cats06,unsamv2,expected overlap,0.930,0.924,0.924,0.924
+34,cats06,unsamv2,expected overlap,0.839,0.864,0.877,0.870
+35,cats06,unsamv2,expected overlap,0.324,0.747,0.747,0.776
+36,cats06,unsamv2,expected overlap,0.770,0.836,0.836,0.836
+37,cats06,unsamv2,expected overlap,0.013,0.081,0.361,0.552
+38,cats06,unsamv2,expected overlap,0.899,0.899,0.899,0.899
+39,dogs01,unsamv2,expected overlap,0.882,0.945,0.945,0.945
+40,dogs01,unsamv2,expected overlap,0.947,0.945,0.945,0.945
+41,dogs01,unsamv2,expected overlap,0.839,0.839,0.762,0.738
+42,dogs02,unsamv2,expected overlap,0.858,0.854,0.836,0.836
+43,dogs02,unsamv2,expected overlap,0.913,0.933,0.933,0.933
+44,dogs02,unsamv2,expected overlap,0.971,0.967,0.967,0.967
+45,farm01,unsamv2,expected overlap,0.964,0.964,0.964,0.964
+46,farm01,unsamv2,expected overlap,0.836,0.797,0.721,0.721
+47,farm01,unsamv2,expected overlap,0.919,0.928,0.928,0.928
+48,farm01,unsamv2,expected overlap,0.472,0.616,0.616,0.616
+49,farm01,unsamv2,expected overlap,0.959,0.959,0.959,0.959
+50,giraffes01,unsamv2,expected overlap,0.617,0.559,0.617,0.617
+51,giraffes01,unsamv2,expected overlap,0.844,0.874,0.904,0.933
+52,giraffes01,unsamv2,expected overlap,0.701,0.909,0.927,0.745
+53,giraffes01,unsamv2,expected overlap,0.683,0.794,0.794,0.794
+54,giraffes01,unsamv2,expected overlap,0.761,0.951,0.944,0.944
+55,giraffes01,unsamv2,expected overlap,0.846,0.846,0.846,0.846
+56,goats01,unsamv2,expected overlap,0.430,0.731,0.753,0.753
+57,goats01,unsamv2,expected overlap,0.859,0.730,0.899,0.904
+58,goats01,unsamv2,expected overlap,0.852,0.923,0.923,0.923
+59,goats01,unsamv2,expected overlap,0.286,0.716,0.630,0.889
+60,goats01,unsamv2,expected overlap,0.637,0.637,0.637,0.637
+61,goats01,unsamv2,expected overlap,0.903,0.928,0.928,0.928
+62,goats01,unsamv2,expected overlap,0.097,0.612,0.826,0.826
+63,goats01,unsamv2,expected overlap,0.900,0.882,0.906,0.920
+64,goats01,unsamv2,expected overlap,0.878,0.682,0.886,0.848
+65,horses02,unsamv2,expected overlap,0.828,0.828,0.835,0.835
+66,horses02,unsamv2,expected overlap,0.829,0.803,0.882,0.803
+67,horses02,unsamv2,expected overlap,0.907,0.946,0.946,0.946
+68,horses02,unsamv2,expected overlap,0.874,0.937,0.942,0.942
+69,horses02,unsamv2,expected overlap,0.807,0.807,0.807,0.807
+70,horses02,unsamv2,expected overlap,0.943,0.943,0.942,0.942
+71,horses04,unsamv2,expected overlap,0.493,0.578,0.578,0.592
+72,horses04,unsamv2,expected overlap,0.898,0.927,0.880,0.874
+73,horses04,unsamv2,expected overlap,0.847,0.865,0.865,0.874
+74,horses04,unsamv2,expected overlap,0.936,0.936,0.936,0.936
+75,horses04,unsamv2,expected overlap,0.943,0.943,0.946,0.943
+76,horses04,unsamv2,expected overlap,0.664,0.877,0.877,0.877
+77,horses04,unsamv2,expected overlap,0.838,0.822,0.822,0.822
+78,horses04,unsamv2,expected overlap,0.923,0.910,0.910,0.910
+79,horses05,unsamv2,expected overlap,0.751,0.751,0.751,0.751
+80,horses05,unsamv2,expected overlap,0.135,0.255,0.397,0.494
+81,horses05,unsamv2,expected overlap,0.744,0.613,0.702,0.702
+82,horses05,unsamv2,expected overlap,0.757,0.757,0.757,0.757
+83,horses05,unsamv2,expected overlap,0.785,0.819,0.805,0.839
+84,horses05,unsamv2,expected overlap,0.886,0.886,0.886,0.886
+85,horses05,unsamv2,expected overlap,0.247,0.604,0.650,0.650
+86,horses05,unsamv2,expected overlap,0.822,0.830,0.830,0.830
+87,horses05,unsamv2,expected overlap,0.690,0.594,0.642,0.642
+88,horses05,unsamv2,expected overlap,0.974,0.988,0.988,0.988
+89,horses05,unsamv2,expected overlap,0.803,0.762,0.762,0.803
+90,horses05,unsamv2,expected overlap,0.717,0.890,0.890,0.890
+91,lion01,unsamv2,expected overlap,0.944,0.947,0.947,0.947
+92,lion01,unsamv2,expected overlap,0.198,0.375,0.375,0.344
+93,lion01,unsamv2,expected overlap,0.886,0.527,0.647,0.647
+94,lion01,unsamv2,expected overlap,0.785,0.558,0.711,0.638
+95,lion01,unsamv2,expected overlap,0.965,0.962,0.957,0.950
+96,lion01,unsamv2,expected overlap,0.344,0.837,0.837,0.837
+97,marple12,unsamv2,expected overlap,0.649,0.759,0.759,0.759
+98,marple12,unsamv2,expected overlap,0.310,0.391,0.593,0.553
+99,marple12,unsamv2,expected overlap,0.824,0.824,0.824,0.824
+100,marple12,unsamv2,expected overlap,0.891,0.891,0.891,0.891
+101,marple12,unsamv2,expected overlap,0.591,0.678,0.646,0.646
+102,marple12,unsamv2,expected overlap,0.770,0.770,0.770,0.770
+103,marple12,unsamv2,expected overlap,0.846,0.735,0.791,0.791
+104,marple12,unsamv2,expected overlap,0.595,0.595,0.595,0.595
+105,marple12,unsamv2,expected overlap,0.805,0.840,0.840,0.840
+106,marple2,unsamv2,expected overlap,0.583,0.908,0.908,0.908
+107,marple2,unsamv2,expected overlap,0.163,0.168,0.414,0.566
+108,marple2,unsamv2,expected overlap,0.660,0.885,0.885,0.885
+109,marple2,unsamv2,expected overlap,0.173,0.179,0.550,0.550
+110,marple2,unsamv2,expected overlap,0.557,0.861,0.861,0.861
+111,marple2,unsamv2,expected overlap,0.150,0.277,0.316,0.339
+112,marple4,unsamv2,expected overlap,0.923,0.923,0.932,0.932
+113,marple4,unsamv2,expected overlap,0.956,0.956,0.956,0.956
+114,marple4,unsamv2,expected overlap,0.949,0.949,0.949,0.949
+115,marple6,unsamv2,expected overlap,0.958,0.958,0.958,0.958
+116,marple6,unsamv2,expected overlap,0.551,0.659,0.659,0.659
+117,marple6,unsamv2,expected overlap,0.609,0.891,0.891,0.891
+118,marple6,unsamv2,expected overlap,0.948,0.948,0.948,0.948
+119,marple6,unsamv2,expected overlap,0.615,0.914,0.914,0.914
+120,marple7,unsamv2,expected overlap,0.694,0.721,0.721,0.721
+121,marple7,unsamv2,expected overlap,0.813,0.813,0.813,0.813
+122,marple7,unsamv2,expected overlap,0.671,0.686,0.686,0.686
+123,marple7,unsamv2,expected overlap,0.845,0.845,0.845,0.845
+124,marple9,unsamv2,expected overlap,0.636,0.817,0.817,0.817
+125,marple9,unsamv2,expected overlap,0.585,0.635,0.735,0.735
+126,marple9,unsamv2,expected overlap,0.673,0.823,0.823,0.823
+127,marple9,unsamv2,expected overlap,0.612,0.719,0.719,0.719
+128,marple9,unsamv2,expected overlap,0.856,0.747,0.835,0.784
+129,marple9,unsamv2,expected overlap,0.981,0.981,0.981,0.981
+130,people03,unsamv2,expected overlap,0.865,0.574,0.671,0.671
+131,people03,unsamv2,expected overlap,0.116,0.153,0.153,0.172
+132,people03,unsamv2,expected overlap,0.883,0.916,0.816,0.916
+133,people03,unsamv2,expected overlap,0.875,0.848,0.848,0.848
+134,people03,unsamv2,expected overlap,0.019,0.377,0.377,0.377
+135,people1,unsamv2,expected overlap,0.665,0.827,0.915,0.915
+136,people1,unsamv2,expected overlap,0.748,0.928,0.928,0.916
+137,people1,unsamv2,expected overlap,0.813,0.849,0.921,0.921
+138,people2,unsamv2,expected overlap,0.755,0.834,0.871,0.871
+139,people2,unsamv2,expected overlap,0.528,0.820,0.820,0.820
+140,people2,unsamv2,expected overlap,0.892,0.937,0.937,0.937
+141,people2,unsamv2,expected overlap,0.902,0.902,0.902,0.902
+142,people2,unsamv2,expected overlap,0.956,0.956,0.956,0.956
+143,rabbits02,unsamv2,expected overlap,0.945,0.947,0.945,0.945
+144,rabbits02,unsamv2,expected overlap,0.278,0.906,0.775,0.840
+145,rabbits02,unsamv2,expected overlap,0.702,0.746,0.925,0.925
+146,rabbits02,unsamv2,expected overlap,0.947,0.947,0.945,0.945
+147,rabbits02,unsamv2,expected overlap,0.844,0.940,0.876,0.940
+148,rabbits03,unsamv2,expected overlap,0.961,0.960,0.959,0.959
+149,rabbits03,unsamv2,expected overlap,0.750,0.912,0.960,0.960
+150,rabbits03,unsamv2,expected overlap,0.966,0.962,0.957,0.957
+151,rabbits03,unsamv2,expected overlap,0.954,0.956,0.957,0.957
+152,rabbits03,unsamv2,expected overlap,0.911,0.905,0.899,0.911
+153,rabbits04,unsamv2,expected overlap,0.933,0.918,0.853,0.853
+154,rabbits04,unsamv2,expected overlap,0.884,0.884,0.884,0.884
+155,rabbits04,unsamv2,expected overlap,0.804,0.804,0.804,0.796
+156,tennis,unsamv2,expected overlap,0.616,0.704,0.880,0.815
+157,tennis,unsamv2,expected overlap,0.925,0.894,0.894,0.904
+158,tennis,unsamv2,expected overlap,0.793,0.920,0.870,0.920
+159,tennis,unsamv2,expected overlap,0.901,0.901,0.901,0.901
+160,tennis,unsamv2,expected overlap,0.386,0.743,0.839,0.854
+161,tennis,unsamv2,expected overlap,0.509,0.730,0.773,0.773
+0,camel01,unsamv2,halving,0.788,0.924,0.928,0.928
+1,camel01,unsamv2,halving,0.744,0.885,0.917,0.899
+2,camel01,unsamv2,halving,0.678,0.932,0.905,0.905
+3,cars1,unsamv2,halving,0.976,0.976,0.976,0.976
+4,cars1,unsamv2,halving,0.885,0.902,0.919,0.919
+5,cars1,unsamv2,halving,0.971,0.971,0.971,0.971
+6,cars1,unsamv2,halving,0.972,0.972,0.972,0.972
+7,cars10,unsamv2,halving,0.941,0.936,0.941,0.941
+8,cars10,unsamv2,halving,0.946,0.946,0.946,0.946
+9,cars10,unsamv2,halving,0.827,0.827,0.772,0.827
+10,cars10,unsamv2,halving,0.954,0.954,0.954,0.954
+11,cars10,unsamv2,halving,0.948,0.948,0.948,0.948
+12,cars10,unsamv2,halving,0.965,0.965,0.965,0.965
+13,cars10,unsamv2,halving,0.954,0.953,0.953,0.953
+14,cars4,unsamv2,halving,0.958,0.950,0.950,0.950
+15,cars4,unsamv2,halving,0.938,0.943,0.949,0.949
+16,cars4,unsamv2,halving,0.969,0.970,0.969,0.969
+17,cars4,unsamv2,halving,0.833,0.845,0.845,0.845
+18,cars5,unsamv2,halving,0.904,0.961,0.952,0.952
+19,cars5,unsamv2,halving,0.959,0.951,0.951,0.951
+20,cars5,unsamv2,halving,0.944,0.935,0.917,0.917
+21,cars5,unsamv2,halving,0.966,0.956,0.966,0.966
+22,cars5,unsamv2,halving,0.250,0.334,0.418,0.418
+23,cars5,unsamv2,halving,0.956,0.955,0.938,0.938
+24,cars5,unsamv2,halving,0.958,0.958,0.958,0.958
+25,cars5,unsamv2,halving,0.206,0.546,0.546,0.746
+26,cats01,unsamv2,halving,0.913,0.913,0.914,0.915
+27,cats01,unsamv2,halving,0.725,0.954,0.952,0.956
+28,cats01,unsamv2,halving,0.960,0.960,0.960,0.960
+29,cats03,unsamv2,halving,0.798,0.798,0.923,0.923
+30,cats03,unsamv2,halving,0.948,0.948,0.948,0.948
+31,cats03,unsamv2,halving,0.869,0.843,0.856,0.869
+32,cats03,unsamv2,halving,0.918,0.945,0.945,0.945
+33,cats06,unsamv2,halving,0.930,0.924,0.930,0.924
+34,cats06,unsamv2,halving,0.839,0.864,0.885,0.870
+35,cats06,unsamv2,halving,0.324,0.546,0.546,0.776
+36,cats06,unsamv2,halving,0.770,0.803,0.836,0.836
+37,cats06,unsamv2,halving,0.013,0.081,0.361,0.361
+38,cats06,unsamv2,halving,0.899,0.899,0.899,0.899
+39,dogs01,unsamv2,halving,0.882,0.927,0.945,0.945
+40,dogs01,unsamv2,halving,0.947,0.945,0.940,0.945
+41,dogs01,unsamv2,halving,0.839,0.743,0.791,0.791
+42,dogs02,unsamv2,halving,0.858,0.872,0.854,0.854
+43,dogs02,unsamv2,halving,0.913,0.933,0.933,0.926
+44,dogs02,unsamv2,halving,0.971,0.967,0.967,0.967
+45,farm01,unsamv2,halving,0.964,0.964,0.964,0.964
+46,farm01,unsamv2,halving,0.836,0.721,0.721,0.721
+47,farm01,unsamv2,halving,0.919,0.928,0.928,0.928
+48,farm01,unsamv2,halving,0.472,0.616,0.616,0.616
+49,farm01,unsamv2,halving,0.959,0.959,0.959,0.959
+50,giraffes01,unsamv2,halving,0.617,0.577,0.635,0.572
+51,giraffes01,unsamv2,halving,0.844,0.933,0.933,0.933
+52,giraffes01,unsamv2,halving,0.701,0.852,0.909,0.927
+53,giraffes01,unsamv2,halving,0.683,0.794,0.849,0.794
+54,giraffes01,unsamv2,halving,0.761,0.928,0.949,0.946
+55,giraffes01,unsamv2,halving,0.846,0.719,0.846,0.804
+56,goats01,unsamv2,halving,0.430,0.731,0.753,0.753
+57,goats01,unsamv2,halving,0.859,0.730,0.899,0.899
+58,goats01,unsamv2,halving,0.852,0.923,0.923,0.923
+59,goats01,unsamv2,halving,0.286,0.401,0.601,0.872
+60,goats01,unsamv2,halving,0.637,0.637,0.653,0.787
+61,goats01,unsamv2,halving,0.903,0.928,0.928,0.928
+62,goats01,unsamv2,halving,0.097,0.612,0.828,0.825
+63,goats01,unsamv2,halving,0.900,0.920,0.895,0.913
+64,goats01,unsamv2,halving,0.878,0.693,0.886,0.886
+65,horses02,unsamv2,halving,0.828,0.828,0.828,0.828
+66,horses02,unsamv2,halving,0.829,0.768,0.846,0.768
+67,horses02,unsamv2,halving,0.907,0.946,0.946,0.946
+68,horses02,unsamv2,halving,0.874,0.916,0.937,0.942
+69,horses02,unsamv2,halving,0.807,0.807,0.807,0.807
+70,horses02,unsamv2,halving,0.943,0.946,0.942,0.942
+71,horses04,unsamv2,halving,0.493,0.592,0.702,0.702
+72,horses04,unsamv2,halving,0.898,0.642,0.659,0.898
+73,horses04,unsamv2,halving,0.847,0.865,0.827,0.836
+74,horses04,unsamv2,halving,0.936,0.936,0.936,0.936
+75,horses04,unsamv2,halving,0.943,0.946,0.943,0.946
+76,horses04,unsamv2,halving,0.664,0.877,0.877,0.877
+77,horses04,unsamv2,halving,0.838,0.853,0.813,0.808
+78,horses04,unsamv2,halving,0.923,0.910,0.910,0.910
+79,horses05,unsamv2,halving,0.751,0.751,0.751,0.782
+80,horses05,unsamv2,halving,0.135,0.135,0.255,0.540
+81,horses05,unsamv2,halving,0.744,0.616,0.661,0.702
+82,horses05,unsamv2,halving,0.757,0.787,0.757,0.757
+83,horses05,unsamv2,halving,0.785,0.846,0.763,0.708
+84,horses05,unsamv2,halving,0.886,0.886,0.886,0.886
+85,horses05,unsamv2,halving,0.247,0.579,0.650,0.650
+86,horses05,unsamv2,halving,0.822,0.830,0.830,0.826
+87,horses05,unsamv2,halving,0.690,0.594,0.642,0.642
+88,horses05,unsamv2,halving,0.974,0.988,0.989,0.988
+89,horses05,unsamv2,halving,0.803,0.768,0.803,0.803
+90,horses05,unsamv2,halving,0.717,0.890,0.890,0.890
+91,lion01,unsamv2,halving,0.944,0.947,0.952,0.947
+92,lion01,unsamv2,halving,0.198,0.375,0.375,0.344
+93,lion01,unsamv2,halving,0.886,0.527,0.886,0.886
+94,lion01,unsamv2,halving,0.785,0.479,0.558,0.711
+95,lion01,unsamv2,halving,0.965,0.923,0.965,0.965
+96,lion01,unsamv2,halving,0.344,0.837,0.837,0.837
+97,marple12,unsamv2,halving,0.649,0.759,0.759,0.759
+98,marple12,unsamv2,halving,0.310,0.391,0.593,0.526
+99,marple12,unsamv2,halving,0.824,0.824,0.740,0.824
+100,marple12,unsamv2,halving,0.891,0.891,0.891,0.891
+101,marple12,unsamv2,halving,0.591,0.405,0.591,0.646
+102,marple12,unsamv2,halving,0.770,0.638,0.770,0.770
+103,marple12,unsamv2,halving,0.846,0.735,0.791,0.791
+104,marple12,unsamv2,halving,0.595,0.595,0.595,0.595
+105,marple12,unsamv2,halving,0.805,0.840,0.840,0.840
+106,marple2,unsamv2,halving,0.583,0.908,0.908,0.908
+107,marple2,unsamv2,halving,0.163,0.168,0.465,0.566
+108,marple2,unsamv2,halving,0.660,0.833,0.885,0.885
+109,marple2,unsamv2,halving,0.173,0.173,0.426,0.550
+110,marple2,unsamv2,halving,0.557,0.861,0.861,0.861
+111,marple2,unsamv2,halving,0.150,0.277,0.339,0.339
+112,marple4,unsamv2,halving,0.923,0.932,0.932,0.931
+113,marple4,unsamv2,halving,0.956,0.956,0.956,0.956
+114,marple4,unsamv2,halving,0.949,0.949,0.949,0.949
+115,marple6,unsamv2,halving,0.958,0.958,0.958,0.958
+116,marple6,unsamv2,halving,0.551,0.659,0.659,0.659
+117,marple6,unsamv2,halving,0.609,0.797,0.891,0.891
+118,marple6,unsamv2,halving,0.948,0.948,0.948,0.948
+119,marple6,unsamv2,halving,0.615,0.914,0.914,0.914
+120,marple7,unsamv2,halving,0.694,0.721,0.721,0.721
+121,marple7,unsamv2,halving,0.813,0.813,0.813,0.813
+122,marple7,unsamv2,halving,0.671,0.540,0.686,0.679
+123,marple7,unsamv2,halving,0.845,0.845,0.845,0.845
+124,marple9,unsamv2,halving,0.636,0.817,0.817,0.817
+125,marple9,unsamv2,halving,0.585,0.735,0.735,0.735
+126,marple9,unsamv2,halving,0.673,0.823,0.823,0.823
+127,marple9,unsamv2,halving,0.612,0.719,0.719,0.719
+128,marple9,unsamv2,halving,0.856,0.702,0.784,0.845
+129,marple9,unsamv2,halving,0.981,0.981,0.981,0.981
+130,people03,unsamv2,halving,0.865,0.820,0.820,0.820
+131,people03,unsamv2,halving,0.116,0.153,0.172,0.239
+132,people03,unsamv2,halving,0.883,0.816,0.816,0.816
+133,people03,unsamv2,halving,0.875,0.878,0.848,0.848
+134,people03,unsamv2,halving,0.019,0.377,0.377,0.377
+135,people1,unsamv2,halving,0.665,0.827,0.915,0.915
+136,people1,unsamv2,halving,0.748,0.928,0.928,0.904
+137,people1,unsamv2,halving,0.813,0.849,0.885,0.921
+138,people2,unsamv2,halving,0.755,0.834,0.871,0.871
+139,people2,unsamv2,halving,0.528,0.820,0.820,0.820
+140,people2,unsamv2,halving,0.892,0.937,0.937,0.937
+141,people2,unsamv2,halving,0.902,0.902,0.902,0.902
+142,people2,unsamv2,halving,0.956,0.956,0.956,0.956
+143,rabbits02,unsamv2,halving,0.945,0.945,0.945,0.942
+144,rabbits02,unsamv2,halving,0.278,0.278,0.278,0.278
+145,rabbits02,unsamv2,halving,0.702,0.746,0.925,0.925
+146,rabbits02,unsamv2,halving,0.947,0.947,0.947,0.945
+147,rabbits02,unsamv2,halving,0.844,0.940,0.908,0.940
+148,rabbits03,unsamv2,halving,0.961,0.960,0.960,0.957
+149,rabbits03,unsamv2,halving,0.750,0.912,0.960,0.960
+150,rabbits03,unsamv2,halving,0.966,0.957,0.957,0.957
+151,rabbits03,unsamv2,halving,0.954,0.956,0.957,0.957
+152,rabbits03,unsamv2,halving,0.911,0.751,0.895,0.911
+153,rabbits04,unsamv2,halving,0.933,0.886,0.853,0.853
+154,rabbits04,unsamv2,halving,0.884,0.884,0.884,0.884
+155,rabbits04,unsamv2,halving,0.804,0.804,0.796,0.788
+156,tennis,unsamv2,halving,0.616,0.880,0.880,0.880
+157,tennis,unsamv2,halving,0.925,0.894,0.904,0.894
+158,tennis,unsamv2,halving,0.793,0.920,0.820,0.920
+159,tennis,unsamv2,halving,0.901,0.901,0.901,0.901
+160,tennis,unsamv2,halving,0.386,0.662,0.743,0.839
+161,tennis,unsamv2,halving,0.509,0.730,0.752,0.762
+0,camel01,unsamv2,random,0.788,0.610,0.788,0.788
+1,camel01,unsamv2,random,0.744,0.869,0.901,0.901
+2,camel01,unsamv2,random,0.678,0.914,0.914,0.914
+3,cars1,unsamv2,random,0.976,0.976,0.976,0.976
+4,cars1,unsamv2,random,0.885,0.885,0.885,0.885
+5,cars1,unsamv2,random,0.971,0.971,0.971,0.971
+6,cars1,unsamv2,random,0.972,0.972,0.972,0.972
+7,cars10,unsamv2,random,0.941,0.947,0.947,0.945
+8,cars10,unsamv2,random,0.946,0.946,0.946,0.946
+9,cars10,unsamv2,random,0.827,0.827,0.827,0.827
+10,cars10,unsamv2,random,0.954,0.954,0.954,0.954
+11,cars10,unsamv2,random,0.948,0.948,0.948,0.948
+12,cars10,unsamv2,random,0.965,0.965,0.965,0.965
+13,cars10,unsamv2,random,0.954,0.953,0.953,0.953
+14,cars4,unsamv2,random,0.958,0.958,0.958,0.958
+15,cars4,unsamv2,random,0.938,0.938,0.938,0.938
+16,cars4,unsamv2,random,0.969,0.969,0.969,0.969
+17,cars4,unsamv2,random,0.833,0.833,0.810,0.810
+18,cars5,unsamv2,random,0.904,0.904,0.904,0.904
+19,cars5,unsamv2,random,0.959,0.959,0.959,0.959
+20,cars5,unsamv2,random,0.944,0.944,0.935,0.935
+21,cars5,unsamv2,random,0.966,0.966,0.966,0.966
+22,cars5,unsamv2,random,0.250,0.250,0.250,0.284
+23,cars5,unsamv2,random,0.956,0.947,0.938,0.938
+24,cars5,unsamv2,random,0.958,0.958,0.958,0.958
+25,cars5,unsamv2,random,0.206,0.124,0.382,0.382
+26,cats01,unsamv2,random,0.913,0.899,0.899,0.913
+27,cats01,unsamv2,random,0.725,0.967,0.962,0.962
+28,cats01,unsamv2,random,0.960,0.960,0.960,0.960
+29,cats03,unsamv2,random,0.798,0.798,0.798,0.798
+30,cats03,unsamv2,random,0.948,0.948,0.948,0.948
+31,cats03,unsamv2,random,0.869,0.869,0.869,0.757
+32,cats03,unsamv2,random,0.918,0.945,0.945,0.945
+33,cats06,unsamv2,random,0.930,0.930,0.930,0.930
+34,cats06,unsamv2,random,0.839,0.839,0.839,0.839
+35,cats06,unsamv2,random,0.324,0.324,0.324,0.374
+36,cats06,unsamv2,random,0.770,0.770,0.770,0.770
+37,cats06,unsamv2,random,0.013,0.053,0.067,0.068
+38,cats06,unsamv2,random,0.899,0.899,0.899,0.899
+39,dogs01,unsamv2,random,0.882,0.945,0.945,0.945
+40,dogs01,unsamv2,random,0.947,0.947,0.947,0.945
+41,dogs01,unsamv2,random,0.839,0.839,0.839,0.839
+42,dogs02,unsamv2,random,0.858,0.858,0.858,0.858
+43,dogs02,unsamv2,random,0.913,0.934,0.933,0.933
+44,dogs02,unsamv2,random,0.971,0.967,0.967,0.967
+45,farm01,unsamv2,random,0.964,0.964,0.964,0.964
+46,farm01,unsamv2,random,0.836,0.836,0.836,0.836
+47,farm01,unsamv2,random,0.919,0.922,0.922,0.922
+48,farm01,unsamv2,random,0.472,0.472,0.472,0.472
+49,farm01,unsamv2,random,0.959,0.959,0.959,0.959
+50,giraffes01,unsamv2,random,0.617,0.617,0.617,0.617
+51,giraffes01,unsamv2,random,0.844,0.844,0.933,0.933
+52,giraffes01,unsamv2,random,0.701,0.852,0.852,0.852
+53,giraffes01,unsamv2,random,0.683,0.683,0.683,0.683
+54,giraffes01,unsamv2,random,0.761,0.928,0.928,0.949
+55,giraffes01,unsamv2,random,0.846,0.846,0.846,0.846
+56,goats01,unsamv2,random,0.430,0.631,0.631,0.631
+57,goats01,unsamv2,random,0.859,0.859,0.788,0.788
+58,goats01,unsamv2,random,0.852,0.852,0.852,0.924
+59,goats01,unsamv2,random,0.286,0.286,0.286,0.286
+60,goats01,unsamv2,random,0.637,0.637,0.637,0.637
+61,goats01,unsamv2,random,0.903,0.903,0.931,0.928
+62,goats01,unsamv2,random,0.097,0.612,0.612,0.612
+63,goats01,unsamv2,random,0.900,0.900,0.900,0.900
+64,goats01,unsamv2,random,0.878,0.806,0.811,0.878
+65,horses02,unsamv2,random,0.828,0.828,0.828,0.828
+66,horses02,unsamv2,random,0.829,0.882,0.882,0.882
+67,horses02,unsamv2,random,0.907,0.907,0.907,0.907
+68,horses02,unsamv2,random,0.874,0.944,0.944,0.944
+69,horses02,unsamv2,random,0.807,0.807,0.807,0.807
+70,horses02,unsamv2,random,0.943,0.942,0.942,0.942
+71,horses04,unsamv2,random,0.493,0.493,0.500,0.500
+72,horses04,unsamv2,random,0.898,0.910,0.910,0.921
+73,horses04,unsamv2,random,0.847,0.847,0.847,0.847
+74,horses04,unsamv2,random,0.936,0.936,0.936,0.936
+75,horses04,unsamv2,random,0.943,0.943,0.943,0.948
+76,horses04,unsamv2,random,0.664,0.664,0.664,0.771
+77,horses04,unsamv2,random,0.838,0.785,0.670,0.556
+78,horses04,unsamv2,random,0.923,0.923,0.923,0.923
+79,horses05,unsamv2,random,0.751,0.751,0.751,0.751
+80,horses05,unsamv2,random,0.135,0.135,0.135,0.135
+81,horses05,unsamv2,random,0.744,0.744,0.744,0.744
+82,horses05,unsamv2,random,0.757,0.757,0.757,0.757
+83,horses05,unsamv2,random,0.785,0.502,0.569,0.637
+84,horses05,unsamv2,random,0.886,0.609,0.886,0.886
+85,horses05,unsamv2,random,0.247,0.604,0.604,0.611
+86,horses05,unsamv2,random,0.822,0.838,0.956,0.956
+87,horses05,unsamv2,random,0.690,0.690,0.642,0.642
+88,horses05,unsamv2,random,0.974,0.974,0.974,0.974
+89,horses05,unsamv2,random,0.803,0.803,0.803,0.803
+90,horses05,unsamv2,random,0.717,0.756,0.756,0.756
+91,lion01,unsamv2,random,0.944,0.954,0.954,0.947
+92,lion01,unsamv2,random,0.198,0.198,0.198,0.198
+93,lion01,unsamv2,random,0.886,0.886,0.886,0.886
+94,lion01,unsamv2,random,0.785,0.785,0.785,0.785
+95,lion01,unsamv2,random,0.965,0.952,0.952,0.952
+96,lion01,unsamv2,random,0.344,0.344,0.344,0.344
+97,marple12,unsamv2,random,0.649,0.704,0.704,0.474
+98,marple12,unsamv2,random,0.310,0.310,0.391,0.391
+99,marple12,unsamv2,random,0.824,0.824,0.824,0.824
+100,marple12,unsamv2,random,0.891,0.891,0.891,0.891
+101,marple12,unsamv2,random,0.591,0.646,0.646,0.662
+102,marple12,unsamv2,random,0.770,0.770,0.770,0.770
+103,marple12,unsamv2,random,0.846,0.735,0.735,0.679
+104,marple12,unsamv2,random,0.595,0.595,0.595,0.595
+105,marple12,unsamv2,random,0.805,0.805,0.816,0.840
+106,marple2,unsamv2,random,0.583,0.908,0.908,0.908
+107,marple2,unsamv2,random,0.163,0.250,0.300,0.300
+108,marple2,unsamv2,random,0.660,0.885,0.885,0.885
+109,marple2,unsamv2,random,0.173,0.173,0.173,0.303
+110,marple2,unsamv2,random,0.557,0.557,0.557,0.557
+111,marple2,unsamv2,random,0.150,0.150,0.316,0.316
+112,marple4,unsamv2,random,0.923,0.918,0.918,0.918
+113,marple4,unsamv2,random,0.956,0.956,0.956,0.956
+114,marple4,unsamv2,random,0.949,0.949,0.949,0.949
+115,marple6,unsamv2,random,0.958,0.958,0.958,0.958
+116,marple6,unsamv2,random,0.551,0.659,0.659,0.659
+117,marple6,unsamv2,random,0.609,0.891,0.703,0.703
+118,marple6,unsamv2,random,0.948,0.948,0.948,0.948
+119,marple6,unsamv2,random,0.615,0.617,0.914,0.914
+120,marple7,unsamv2,random,0.694,0.694,0.694,0.721
+121,marple7,unsamv2,random,0.813,0.813,0.813,0.813
+122,marple7,unsamv2,random,0.671,0.671,0.686,0.686
+123,marple7,unsamv2,random,0.845,0.845,0.845,0.845
+124,marple9,unsamv2,random,0.636,0.817,0.817,0.817
+125,marple9,unsamv2,random,0.585,0.585,0.585,0.585
+126,marple9,unsamv2,random,0.673,0.673,0.823,0.823
+127,marple9,unsamv2,random,0.612,0.719,0.719,0.719
+128,marple9,unsamv2,random,0.856,0.856,0.856,0.856
+129,marple9,unsamv2,random,0.981,0.981,0.981,0.981
+130,people03,unsamv2,random,0.865,0.590,0.574,0.541
+131,people03,unsamv2,random,0.116,0.116,0.116,0.116
+132,people03,unsamv2,random,0.883,0.916,0.883,0.916
+133,people03,unsamv2,random,0.875,0.848,0.848,0.848
+134,people03,unsamv2,random,0.019,0.019,0.019,0.019
+135,people1,unsamv2,random,0.665,0.381,0.356,0.356
+136,people1,unsamv2,random,0.748,0.748,0.748,0.748
+137,people1,unsamv2,random,0.813,0.813,0.813,0.813
+138,people2,unsamv2,random,0.755,0.755,0.755,0.755
+139,people2,unsamv2,random,0.528,0.820,0.820,0.820
+140,people2,unsamv2,random,0.892,0.892,0.907,0.922
+141,people2,unsamv2,random,0.902,0.902,0.902,0.902
+142,people2,unsamv2,random,0.956,0.956,0.956,0.956
+143,rabbits02,unsamv2,random,0.945,0.945,0.872,0.872
+144,rabbits02,unsamv2,random,0.278,0.278,0.906,0.906
+145,rabbits02,unsamv2,random,0.702,0.702,0.702,0.702
+146,rabbits02,unsamv2,random,0.947,0.809,0.901,0.901
+147,rabbits02,unsamv2,random,0.844,0.844,0.844,0.844
+148,rabbits03,unsamv2,random,0.961,0.960,0.960,0.960
+149,rabbits03,unsamv2,random,0.750,0.750,0.750,0.750
+150,rabbits03,unsamv2,random,0.966,0.966,0.960,0.960
+151,rabbits03,unsamv2,random,0.954,0.954,0.954,0.954
+152,rabbits03,unsamv2,random,0.911,0.911,0.911,0.911
+153,rabbits04,unsamv2,random,0.933,0.951,0.951,0.951
+154,rabbits04,unsamv2,random,0.884,0.884,0.884,0.884
+155,rabbits04,unsamv2,random,0.804,0.804,0.804,0.804
+156,tennis,unsamv2,random,0.616,0.616,0.616,0.616
+157,tennis,unsamv2,random,0.925,0.925,0.925,0.925
+158,tennis,unsamv2,random,0.793,0.920,0.801,0.801
+159,tennis,unsamv2,random,0.901,0.901,0.901,0.901
+160,tennis,unsamv2,random,0.386,0.451,0.451,0.824
+161,tennis,unsamv2,random,0.509,0.509,0.720,0.730
+0,camel01,unsamv2,belief from the own scores,0.934,0.928,0.824,0.928
+1,camel01,unsamv2,belief from the own scores,0.918,0.918,0.917,0.918
+2,camel01,unsamv2,belief from the own scores,0.932,0.932,0.932,0.932
+3,cars1,unsamv2,belief from the own scores,0.976,0.976,0.976,0.976
+4,cars1,unsamv2,belief from the own scores,0.885,0.885,0.885,0.885
+5,cars1,unsamv2,belief from the own scores,0.971,0.971,0.971,0.971
+6,cars1,unsamv2,belief from the own scores,0.972,0.972,0.972,0.972
+7,cars10,unsamv2,belief from the own scores,0.789,0.789,0.933,0.933
+8,cars10,unsamv2,belief from the own scores,0.932,0.932,0.932,0.932
+9,cars10,unsamv2,belief from the own scores,0.206,0.827,0.827,0.663
+10,cars10,unsamv2,belief from the own scores,0.629,0.629,0.948,0.948
+11,cars10,unsamv2,belief from the own scores,0.832,0.832,0.832,0.832
+12,cars10,unsamv2,belief from the own scores,0.947,0.947,0.947,0.947
+13,cars10,unsamv2,belief from the own scores,0.953,0.953,0.953,0.953
+14,cars4,unsamv2,belief from the own scores,0.927,0.927,0.927,0.950
+15,cars4,unsamv2,belief from the own scores,0.938,0.938,0.938,0.938
+16,cars4,unsamv2,belief from the own scores,0.914,0.914,0.914,0.914
+17,cars4,unsamv2,belief from the own scores,0.845,0.845,0.845,0.845
+18,cars5,unsamv2,belief from the own scores,0.904,0.904,0.904,0.904
+19,cars5,unsamv2,belief from the own scores,0.864,0.935,0.935,0.935
+20,cars5,unsamv2,belief from the own scores,0.917,0.917,0.917,0.917
+21,cars5,unsamv2,belief from the own scores,0.938,0.938,0.938,0.938
+22,cars5,unsamv2,belief from the own scores,0.582,0.330,0.582,0.582
+23,cars5,unsamv2,belief from the own scores,0.929,0.929,0.929,0.929
+24,cars5,unsamv2,belief from the own scores,0.885,0.885,0.885,0.885
+25,cars5,unsamv2,belief from the own scores,0.846,0.846,0.846,0.846
+26,cats01,unsamv2,belief from the own scores,0.923,0.923,0.923,0.923
+27,cats01,unsamv2,belief from the own scores,0.962,0.962,0.962,0.962
+28,cats01,unsamv2,belief from the own scores,0.960,0.960,0.960,0.960
+29,cats03,unsamv2,belief from the own scores,0.825,0.825,0.825,0.872
+30,cats03,unsamv2,belief from the own scores,0.924,0.924,0.924,0.924
+31,cats03,unsamv2,belief from the own scores,0.769,0.769,0.769,0.769
+32,cats03,unsamv2,belief from the own scores,0.599,0.599,0.908,0.908
+33,cats06,unsamv2,belief from the own scores,0.910,0.910,0.910,0.910
+34,cats06,unsamv2,belief from the own scores,0.892,0.892,0.892,0.892
+35,cats06,unsamv2,belief from the own scores,0.689,0.689,0.689,0.689
+36,cats06,unsamv2,belief from the own scores,0.797,0.797,0.797,0.797
+37,cats06,unsamv2,belief from the own scores,0.897,0.897,0.897,0.897
+38,cats06,unsamv2,belief from the own scores,0.859,0.859,0.859,0.859
+39,dogs01,unsamv2,belief from the own scores,0.790,0.790,0.939,0.939
+40,dogs01,unsamv2,belief from the own scores,0.930,0.930,0.930,0.930
+41,dogs01,unsamv2,belief from the own scores,0.767,0.767,0.767,0.838
+42,dogs02,unsamv2,belief from the own scores,0.900,0.900,0.900,0.900
+43,dogs02,unsamv2,belief from the own scores,0.937,0.937,0.937,0.937
+44,dogs02,unsamv2,belief from the own scores,0.967,0.967,0.967,0.967
+45,farm01,unsamv2,belief from the own scores,0.928,0.928,0.928,0.928
+46,farm01,unsamv2,belief from the own scores,0.836,0.836,0.836,0.836
+47,farm01,unsamv2,belief from the own scores,0.906,0.906,0.906,0.906
+48,farm01,unsamv2,belief from the own scores,0.010,0.616,0.616,0.616
+49,farm01,unsamv2,belief from the own scores,0.933,0.933,0.933,0.933
+50,giraffes01,unsamv2,belief from the own scores,0.815,0.815,0.815,0.815
+51,giraffes01,unsamv2,belief from the own scores,0.890,0.890,0.890,0.933
+52,giraffes01,unsamv2,belief from the own scores,0.927,0.927,0.927,0.927
+53,giraffes01,unsamv2,belief from the own scores,0.678,0.678,0.902,0.902
+54,giraffes01,unsamv2,belief from the own scores,0.944,0.944,0.944,0.944
+55,giraffes01,unsamv2,belief from the own scores,0.846,0.771,0.771,0.771
+56,goats01,unsamv2,belief from the own scores,0.031,0.753,0.688,0.753
+57,goats01,unsamv2,belief from the own scores,0.889,0.889,0.889,0.889
+58,goats01,unsamv2,belief from the own scores,0.923,0.923,0.923,0.923
+59,goats01,unsamv2,belief from the own scores,0.839,0.839,0.839,0.839
+60,goats01,unsamv2,belief from the own scores,0.913,0.913,0.913,0.913
+61,goats01,unsamv2,belief from the own scores,0.928,0.928,0.928,0.928
+62,goats01,unsamv2,belief from the own scores,0.070,0.829,0.829,0.825
+63,goats01,unsamv2,belief from the own scores,0.920,0.920,0.920,0.920
+64,goats01,unsamv2,belief from the own scores,0.831,0.831,0.831,0.874
+65,horses02,unsamv2,belief from the own scores,0.875,0.875,0.875,0.875
+66,horses02,unsamv2,belief from the own scores,0.858,0.858,0.858,0.858
+67,horses02,unsamv2,belief from the own scores,0.946,0.946,0.879,0.879
+68,horses02,unsamv2,belief from the own scores,0.924,0.924,0.924,0.924
+69,horses02,unsamv2,belief from the own scores,0.899,0.899,0.899,0.899
+70,horses02,unsamv2,belief from the own scores,0.942,0.942,0.942,0.942
+71,horses04,unsamv2,belief from the own scores,0.679,0.679,0.679,0.679
+72,horses04,unsamv2,belief from the own scores,0.893,0.893,0.893,0.893
+73,horses04,unsamv2,belief from the own scores,0.761,0.761,0.761,0.761
+74,horses04,unsamv2,belief from the own scores,0.916,0.916,0.916,0.916
+75,horses04,unsamv2,belief from the own scores,0.806,0.806,0.806,0.806
+76,horses04,unsamv2,belief from the own scores,0.519,0.609,0.609,0.827
+77,horses04,unsamv2,belief from the own scores,0.808,0.808,0.808,0.808
+78,horses04,unsamv2,belief from the own scores,0.910,0.910,0.910,0.910
+79,horses05,unsamv2,belief from the own scores,0.751,0.751,0.751,0.843
+80,horses05,unsamv2,belief from the own scores,0.631,0.631,0.631,0.631
+81,horses05,unsamv2,belief from the own scores,0.619,0.619,0.708,0.619
+82,horses05,unsamv2,belief from the own scores,0.735,0.735,0.735,0.735
+83,horses05,unsamv2,belief from the own scores,0.846,0.846,0.846,0.903
+84,horses05,unsamv2,belief from the own scores,0.886,0.886,0.886,0.886
+85,horses05,unsamv2,belief from the own scores,0.581,0.650,0.650,0.650
+86,horses05,unsamv2,belief from the own scores,0.585,0.585,0.903,0.903
+87,horses05,unsamv2,belief from the own scores,0.580,0.580,0.690,0.690
+88,horses05,unsamv2,belief from the own scores,0.942,0.942,0.942,0.942
+89,horses05,unsamv2,belief from the own scores,0.663,0.663,0.761,0.821
+90,horses05,unsamv2,belief from the own scores,0.890,0.890,0.890,0.890
+91,lion01,unsamv2,belief from the own scores,0.944,0.944,0.944,0.944
+92,lion01,unsamv2,belief from the own scores,0.344,0.198,0.375,0.375
+93,lion01,unsamv2,belief from the own scores,0.954,0.954,0.954,0.954
+94,lion01,unsamv2,belief from the own scores,0.859,0.859,0.859,0.859
+95,lion01,unsamv2,belief from the own scores,0.945,0.945,0.945,0.945
+96,lion01,unsamv2,belief from the own scores,0.837,0.837,0.837,0.837
+97,marple12,unsamv2,belief from the own scores,0.186,0.717,0.759,0.759
+98,marple12,unsamv2,belief from the own scores,0.269,0.269,0.473,0.473
+99,marple12,unsamv2,belief from the own scores,0.449,0.824,0.824,0.824
+100,marple12,unsamv2,belief from the own scores,0.833,0.833,0.736,0.736
+101,marple12,unsamv2,belief from the own scores,0.646,0.646,0.646,0.646
+102,marple12,unsamv2,belief from the own scores,0.730,0.730,0.730,0.770
+103,marple12,unsamv2,belief from the own scores,0.679,0.679,0.679,0.847
+104,marple12,unsamv2,belief from the own scores,0.426,0.426,0.426,0.595
+105,marple12,unsamv2,belief from the own scores,0.780,0.780,0.780,0.780
+106,marple2,unsamv2,belief from the own scores,0.329,0.908,0.908,0.908
+107,marple2,unsamv2,belief from the own scores,0.168,0.215,0.566,0.566
+108,marple2,unsamv2,belief from the own scores,0.885,0.885,0.885,0.885
+109,marple2,unsamv2,belief from the own scores,0.179,0.179,0.550,0.550
+110,marple2,unsamv2,belief from the own scores,0.861,0.861,0.861,0.861
+111,marple2,unsamv2,belief from the own scores,0.049,0.049,0.049,0.076
+112,marple4,unsamv2,belief from the own scores,0.802,0.802,0.914,0.914
+113,marple4,unsamv2,belief from the own scores,0.700,0.700,0.956,0.956
+114,marple4,unsamv2,belief from the own scores,0.625,0.625,0.949,0.949
+115,marple6,unsamv2,belief from the own scores,0.847,0.847,0.847,0.958
+116,marple6,unsamv2,belief from the own scores,0.659,0.659,0.659,0.659
+117,marple6,unsamv2,belief from the own scores,0.891,0.891,0.891,0.891
+118,marple6,unsamv2,belief from the own scores,0.600,0.600,0.948,0.948
+119,marple6,unsamv2,belief from the own scores,0.688,0.688,0.914,0.914
+120,marple7,unsamv2,belief from the own scores,0.721,0.721,0.721,0.721
+121,marple7,unsamv2,belief from the own scores,0.813,0.813,0.813,0.813
+122,marple7,unsamv2,belief from the own scores,0.748,0.748,0.748,0.748
+123,marple7,unsamv2,belief from the own scores,0.845,0.845,0.845,0.845
+124,marple9,unsamv2,belief from the own scores,0.817,0.817,0.817,0.817
+125,marple9,unsamv2,belief from the own scores,0.262,0.735,0.735,0.735
+126,marple9,unsamv2,belief from the own scores,0.823,0.823,0.823,0.823
+127,marple9,unsamv2,belief from the own scores,0.277,0.277,0.277,0.719
+128,marple9,unsamv2,belief from the own scores,0.835,0.835,0.835,0.835
+129,marple9,unsamv2,belief from the own scores,0.785,0.785,0.981,0.981
+130,people03,unsamv2,belief from the own scores,0.714,0.714,0.714,0.865
+131,people03,unsamv2,belief from the own scores,0.116,0.237,0.237,0.237
+132,people03,unsamv2,belief from the own scores,0.806,0.806,0.806,0.916
+133,people03,unsamv2,belief from the own scores,0.228,0.848,0.848,0.848
+134,people03,unsamv2,belief from the own scores,0.568,0.568,0.568,0.568
+135,people1,unsamv2,belief from the own scores,0.894,0.894,0.894,0.894
+136,people1,unsamv2,belief from the own scores,0.891,0.891,0.891,0.928
+137,people1,unsamv2,belief from the own scores,0.892,0.892,0.892,0.892
+138,people2,unsamv2,belief from the own scores,0.235,0.674,0.871,0.871
+139,people2,unsamv2,belief from the own scores,0.210,0.210,0.210,0.233
+140,people2,unsamv2,belief from the own scores,0.773,0.773,0.773,0.937
+141,people2,unsamv2,belief from the own scores,0.902,0.902,0.902,0.902
+142,people2,unsamv2,belief from the own scores,0.842,0.842,0.956,0.956
+143,rabbits02,unsamv2,belief from the own scores,0.872,0.872,0.872,0.872
+144,rabbits02,unsamv2,belief from the own scores,0.894,0.894,0.894,0.894
+145,rabbits02,unsamv2,belief from the own scores,0.673,0.673,0.673,0.941
+146,rabbits02,unsamv2,belief from the own scores,0.173,0.941,0.941,0.941
+147,rabbits02,unsamv2,belief from the own scores,0.947,0.683,0.947,0.947
+148,rabbits03,unsamv2,belief from the own scores,0.929,0.929,0.960,0.960
+149,rabbits03,unsamv2,belief from the own scores,0.783,0.427,0.427,0.427
+150,rabbits03,unsamv2,belief from the own scores,0.876,0.876,0.957,0.957
+151,rabbits03,unsamv2,belief from the own scores,0.944,0.944,0.944,0.944
+152,rabbits03,unsamv2,belief from the own scores,0.893,0.893,0.893,0.893
+153,rabbits04,unsamv2,belief from the own scores,0.908,0.908,0.908,0.908
+154,rabbits04,unsamv2,belief from the own scores,0.884,0.884,0.884,0.884
+155,rabbits04,unsamv2,belief from the own scores,0.684,0.684,0.684,0.779
+156,tennis,unsamv2,belief from the own scores,0.308,0.815,0.876,0.815
+157,tennis,unsamv2,belief from the own scores,0.925,0.925,0.925,0.925
+158,tennis,unsamv2,belief from the own scores,0.771,0.771,0.890,0.890
+159,tennis,unsamv2,belief from the own scores,0.803,0.803,0.803,0.901
+160,tennis,unsamv2,belief from the own scores,0.431,0.431,0.869,0.869
+161,tennis,unsamv2,belief from the own scores,0.773,0.773,0.773,0.773
+0,camel01,unsamv2,all masks equally likely,0.917,0.934,0.934,0.934
+1,camel01,unsamv2,all masks equally likely,0.869,0.918,0.918,0.917
+2,camel01,unsamv2,all masks equally likely,0.764,0.930,0.932,0.932
+3,cars1,unsamv2,all masks equally likely,0.786,0.786,0.930,0.930
+4,cars1,unsamv2,all masks equally likely,0.885,0.885,0.885,0.885
+5,cars1,unsamv2,all masks equally likely,0.754,0.754,0.853,0.971
+6,cars1,unsamv2,all masks equally likely,0.854,0.854,0.958,0.958
+7,cars10,unsamv2,all masks equally likely,0.947,0.941,0.941,0.941
+8,cars10,unsamv2,all masks equally likely,0.342,0.946,0.946,0.946
+9,cars10,unsamv2,all masks equally likely,0.623,0.691,0.663,0.827
+10,cars10,unsamv2,all masks equally likely,0.954,0.954,0.954,0.954
+11,cars10,unsamv2,all masks equally likely,0.948,0.948,0.948,0.947
+12,cars10,unsamv2,all masks equally likely,0.970,0.970,0.970,0.965
+13,cars10,unsamv2,all masks equally likely,0.572,0.802,0.954,0.954
+14,cars4,unsamv2,all masks equally likely,0.950,0.950,0.950,0.950
+15,cars4,unsamv2,all masks equally likely,0.954,0.954,0.954,0.954
+16,cars4,unsamv2,all masks equally likely,0.969,0.969,0.969,0.971
+17,cars4,unsamv2,all masks equally likely,0.845,0.845,0.845,0.845
+18,cars5,unsamv2,all masks equally likely,0.961,0.961,0.933,0.933
+19,cars5,unsamv2,all masks equally likely,0.949,0.949,0.949,0.949
+20,cars5,unsamv2,all masks equally likely,0.949,0.944,0.944,0.944
+21,cars5,unsamv2,all masks equally likely,0.956,0.956,0.956,0.956
+22,cars5,unsamv2,all masks equally likely,0.024,0.330,0.330,0.582
+23,cars5,unsamv2,all masks equally likely,0.957,0.957,0.957,0.957
+24,cars5,unsamv2,all masks equally likely,0.958,0.958,0.958,0.958
+25,cars5,unsamv2,all masks equally likely,0.027,0.546,0.546,0.846
+26,cats01,unsamv2,all masks equally likely,0.913,0.916,0.913,0.923
+27,cats01,unsamv2,all masks equally likely,0.967,0.967,0.967,0.967
+28,cats01,unsamv2,all masks equally likely,0.523,0.745,0.935,0.935
+29,cats03,unsamv2,all masks equally likely,0.872,0.872,0.872,0.872
+30,cats03,unsamv2,all masks equally likely,0.948,0.948,0.924,0.924
+31,cats03,unsamv2,all masks equally likely,0.795,0.795,0.795,0.795
+32,cats03,unsamv2,all masks equally likely,0.905,0.945,0.945,0.945
+33,cats06,unsamv2,all masks equally likely,0.910,0.866,0.866,0.910
+34,cats06,unsamv2,all masks equally likely,0.892,0.892,0.892,0.870
+35,cats06,unsamv2,all masks equally likely,0.022,0.689,0.689,0.689
+36,cats06,unsamv2,all masks equally likely,0.797,0.836,0.836,0.797
+37,cats06,unsamv2,all masks equally likely,0.013,0.897,0.897,0.897
+38,cats06,unsamv2,all masks equally likely,0.859,0.859,0.859,0.859
+39,dogs01,unsamv2,all masks equally likely,0.954,0.949,0.949,0.949
+40,dogs01,unsamv2,all masks equally likely,0.948,0.948,0.948,0.948
+41,dogs01,unsamv2,all masks equally likely,0.838,0.838,0.838,0.838
+42,dogs02,unsamv2,all masks equally likely,0.872,0.872,0.872,0.900
+43,dogs02,unsamv2,all masks equally likely,0.937,0.937,0.939,0.939
+44,dogs02,unsamv2,all masks equally likely,0.956,0.956,0.971,0.971
+45,farm01,unsamv2,all masks equally likely,0.962,0.962,0.962,0.964
+46,farm01,unsamv2,all masks equally likely,0.014,0.721,0.836,0.721
+47,farm01,unsamv2,all masks equally likely,0.919,0.919,0.919,0.928
+48,farm01,unsamv2,all masks equally likely,0.018,0.616,0.185,0.616
+49,farm01,unsamv2,all masks equally likely,0.305,0.959,0.959,0.933
+50,giraffes01,unsamv2,all masks equally likely,0.817,0.815,0.815,0.817
+51,giraffes01,unsamv2,all masks equally likely,0.632,0.844,0.933,0.933
+52,giraffes01,unsamv2,all masks equally likely,0.927,0.927,0.875,0.875
+53,giraffes01,unsamv2,all masks equally likely,0.683,0.683,0.902,0.849
+54,giraffes01,unsamv2,all masks equally likely,0.951,0.951,0.951,0.951
+55,giraffes01,unsamv2,all masks equally likely,0.771,0.719,0.771,0.771
+56,goats01,unsamv2,all masks equally likely,0.033,0.688,0.688,0.688
+57,goats01,unsamv2,all masks equally likely,0.889,0.889,0.889,0.889
+58,goats01,unsamv2,all masks equally likely,0.852,0.925,0.925,0.925
+59,goats01,unsamv2,all masks equally likely,0.839,0.839,0.839,0.839
+60,goats01,unsamv2,all masks equally likely,0.913,0.913,0.913,0.913
+61,goats01,unsamv2,all masks equally likely,0.931,0.931,0.937,0.931
+62,goats01,unsamv2,all masks equally likely,0.090,0.825,0.825,0.825
+63,goats01,unsamv2,all masks equally likely,0.900,0.900,0.900,0.900
+64,goats01,unsamv2,all masks equally likely,0.874,0.831,0.874,0.886
+65,horses02,unsamv2,all masks equally likely,0.828,0.875,0.875,0.875
+66,horses02,unsamv2,all masks equally likely,0.829,0.858,0.858,0.858
+67,horses02,unsamv2,all masks equally likely,0.907,0.937,0.937,0.937
+68,horses02,unsamv2,all masks equally likely,0.937,0.948,0.948,0.948
+69,horses02,unsamv2,all masks equally likely,0.840,0.840,0.840,0.840
+70,horses02,unsamv2,all masks equally likely,0.953,0.953,0.953,0.948
+71,horses04,unsamv2,all masks equally likely,0.514,0.715,0.715,0.715
+72,horses04,unsamv2,all masks equally likely,0.332,0.945,0.945,0.945
+73,horses04,unsamv2,all masks equally likely,0.847,0.874,0.874,0.874
+74,horses04,unsamv2,all masks equally likely,0.936,0.936,0.936,0.936
+75,horses04,unsamv2,all masks equally likely,0.943,0.943,0.948,0.943
+76,horses04,unsamv2,all masks equally likely,0.519,0.827,0.827,0.877
+77,horses04,unsamv2,all masks equally likely,0.834,0.822,0.822,0.822
+78,horses04,unsamv2,all masks equally likely,0.910,0.923,0.910,0.910
+79,horses05,unsamv2,all masks equally likely,0.844,0.844,0.844,0.844
+80,horses05,unsamv2,all masks equally likely,0.126,0.631,0.631,0.631
+81,horses05,unsamv2,all masks equally likely,0.708,0.708,0.619,0.708
+82,horses05,unsamv2,all masks equally likely,0.735,0.735,0.803,0.803
+83,horses05,unsamv2,all masks equally likely,0.887,0.887,0.903,0.903
+84,horses05,unsamv2,all masks equally likely,0.099,0.886,0.886,0.814
+85,horses05,unsamv2,all masks equally likely,0.435,0.650,0.650,0.650
+86,horses05,unsamv2,all masks equally likely,0.964,0.964,0.953,0.964
+87,horses05,unsamv2,all masks equally likely,0.548,0.580,0.690,0.690
+88,horses05,unsamv2,all masks equally likely,0.988,0.988,0.988,0.990
+89,horses05,unsamv2,all masks equally likely,0.803,0.821,0.803,0.821
+90,horses05,unsamv2,all masks equally likely,0.572,0.637,0.756,0.890
+91,lion01,unsamv2,all masks equally likely,0.954,0.954,0.954,0.947
+92,lion01,unsamv2,all masks equally likely,0.036,0.198,0.198,0.375
+93,lion01,unsamv2,all masks equally likely,0.938,0.949,0.949,0.949
+94,lion01,unsamv2,all masks equally likely,0.516,0.638,0.638,0.859
+95,lion01,unsamv2,all masks equally likely,0.956,0.956,0.956,0.965
+96,lion01,unsamv2,all masks equally likely,0.009,0.344,0.837,0.837
+97,marple12,unsamv2,all masks equally likely,0.515,0.594,0.515,0.515
+98,marple12,unsamv2,all masks equally likely,0.181,0.269,0.593,0.593
+99,marple12,unsamv2,all masks equally likely,0.070,0.824,0.824,0.572
+100,marple12,unsamv2,all masks equally likely,0.595,0.595,0.891,0.891
+101,marple12,unsamv2,all masks equally likely,0.089,0.646,0.646,0.646
+102,marple12,unsamv2,all masks equally likely,0.102,0.730,0.730,0.730
+103,marple12,unsamv2,all masks equally likely,0.622,0.844,0.847,0.844
+104,marple12,unsamv2,all masks equally likely,0.325,0.426,0.426,0.595
+105,marple12,unsamv2,all masks equally likely,0.780,0.780,0.780,0.780
+106,marple2,unsamv2,all masks equally likely,0.329,0.343,0.694,0.694
+107,marple2,unsamv2,all masks equally likely,0.153,0.414,0.414,0.566
+108,marple2,unsamv2,all masks equally likely,0.434,0.434,0.728,0.885
+109,marple2,unsamv2,all masks equally likely,0.161,0.454,0.454,0.550
+110,marple2,unsamv2,all masks equally likely,0.480,0.498,0.861,0.861
+111,marple2,unsamv2,all masks equally likely,0.200,0.316,0.385,0.385
+112,marple4,unsamv2,all masks equally likely,0.938,0.927,0.938,0.927
+113,marple4,unsamv2,all masks equally likely,0.470,0.470,0.700,0.956
+114,marple4,unsamv2,all masks equally likely,0.446,0.446,0.625,0.949
+115,marple6,unsamv2,all masks equally likely,0.403,0.403,0.847,0.847
+116,marple6,unsamv2,all masks equally likely,0.512,0.535,0.535,0.659
+117,marple6,unsamv2,all masks equally likely,0.486,0.486,0.590,0.891
+118,marple6,unsamv2,all masks equally likely,0.559,0.579,0.579,0.948
+119,marple6,unsamv2,all masks equally likely,0.613,0.613,0.688,0.914
+120,marple7,unsamv2,all masks equally likely,0.364,0.364,0.640,0.721
+121,marple7,unsamv2,all masks equally likely,0.551,0.649,0.697,0.813
+122,marple7,unsamv2,all masks equally likely,0.686,0.738,0.829,0.829
+123,marple7,unsamv2,all masks equally likely,0.490,0.490,0.728,0.845
+124,marple9,unsamv2,all masks equally likely,0.546,0.643,0.702,0.817
+125,marple9,unsamv2,all masks equally likely,0.236,0.585,0.585,0.735
+126,marple9,unsamv2,all masks equally likely,0.633,0.633,0.673,0.823
+127,marple9,unsamv2,all masks equally likely,0.246,0.558,0.719,0.719
+128,marple9,unsamv2,all masks equally likely,0.835,0.835,0.835,0.866
+129,marple9,unsamv2,all masks equally likely,0.591,0.591,0.785,0.981
+130,people03,unsamv2,all masks equally likely,0.590,0.590,0.865,0.714
+131,people03,unsamv2,all masks equally likely,0.010,0.116,0.373,0.237
+132,people03,unsamv2,all masks equally likely,0.623,0.623,0.916,0.816
+133,people03,unsamv2,all masks equally likely,0.205,0.894,0.894,0.848
+134,people03,unsamv2,all masks equally likely,0.018,0.377,0.377,0.377
+135,people1,unsamv2,all masks equally likely,0.827,0.915,0.915,0.894
+136,people1,unsamv2,all masks equally likely,0.922,0.928,0.928,0.928
+137,people1,unsamv2,all masks equally likely,0.921,0.892,0.921,0.892
+138,people2,unsamv2,all masks equally likely,0.755,0.871,0.760,0.871
+139,people2,unsamv2,all masks equally likely,0.202,0.233,0.820,0.820
+140,people2,unsamv2,all masks equally likely,0.567,0.937,0.937,0.937
+141,people2,unsamv2,all masks equally likely,0.855,0.855,0.855,0.855
+142,people2,unsamv2,all masks equally likely,0.416,0.956,0.956,0.956
+143,rabbits02,unsamv2,all masks equally likely,0.945,0.945,0.945,0.945
+144,rabbits02,unsamv2,all masks equally likely,0.894,0.894,0.894,0.894
+145,rabbits02,unsamv2,all masks equally likely,0.941,0.941,0.941,0.941
+146,rabbits02,unsamv2,all masks equally likely,0.941,0.947,0.941,0.947
+147,rabbits02,unsamv2,all masks equally likely,0.940,0.947,0.940,0.940
+148,rabbits03,unsamv2,all masks equally likely,0.957,0.963,0.960,0.963
+149,rabbits03,unsamv2,all masks equally likely,0.783,0.960,0.960,0.960
+150,rabbits03,unsamv2,all masks equally likely,0.966,0.960,0.960,0.960
+151,rabbits03,unsamv2,all masks equally likely,0.956,0.956,0.956,0.957
+152,rabbits03,unsamv2,all masks equally likely,0.916,0.911,0.911,0.911
+153,rabbits04,unsamv2,all masks equally likely,0.941,0.941,0.941,0.941
+154,rabbits04,unsamv2,all masks equally likely,0.804,0.804,0.804,0.884
+155,rabbits04,unsamv2,all masks equally likely,0.684,0.684,0.684,0.804
+156,tennis,unsamv2,all masks equally likely,0.308,0.876,0.876,0.876
+157,tennis,unsamv2,all masks equally likely,0.894,0.894,0.894,0.894
+158,tennis,unsamv2,all masks equally likely,0.920,0.920,0.920,0.920
+159,tennis,unsamv2,all masks equally likely,0.038,0.901,0.901,0.901
+160,tennis,unsamv2,all masks equally likely,0.386,0.386,0.824,0.824
+161,tennis,unsamv2,all masks equally likely,0.709,0.740,0.740,0.740
+0,camel01,unsamv2,best of 2^n masks,0.788,0.788,0.928,0.928
+1,camel01,unsamv2,best of 2^n masks,0.744,0.859,0.917,0.917
+2,camel01,unsamv2,best of 2^n masks,0.678,0.905,0.913,0.931
+3,cars1,unsamv2,best of 2^n masks,0.976,0.976,0.976,0.976
+4,cars1,unsamv2,best of 2^n masks,0.885,0.885,0.902,0.937
+5,cars1,unsamv2,best of 2^n masks,0.971,0.971,0.971,0.971
+6,cars1,unsamv2,best of 2^n masks,0.972,0.972,0.972,0.972
+7,cars10,unsamv2,best of 2^n masks,0.941,0.941,0.941,0.943
+8,cars10,unsamv2,best of 2^n masks,0.946,0.946,0.946,0.946
+9,cars10,unsamv2,best of 2^n masks,0.827,0.827,0.827,0.827
+10,cars10,unsamv2,best of 2^n masks,0.954,0.954,0.954,0.954
+11,cars10,unsamv2,best of 2^n masks,0.948,0.948,0.948,0.948
+12,cars10,unsamv2,best of 2^n masks,0.965,0.965,0.966,0.970
+13,cars10,unsamv2,best of 2^n masks,0.954,0.954,0.954,0.954
+14,cars4,unsamv2,best of 2^n masks,0.958,0.958,0.958,0.958
+15,cars4,unsamv2,best of 2^n masks,0.938,0.938,0.949,0.954
+16,cars4,unsamv2,best of 2^n masks,0.969,0.969,0.969,0.971
+17,cars4,unsamv2,best of 2^n masks,0.833,0.845,0.845,0.845
+18,cars5,unsamv2,best of 2^n masks,0.904,0.904,0.954,0.961
+19,cars5,unsamv2,best of 2^n masks,0.959,0.959,0.959,0.959
+20,cars5,unsamv2,best of 2^n masks,0.944,0.944,0.944,0.944
+21,cars5,unsamv2,best of 2^n masks,0.966,0.966,0.966,0.966
+22,cars5,unsamv2,best of 2^n masks,0.250,0.250,0.451,0.582
+23,cars5,unsamv2,best of 2^n masks,0.956,0.956,0.956,0.957
+24,cars5,unsamv2,best of 2^n masks,0.958,0.958,0.958,0.958
+25,cars5,unsamv2,best of 2^n masks,0.206,0.546,0.646,0.846
+26,cats01,unsamv2,best of 2^n masks,0.913,0.913,0.914,0.916
+27,cats01,unsamv2,best of 2^n masks,0.725,0.962,0.962,0.964
+28,cats01,unsamv2,best of 2^n masks,0.960,0.960,0.960,0.960
+29,cats03,unsamv2,best of 2^n masks,0.798,0.798,0.923,0.923
+30,cats03,unsamv2,best of 2^n masks,0.948,0.948,0.948,0.948
+31,cats03,unsamv2,best of 2^n masks,0.869,0.869,0.883,0.883
+32,cats03,unsamv2,best of 2^n masks,0.918,0.918,0.945,0.945
+33,cats06,unsamv2,best of 2^n masks,0.930,0.930,0.930,0.930
+34,cats06,unsamv2,best of 2^n masks,0.839,0.839,0.892,0.892
+35,cats06,unsamv2,best of 2^n masks,0.324,0.776,0.776,0.776
+36,cats06,unsamv2,best of 2^n masks,0.770,0.836,0.836,0.836
+37,cats06,unsamv2,best of 2^n masks,0.013,0.106,0.807,0.897
+38,cats06,unsamv2,best of 2^n masks,0.899,0.899,0.899,0.899
+39,dogs01,unsamv2,best of 2^n masks,0.882,0.882,0.945,0.949
+40,dogs01,unsamv2,best of 2^n masks,0.947,0.947,0.947,0.948
+41,dogs01,unsamv2,best of 2^n masks,0.839,0.839,0.839,0.839
+42,dogs02,unsamv2,best of 2^n masks,0.858,0.858,0.882,0.900
+43,dogs02,unsamv2,best of 2^n masks,0.913,0.913,0.933,0.937
+44,dogs02,unsamv2,best of 2^n masks,0.971,0.971,0.971,0.971
+45,farm01,unsamv2,best of 2^n masks,0.964,0.964,0.964,0.964
+46,farm01,unsamv2,best of 2^n masks,0.836,0.836,0.836,0.836
+47,farm01,unsamv2,best of 2^n masks,0.919,0.919,0.928,0.928
+48,farm01,unsamv2,best of 2^n masks,0.472,0.472,0.616,0.616
+49,farm01,unsamv2,best of 2^n masks,0.959,0.959,0.959,0.959
+50,giraffes01,unsamv2,best of 2^n masks,0.617,0.653,0.653,0.738
+51,giraffes01,unsamv2,best of 2^n masks,0.844,0.844,0.890,0.933
+52,giraffes01,unsamv2,best of 2^n masks,0.701,0.852,0.927,0.927
+53,giraffes01,unsamv2,best of 2^n masks,0.683,0.683,0.756,0.884
+54,giraffes01,unsamv2,best of 2^n masks,0.761,0.883,0.946,0.946
+55,giraffes01,unsamv2,best of 2^n masks,0.846,0.846,0.846,0.846
+56,goats01,unsamv2,best of 2^n masks,0.430,0.574,0.753,0.753
+57,goats01,unsamv2,best of 2^n masks,0.859,0.859,0.889,0.904
+58,goats01,unsamv2,best of 2^n masks,0.852,0.852,0.923,0.923
+59,goats01,unsamv2,best of 2^n masks,0.286,0.630,0.872,0.889
+60,goats01,unsamv2,best of 2^n masks,0.637,0.669,0.811,0.915
+61,goats01,unsamv2,best of 2^n masks,0.903,0.903,0.929,0.931
+62,goats01,unsamv2,best of 2^n masks,0.097,0.825,0.825,0.829
+63,goats01,unsamv2,best of 2^n masks,0.900,0.900,0.900,0.920
+64,goats01,unsamv2,best of 2^n masks,0.878,0.878,0.886,0.886
+65,horses02,unsamv2,best of 2^n masks,0.828,0.828,0.848,0.875
+66,horses02,unsamv2,best of 2^n masks,0.829,0.829,0.846,0.882
+67,horses02,unsamv2,best of 2^n masks,0.907,0.920,0.946,0.946
+68,horses02,unsamv2,best of 2^n masks,0.874,0.874,0.944,0.944
+69,horses02,unsamv2,best of 2^n masks,0.807,0.807,0.876,0.899
+70,horses02,unsamv2,best of 2^n masks,0.943,0.943,0.943,0.943
+71,horses04,unsamv2,best of 2^n masks,0.493,0.691,0.702,0.748
+72,horses04,unsamv2,best of 2^n masks,0.898,0.898,0.910,0.945
+73,horses04,unsamv2,best of 2^n masks,0.847,0.847,0.847,0.874
+74,horses04,unsamv2,best of 2^n masks,0.936,0.936,0.936,0.936
+75,horses04,unsamv2,best of 2^n masks,0.943,0.943,0.943,0.946
+76,horses04,unsamv2,best of 2^n masks,0.664,0.877,0.877,0.877
+77,horses04,unsamv2,best of 2^n masks,0.838,0.838,0.838,0.869
+78,horses04,unsamv2,best of 2^n masks,0.923,0.923,0.923,0.923
+79,horses05,unsamv2,best of 2^n masks,0.751,0.751,0.751,0.843
+80,horses05,unsamv2,best of 2^n masks,0.135,0.494,0.494,0.631
+81,horses05,unsamv2,best of 2^n masks,0.744,0.744,0.744,0.744
+82,horses05,unsamv2,best of 2^n masks,0.757,0.757,0.757,0.757
+83,horses05,unsamv2,best of 2^n masks,0.785,0.785,0.785,0.874
+84,horses05,unsamv2,best of 2^n masks,0.886,0.886,0.886,0.886
+85,horses05,unsamv2,best of 2^n masks,0.247,0.627,0.627,0.650
+86,horses05,unsamv2,best of 2^n masks,0.822,0.940,0.948,0.964
+87,horses05,unsamv2,best of 2^n masks,0.690,0.690,0.690,0.690
+88,horses05,unsamv2,best of 2^n masks,0.974,0.989,0.989,0.990
+89,horses05,unsamv2,best of 2^n masks,0.803,0.803,0.803,0.803
+90,horses05,unsamv2,best of 2^n masks,0.717,0.890,0.890,0.890
+91,lion01,unsamv2,best of 2^n masks,0.944,0.944,0.949,0.954
+92,lion01,unsamv2,best of 2^n masks,0.198,0.354,0.375,0.375
+93,lion01,unsamv2,best of 2^n masks,0.886,0.886,0.951,0.953
+94,lion01,unsamv2,best of 2^n masks,0.785,0.785,0.785,0.859
+95,lion01,unsamv2,best of 2^n masks,0.965,0.965,0.965,0.965
+96,lion01,unsamv2,best of 2^n masks,0.344,0.837,0.837,0.837
+97,marple12,unsamv2,best of 2^n masks,0.649,0.649,0.759,0.759
+98,marple12,unsamv2,best of 2^n masks,0.310,0.310,0.593,0.593
+99,marple12,unsamv2,best of 2^n masks,0.824,0.824,0.824,0.824
+100,marple12,unsamv2,best of 2^n masks,0.891,0.891,0.891,0.891
+101,marple12,unsamv2,best of 2^n masks,0.591,0.591,0.693,0.693
+102,marple12,unsamv2,best of 2^n masks,0.770,0.770,0.770,0.770
+103,marple12,unsamv2,best of 2^n masks,0.846,0.846,0.847,0.847
+104,marple12,unsamv2,best of 2^n masks,0.595,0.595,0.595,0.595
+105,marple12,unsamv2,best of 2^n masks,0.805,0.828,0.840,0.840
+106,marple2,unsamv2,best of 2^n masks,0.583,0.836,0.908,0.908
+107,marple2,unsamv2,best of 2^n masks,0.163,0.566,0.566,0.566
+108,marple2,unsamv2,best of 2^n masks,0.660,0.781,0.885,0.885
+109,marple2,unsamv2,best of 2^n masks,0.173,0.420,0.550,0.550
+110,marple2,unsamv2,best of 2^n masks,0.557,0.861,0.861,0.861
+111,marple2,unsamv2,best of 2^n masks,0.150,0.200,0.385,0.411
+112,marple4,unsamv2,best of 2^n masks,0.923,0.923,0.941,0.941
+113,marple4,unsamv2,best of 2^n masks,0.956,0.956,0.956,0.956
+114,marple4,unsamv2,best of 2^n masks,0.949,0.949,0.949,0.949
+115,marple6,unsamv2,best of 2^n masks,0.958,0.958,0.958,0.958
+116,marple6,unsamv2,best of 2^n masks,0.551,0.659,0.659,0.659
+117,marple6,unsamv2,best of 2^n masks,0.609,0.891,0.891,0.891
+118,marple6,unsamv2,best of 2^n masks,0.948,0.948,0.948,0.948
+119,marple6,unsamv2,best of 2^n masks,0.615,0.914,0.914,0.914
+120,marple7,unsamv2,best of 2^n masks,0.694,0.694,0.721,0.721
+121,marple7,unsamv2,best of 2^n masks,0.813,0.813,0.813,0.813
+122,marple7,unsamv2,best of 2^n masks,0.671,0.671,0.686,0.738
+123,marple7,unsamv2,best of 2^n masks,0.845,0.845,0.845,0.845
+124,marple9,unsamv2,best of 2^n masks,0.636,0.817,0.817,0.817
+125,marple9,unsamv2,best of 2^n masks,0.585,0.585,0.735,0.735
+126,marple9,unsamv2,best of 2^n masks,0.673,0.673,0.823,0.823
+127,marple9,unsamv2,best of 2^n masks,0.612,0.612,0.719,0.719
+128,marple9,unsamv2,best of 2^n masks,0.856,0.856,0.893,0.893
+129,marple9,unsamv2,best of 2^n masks,0.981,0.981,0.981,0.981
+130,people03,unsamv2,best of 2^n masks,0.865,0.865,0.865,0.865
+131,people03,unsamv2,best of 2^n masks,0.116,0.116,0.172,0.373
+132,people03,unsamv2,best of 2^n masks,0.883,0.883,0.916,0.916
+133,people03,unsamv2,best of 2^n masks,0.875,0.875,0.875,0.875
+134,people03,unsamv2,best of 2^n masks,0.019,0.377,0.377,0.568
+135,people1,unsamv2,best of 2^n masks,0.665,0.665,0.901,0.915
+136,people1,unsamv2,best of 2^n masks,0.748,0.748,0.928,0.928
+137,people1,unsamv2,best of 2^n masks,0.813,0.813,0.892,0.921
+138,people2,unsamv2,best of 2^n masks,0.755,0.755,0.760,0.871
+139,people2,unsamv2,best of 2^n masks,0.528,0.723,0.820,0.820
+140,people2,unsamv2,best of 2^n masks,0.892,0.892,0.937,0.937
+141,people2,unsamv2,best of 2^n masks,0.902,0.902,0.902,0.902
+142,people2,unsamv2,best of 2^n masks,0.956,0.956,0.956,0.956
+143,rabbits02,unsamv2,best of 2^n masks,0.945,0.945,0.945,0.950
+144,rabbits02,unsamv2,best of 2^n masks,0.278,0.906,0.906,0.906
+145,rabbits02,unsamv2,best of 2^n masks,0.702,0.702,0.776,0.931
+146,rabbits02,unsamv2,best of 2^n masks,0.947,0.947,0.947,0.947
+147,rabbits02,unsamv2,best of 2^n masks,0.844,0.844,0.940,0.944
+148,rabbits03,unsamv2,best of 2^n masks,0.961,0.961,0.961,0.962
+149,rabbits03,unsamv2,best of 2^n masks,0.750,0.928,0.928,0.960
+150,rabbits03,unsamv2,best of 2^n masks,0.966,0.966,0.966,0.966
+151,rabbits03,unsamv2,best of 2^n masks,0.954,0.954,0.956,0.957
+152,rabbits03,unsamv2,best of 2^n masks,0.911,0.911,0.911,0.916
+153,rabbits04,unsamv2,best of 2^n masks,0.933,0.933,0.933,0.951
+154,rabbits04,unsamv2,best of 2^n masks,0.884,0.884,0.884,0.884
+155,rabbits04,unsamv2,best of 2^n masks,0.804,0.804,0.804,0.804
+156,tennis,unsamv2,best of 2^n masks,0.616,0.616,0.880,0.880
+157,tennis,unsamv2,best of 2^n masks,0.925,0.925,0.925,0.925
+158,tennis,unsamv2,best of 2^n masks,0.793,0.793,0.912,0.920
+159,tennis,unsamv2,best of 2^n masks,0.901,0.901,0.901,0.901
+160,tennis,unsamv2,best of 2^n masks,0.386,0.824,0.824,0.869
+161,tennis,unsamv2,best of 2^n masks,0.509,0.709,0.752,0.773

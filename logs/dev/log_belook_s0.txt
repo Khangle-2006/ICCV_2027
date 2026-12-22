@@ -1,0 +1,3 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+{"step": 1000, "sec": 118, "loss": [0.0595, 0.1595, 0.0458, 0.0], "spelke_dev": {"all": 0.6262000203132629, "own": 0.6021000146865845}, "coco_dev": {"all": 0.5049999952316284, "own": 0.5001999735832214}, "davis_train": {"all": 0.5167999863624573, "grp": 0.45910000801086426, "own": 0.47269999980926514}}
+belook 0 params 715527

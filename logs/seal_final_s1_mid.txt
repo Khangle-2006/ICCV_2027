@@ -1,0 +1,9 @@
+2026-12-19 17:19:02 ask_motion_test ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:36:8
+motion_test final_s1_mid 62 objects | mid 69.8 68.4 68.9 68.5 | chance of yes 0.00 0.00 0.00 true 0.00 0.00 0.00 | 1366s
+2026-12-19 17:42:18 ask_motion_test final_s1_mid: done, 8 of 8 parts, 1396s
+2026-12-19 17:42:18 ask_spelke ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:36:8
+spelke final_s1_mid 66 objects | mid 66.7 68.0 70.8 73.5 | chance of yes 0.00 0.00 0.00 true 0.00 0.00 0.00 | 769s
+2026-12-19 17:55:35 ask_spelke final_s1_mid: done, 8 of 8 parts, 797s
+2026-12-19 17:55:35 ask_davis345 ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:36:8
+davis345 final_s1_mid 43 objects | mid 65.0 67.8 70.1 71.8 | chance of yes 0.00 0.00 0.00 true 0.00 0.00 0.00 | 429s
+2026-12-19 18:03:04 ask_davis345 final_s1_mid: done, 8 of 8 parts, 449s

@@ -1,0 +1,30 @@
+spelke_dev 29s
+coco_dev 70s
+davis_train 91s
+best                                      77.3  67.8  67.4  mean 70.84
+nearest, inner 1, weight 1                63.2  49.8  52.8  mean 55.26
+belief, inner 1, weight 1                 63.3  49.6  52.2  mean 55.03
+nearest, inner 1, weight 0.75             63.2  49.9  51.8  mean 55.00
+near x value, inner 1, weight 0.75        62.9  50.1  51.3  mean 54.79
+belief, inner 1, weight 0.75              62.7  50.1  51.5  mean 54.76
+nearest, inner 1, weight 0.5              63.1  50.2  50.8  mean 54.71
+near x value, inner 1, weight 1           62.5  49.5  52.0  mean 54.67
+belief, inner 1, weight 0.5               62.8  50.2  50.9  mean 54.64
+nearest, inner 0.5, weight 0.75           63.0  50.0  50.8  mean 54.60
+near x value, inner 1, weight 0.25        62.6  50.3  50.8  mean 54.57
+poke alone                                62.6  50.5  50.6  mean 54.56
+belief, inner 1, weight 0.25              62.8  50.1  50.8  mean 54.56
+nearest, inner 1, weight 0.25             62.7  50.3  50.7  mean 54.56
+nearest, inner 0.5, weight 0.5            62.8  50.2  50.7  mean 54.56
+near x value, inner 1, weight 0.5         62.6  50.4  50.7  mean 54.54
+nearest, inner 0.5, weight 0.25           62.6  50.3  50.7  mean 54.52
+near x value, inner 0.5, weight 0.75      62.7  50.0  50.8  mean 54.51
+nearest, inner 0.5, weight 1              62.9  49.7  50.9  mean 54.49
+near x value, inner 0.5, weight 0.25      62.6  50.3  50.5  mean 54.49
+near x value, inner 0.5, weight 0.5       62.7  50.1  50.6  mean 54.46
+poke alone, belief                        62.5  50.4  50.1  mean 54.37
+belief, inner 0.5, weight 0.5             62.4  50.0  50.7  mean 54.36
+belief, inner 0.5, weight 0.25            62.3  50.4  50.3  mean 54.34
+near x value, inner 0.5, weight 1         62.3  49.7  51.0  mean 54.31
+belief, inner 0.5, weight 0.75            62.1  49.7  50.4  mean 54.06
+belief, inner 0.5, weight 1               62.0  49.6  50.3  mean 53.98

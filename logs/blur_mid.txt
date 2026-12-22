@@ -1,0 +1,4 @@
+mid_s0 coco_dev 500 detail full | each look alone [50.4, 50.1, 48.9, 44.7] | four looks 54.1 | best region per look [68.1, 69.4, 68.0, 64.0] all 76.6
+mid_s0 coco_dev 500 detail 256 | each look alone [50.4, 50.1, 48.9, 44.7] | four looks 54.1 | best region per look [68.1, 69.4, 68.0, 64.0] all 76.6
+mid_s0 davis_train 500 detail full | each look alone [50.7, 49.7, 47.4, 41.3] | four looks 53.1 | best region per look [67.1, 71.5, 71.4, 65.5] all 78.1
+mid_s0 davis_train 500 detail 256 | each look alone [50.5, 51.0, 50.7, 44.5] | four looks 54.3 | best region per look [67.1, 71.4, 71.5, 65.3] all 78.1

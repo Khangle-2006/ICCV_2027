@@ -1,0 +1,7 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+R_c1368_s0 dev read 434s | one look / four looks judged separately / best region: {'spelke_dev': [0.6318, 0.6459, 0.8369], 'coco_dev': [0.4848, 0.5296, 0.7635], 'davis_train': [0.5066, 0.5415, 0.7653]}
+   readings: 1272s expected
+23996 training pokes 1718s
+a chain holds a thing of 1.3 .. 930 tokens with IoU [48.8, 48.8, 54.2, 56.7, 57.8, 62.0, 64.3, 66.6, 68.5, 69.5, 70.6, 70.5, 62.3, 56.3]
+A_c1368_s0 full         held-out motion: predicted/true/best [0.65, 0.578, 0.731, 0.572, 0.478, 0.668] | spelke [0.6566] coco [0.5248] davis [0.5343, 0.4604] 127s params 664961

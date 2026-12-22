@@ -1,0 +1,4 @@
+flow 904 540s
+pokes 904 with flow 904 poked token moves 186
+all tokens               IoU with the instance 56.7, with the group 55.4, with the better of the two 62.6
+weighted by confidence   IoU with the instance 62.3, with the group 59.2, with the better of the two 68.0

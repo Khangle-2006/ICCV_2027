@@ -1,0 +1,52 @@
+{
+ "argmax value (ours)": {
+  "spelke_dev": 63.20706009864807,
+  "coco_dev": 50.5859375,
+  "davis_train": 50.81597566604614
+ },
+ "most probable stop": {
+  "spelke_dev": 62.54180669784546,
+  "coco_dev": 49.463242292404175,
+  "davis_train": 49.60338771343231
+ },
+ "average map > 0.3": {
+  "spelke_dev": 60.98131537437439,
+  "coco_dev": 48.472920060157776,
+  "davis_train": 50.99501609802246
+ },
+ "average map > 0.5": {
+  "spelke_dev": 62.15203404426575,
+  "coco_dev": 49.64470863342285,
+  "davis_train": 50.645965337753296
+ },
+ "average map > 0.7": {
+  "spelke_dev": 57.893043756484985,
+  "coco_dev": 47.022318840026855,
+  "davis_train": 46.458035707473755
+ },
+ "RankIoU on the average map": {
+  "spelke_dev": 62.19198703765869,
+  "coco_dev": 48.264190554618835,
+  "davis_train": 51.2920618057251
+ },
+ "RankDice on the average map": {
+  "spelke_dev": 62.19198703765869,
+  "coco_dev": 48.264190554618835,
+  "davis_train": 51.2920618057251
+ },
+ "Otsu on the average map": {
+  "spelke_dev": 62.81895637512207,
+  "coco_dev": 48.84359836578369,
+  "davis_train": 51.5873908996582
+ },
+ "one fixed size (chosen on this set)": {
+  "spelke_dev": 44.614678621292114,
+  "coco_dev": 33.45282971858978,
+  "davis_train": 41.03507399559021
+ },
+ "best stop (oracle)": {
+  "spelke_dev": 77.1145224571228,
+  "coco_dev": 68.31614375114441,
+  "davis_train": 66.20946526527405
+ }
+}

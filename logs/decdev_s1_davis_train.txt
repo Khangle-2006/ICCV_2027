@@ -1,0 +1,1 @@
+dec_s1 davis_train 904 {'first, 1 look, ours': 51.2, 'first, 1 look, plain': 49.2, 'first, 1 look, token': 47.3, 'first, 4 look, ours': 53.4, 'first, 4 look, plain': 51.9, 'first, 4 look, token': 50.4, 'best of, overlap': [53.4, 58.7, 62.3, 64.4, 65.9, 66.9], 'best of, top': [53.4, 56.9, 59.1, 60.9, 62.6, 63.8]} 410s

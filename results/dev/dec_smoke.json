@@ -1,0 +1,1 @@
+{"dev": {"spelke_dev": {"chosen": [0.3172999918460846], "one_look": 0.0518, "best": 0.4026}}, "npar": 1738501, "args": {"backbone": "dinov3_sp", "extra": "", "data": "p0", "sets": "spelke_dev", "steps": 12, "bs": 8, "P": 4, "nl": 2, "seed": 0, "d": 128, "trunk": 3, "layers": 5, "multi": 3, "maxclips": 0, "lr": 0.001, "drop": 0.1, "frac": 0.35}}

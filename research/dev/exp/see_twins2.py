@@ -1,0 +1,10 @@
+"""both batch makers with copies: shapes, and what the targets look like"""
+import sys; S = sys.argv[1]; sys.path.insert(0, S + '/r5/code'); import numpy as np, torch, cv2, aug9, gh, time
+class Bare:
+    ps = 16
+    def __call__(s, x): s.x = x; return x
+torch.manual_seed(5); np.random.seed(5); dev = 'cpu'; bb = Bare(); D = aug9.Aug8(S, ['p0'], dev=dev, bb=bb); D.twin = 1.; out = []
+(tok, y, v, pw, tid, I) = D.batch(6, .5); pk = torch.multinomial(pw + 1e-12, 8, replacement=True); tw = tid.gather(1, pk) >= 100; pk = torch.where(tw.any(1), pk.gather(1, tw.float().argmax(1, keepdim=True))[:, 0], pk[:, 0])[:, None]; l, on = gh.evidence(y, v, pk); l = torch.where(tid[:, None] == tid.gather(1, pk)[..., None], l, torch.full_like(l, -6.)); l = gh.connect(l, pk, 32, 32)[:, 0]; print('stage 1: share of tokens that belong to a copy', [round(float(x), 3) for x in (tid >= 100).float().mean(1)])
+def draw(I, l, pk, T):
+    a = (I.permute(1, 2, 0).numpy() * 255).clip(0, 255).astype(np.uint8); a = cv2.resize(a, (256, 256), interpolation=cv2.INTER_AREA); m = l.reshape(T, T).numpy(); o = a.astype(float); g = cv2.resize((m > 2).astype(np.uint8), (256, 256), interpolation=cv2.INTER_NEAREST) > 0; w = cv2.resize((np.abs(m) <= 2).astype(np.uint8), (256, 256), interpolation=cv2.INTER_NEAREST) > 0; o[g] = o[g] * .5 + np.array([37, 125, 224]) * .5; o[w] = o[w] * .6 + np.array([240, 200, 40]) * .4; o = o.clip(0, 255).astype(np.uint8).copy(); cv2.circle(o, (int((pk % T + .5) * 256 / T), int((pk // T + .5) * 256 / T)), 4, (255, 80, 0), -1); return np.concatenate([a, o], 0)
+r1 = np.concatenate([draw(I[i], l[i], int(pk[i, 0]), 32) for i in range(6)], 1); t = time.time(); L, w, nb = D.batch8(6, 2); X = L[0]; print('stage 2: zooms', [round(q['zoom'], 2) for q in L], 'mosaics', nb.tolist(), 'weights', w.tolist(), f'{time.time() - t:.1f}s'); r2 = np.concatenate([draw(X['img'][i], X['llr'][i, 0], int(X['pk'][i, 0]), 32) for i in range(6)], 1); cv2.imwrite(sys.argv[2], cv2.cvtColor(np.concatenate([r1, r2], 0), cv2.COLOR_RGB2BGR))

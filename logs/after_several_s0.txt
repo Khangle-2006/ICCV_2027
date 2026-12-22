@@ -1,0 +1,11 @@
+spelke_dev
+coco_dev
+davis_train
+looks chosen, trusted look     looks [2.27, 2.44, 2.77] | best of 1 2 3 4 6 8: mean [59.1, 64.35, 67.89, 69.15, 70.79, 71.4] | three [74.0, 64.9, 64.9] four [75.2, 66.2, 66.1]
+first by the average belief, looks chosen looks [2.27, 2.44, 2.77] | best of 1 2 3 4 6 8: mean [58.93, 58.93, 58.93, 58.93, 58.93, 58.93] | three [65.1, 54.7, 56.9] four [65.1, 54.7, 56.9]
+overlap below one half, looks chosen looks [2.27, 2.44, 2.77] | best of 1 2 3 4 6 8: mean [59.1, 64.23, 67.1, 68.28, 69.67, 70.02] | three [72.7, 63.8, 64.8] four [73.6, 65.1, 66.1]
+looks chosen, average belief   looks [2.27, 2.44, 2.77] | best of 1 2 3 4 6 8: mean [59.1, 64.61, 68.06, 69.73, 71.45, 72.29] | three [74.0, 64.9, 65.3] four [75.7, 66.5, 67.0]
+all looks, trusted look        looks [4.0, 4.0, 4.0] | best of 1 2 3 4 6 8: mean [58.66, 63.97, 67.31, 68.73, 70.39, 71.02] | three [73.9, 64.0, 64.0] four [75.0, 65.6, 65.7]
+first by the average belief, all looks looks [4.0, 4.0, 4.0] | best of 1 2 3 4 6 8: mean [57.04, 57.04, 57.04, 57.04, 57.04, 57.04] | three [62.8, 52.8, 55.5] four [62.8, 52.8, 55.5]
+overlap below one half, all looks looks [4.0, 4.0, 4.0] | best of 1 2 3 4 6 8: mean [58.66, 63.95, 66.93, 68.39, 69.76, 70.11] | three [73.0, 63.2, 64.5] four [74.3, 65.1, 65.8]
+all looks, average belief      looks [4.0, 4.0, 4.0] | best of 1 2 3 4 6 8: mean [58.66, 64.18, 67.17, 69.23, 71.37, 72.2] | three [73.3, 63.6, 64.6] four [75.5, 65.7, 66.5]

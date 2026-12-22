@@ -1,0 +1,4 @@
+mid_s0 longer side   168:0 mean 59.80 | spelke_dev one 63.6 separate 66.2 joint 67.0 best 83.3 | coco_dev one 50.4 separate 54.4 joint 54.4 best 75.8 | davis_train one 51.7 separate 57.0 joint 58.0/53.3 best 75.8
+mid_s0 longer side   168:1 mean 59.88 | spelke_dev one 63.6 separate 65.8 joint 67.3 best 83.8 | coco_dev one 50.4 separate 54.8 joint 54.9 best 76.5 | davis_train one 51.7 separate 55.3 joint 57.4/51.7 best 77.3
+mid_s0 longer side   128:0 mean 58.84 | spelke_dev one 63.4 separate 67.0 joint 66.0 best 82.8 | coco_dev one 50.2 separate 53.8 joint 53.1 best 75.2 | davis_train one 51.4 separate 56.2 joint 57.4/54.3 best 74.6
+mid_s0 longer side   256:0 mean 60.08 | spelke_dev one 62.7 separate 64.9 joint 66.8 best 83.9 | coco_dev one 50.9 separate 54.1 joint 55.1 best 76.6 | davis_train one 51.3 separate 55.9 joint 58.4/51.4 best 76.9

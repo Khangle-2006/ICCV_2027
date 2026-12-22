@@ -1,0 +1,33 @@
+2026-12-19 19:56:19 off_all ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=93d98c328ce1 gpu:50-55
+final_s2 all: 547 images 2504 segments 956s | AR 0.4975 [0.476, 0.519] | mIoU A 0.6604 [0.647, 0.673] | mIoU B 0.6547 [0.641, 0.667] | strict mIoU 0.6545 [0.641, 0.667] | strict AR 0.4971 [0.476, 0.518]
+2026-12-19 20:12:29 off_all final_s2: done, 1 of 1 parts, 971s
+2026-12-19 20:12:29 one_fbms_test ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=93d98c328ce1 gpu:50-55
+fbms_test          final_s2                 N 162 tokens 66.7 pixels 67.7 best of 2 74.0 of 3 76.9 of 3 76.9 | predicted 68.7 | 132s
+2026-12-19 20:14:48 one_fbms_test final_s2: done, 1 of 1 parts, 139s
+2026-12-19 20:14:48 one_cocopan ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=93d98c328ce1 gpu:50-55
+cocopan            final_s2                 N 4461 tokens 38.5 pixels 39.0 best of 2 44.7 of 3 48.9 of 6 54.2 | predicted 55.5 | 2777s
+cocopan     thing  final_s2                 N 2857 tokens 37.5 pixels 38.0 best of 2 44.0 of 3 47.9 of 6 53.5 | predicted 56.3 | 2777s
+cocopan     stuff  final_s2                 N 1604 tokens 40.4 pixels 40.7 best of 2 46.0 of 3 50.5 of 6 55.5 | predicted 54.2 | 2777s
+2026-12-19 21:01:25 one_cocopan final_s2: done, 1 of 1 parts, 2797s
+2026-12-19 21:01:25 one_pin_val ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=93d98c328ce1 gpu:50-55
+pin_val     part   final_s2                 N 1213 tokens 41.5 pixels 41.3 best of 2 50.4 of 3 54.3 of 10 61.0 | predicted 61.0 | 1902s
+pin_val     whole  final_s2                 N 399 tokens 64.5 pixels 65.9 best of 2 71.7 of 3 76.3 of 10 82.2 | predicted 66.0 | 1902s
+2026-12-19 21:33:20 one_pin_val final_s2: done, 1 of 1 parts, 1914s
+2026-12-19 21:33:20 one_motion_test ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=46c5835e504a gpu:50-55
+motion_test        final_s2                 N 1863 tokens 67.6 pixels 65.0 best of 2 72.6 of 3 75.2 of 3 75.2 | predicted 65.0 | 1123s
+2026-12-19 21:52:15 one_motion_test final_s2: done, 1 of 1 parts, 1135s
+2026-12-19 21:52:15 one_pinpub_val ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=46c5835e504a gpu:50-55
+pinpub_val  part   final_s2                 N 1534 tokens 35.4 pixels 35.4 best of 2 43.4 of 3 48.1 of 10 57.1 | predicted 59.4 | 1437s
+  for kd in kinds: r = R[[str(q).startswith(kd) for q in gr]]; w = (np.mean([r[gr == c].mean(0) for c in np.unique(gr)], 0) if st.startswith(('fbms', 'motion')) else r.mean(0)) * 100; print(f'{st:12s}{kd:6s} {tag:24s} N {len(r)} tokens {w[0]:.1f} pixels {w[1]:.1f} best of 2 {w[2]:.1f} of 3 {w[3]:.1f} of {NM} {w[NM]:.1f} | predicted {w[-1]:.1f} | {time.time() - t0:.0f}s', flush=True)
+  ret = um.true_divide(
+pinpub_val  whole  final_s2                 N 0 tokens nan pixels nan best of 2 nan of 3 nan of 10 nan | predicted nan | 1437s
+2026-12-19 22:16:24 one_pinpub_val final_s2: done, 1 of 1 parts, 1449s
+2026-12-19 22:16:24 ask_spelke ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=46c5835e504a gpu:50-55
+spelke final_s2 528 objects | cut 64.6 69.4 71.9 74.4 | half 64.6 67.6 70.3 73.7 | random 64.6 66.4 67.6 69.4 | user 64.6 72.0 75.8 78.4 | set 64.6 70.6 75.1 78.8 | chance of yes 0.50 0.50 0.45 true 0.60 0.59 0.51 | 690s
+2026-12-19 22:28:04 ask_spelke final_s2: done, 1 of 1 parts, 699s
+2026-12-19 22:28:04 ask_davis345 ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=46c5835e504a gpu:50-55
+davis345 final_s2 345 objects | cut 67.1 70.7 73.6 74.8 | half 67.1 69.4 72.5 74.1 | random 67.1 68.0 69.2 70.7 | user 67.1 71.6 74.2 75.5 | set 67.1 70.8 75.7 78.8 | chance of yes 0.52 0.50 0.48 true 0.81 0.67 0.53 | 472s
+2026-12-19 22:36:00 ask_davis345 final_s2: done, 1 of 1 parts, 476s
+2026-12-19 22:36:00 ask_motion_test ours R_full_s2+final_s2 R_full_s2:7daa8fde0bc0 final_s2:8a606b94efcc CAP=256 code=46c5835e504a gpu:50-55
+motion_test final_s2 500 objects | cut 66.5 67.7 68.7 68.9 | half 66.5 68.0 68.7 69.2 | random 66.5 66.7 65.7 66.7 | user 66.5 74.3 78.9 80.1 | set 66.5 73.3 77.5 80.7 | chance of yes 0.52 0.52 0.49 true 0.29 0.41 0.41 | 690s
+2026-12-19 22:47:36 ask_motion_test final_s2: done, 1 of 1 parts, 696s

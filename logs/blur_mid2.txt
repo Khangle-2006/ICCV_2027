@@ -1,0 +1,2 @@
+mid_s0 davis_train 500 detail 144 | each look alone [51.6, 54.5, 53.3, 46.7] | four looks 56.6 | best region per look [67.3, 71.1, 71.5, 65.1] all 77.8
+mid_s0 davis_train 500 detail 200 | each look alone [51.2, 53.1, 52.0, 45.7] | four looks 55.3 | best region per look [67.2, 71.4, 71.6, 65.3] all 78.0

@@ -1,0 +1,1 @@
+dec_s2 coco_dev 3144 {'first, 1 look, ours': 48.8, 'first, 1 look, plain': 47.8, 'first, 1 look, token': 46.6, 'first, 4 look, ours': 50.9, 'first, 4 look, plain': 50.4, 'first, 4 look, token': 49.5, 'best of, overlap': [50.9, 56.0, 59.2, 61.2, 62.5, 63.3], 'best of, top': [50.9, 54.5, 56.8, 58.8, 60.1, 61.2]} 2040s

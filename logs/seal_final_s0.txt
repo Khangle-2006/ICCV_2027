@@ -1,0 +1,80 @@
+2026-12-19 13:34:36 off_all ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=ad18febb1471 gpu:50-55
+final_s0 all: 547 images 2504 segments 779s | AR 0.4407 [0.423, 0.457] | mIoU A 0.5610 [0.549, 0.573] | mIoU B 0.5465 [0.534, 0.558] | strict mIoU 0.0688 [0.057, 0.081] | strict AR 0.0417 [0.032, 0.053]
+2026-12-19 13:47:59 off_all final_s0: done, 1 of 1 parts, 803s
+2026-12-19 13:47:59 one_fbms_test ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=ad18febb1471 gpu:50-55
+2026-12-19 13:51:50 off_all ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 gpu:50-55
+final_s0 all: 547 images 2504 segments 708s | AR 0.5490 [0.528, 0.571] | mIoU A 0.6881 [0.674, 0.701] | mIoU B 0.6815 [0.668, 0.695] | strict mIoU 0.6812 [0.667, 0.695] | strict AR 0.5485 [0.527, 0.570]
+2026-12-19 14:03:51 off_all final_s0: done, 1 of 1 parts, 721s
+2026-12-19 14:03:51 one_fbms_test ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 gpu:50-55
+fbms_test          final_s0                 N 162 tokens 67.3 pixels 68.6 best of 2 73.8 of 3 77.6 of 3 77.6 | predicted 70.6 | 90s
+2026-12-19 14:05:29 one_fbms_test final_s0: done, 1 of 1 parts, 99s
+2026-12-19 14:05:29 one_cocopan ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 gpu:50-55
+2026-12-19 14:34:17 noc_grabcut ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 cpu:27:8
+grabcut    N 6 IoU@1 67.3 @2 85.5 @3 86.4 @5 91.7 @20 94.8 | NoC80 2.17 NoC85 2.50 NoC90 3.00 348s
+2026-12-19 14:40:51 noc_grabcut final_s0: done, 8 of 8 parts, 394s
+2026-12-19 14:40:51 noc_berkeley ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 cpu:27:8
+2026-12-19 14:52:12 one_motion_test ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 cpu:36:8
+berkeley   N 12 IoU@1 77.7 @2 84.2 @3 81.9 @5 83.7 @20 90.8 | NoC80 3.08 NoC85 4.75 NoC90 9.75 652s
+2026-12-19 14:53:36 noc_berkeley final_s0: done, 8 of 8 parts, 765s
+2026-12-19 14:53:36 noc_davis345 ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 cpu:27:8
+cocopan            final_s0                 N 4461 tokens 38.2 pixels 38.8 best of 2 44.7 of 3 48.8 of 6 54.0 | predicted 57.7 | 3253s
+cocopan     thing  final_s0                 N 2857 tokens 37.1 pixels 37.8 best of 2 44.2 of 3 48.0 of 6 53.4 | predicted 58.8 | 3253s
+cocopan     stuff  final_s0                 N 1604 tokens 40.2 pixels 40.6 best of 2 45.6 of 3 50.3 of 6 55.2 | predicted 55.9 | 3253s
+2026-12-19 14:59:50 one_cocopan final_s0: done, 1 of 1 parts, 3261s
+2026-12-19 14:59:50 one_pin_val ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 gpu:50-55
+pin_val     part   final_s0                 N 1213 tokens 42.8 pixels 43.2 best of 2 51.3 of 3 55.2 of 10 61.8 | predicted 63.0 | 1869s
+pin_val     whole  final_s0                 N 399 tokens 63.1 pixels 64.5 best of 2 70.6 of 3 75.5 of 10 81.5 | predicted 67.5 | 1869s
+2026-12-19 15:31:17 one_pin_val final_s0: done, 1 of 1 parts, 1886s
+one_motion_test final_s0: already scored or being scored
+noc_grabcut final_s0: already scored or being scored
+noc_berkeley final_s0: already scored or being scored
+noc_davis345 final_s0: already scored or being scored
+2026-12-19 15:31:17 one_pinpub_val ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 gpu:50-55
+davis345   N 43 IoU@1 68.8 @2 77.0 @3 77.9 @5 80.7 @20 86.6 | NoC80 5.16 NoC85 7.84 NoC90 12.67 2217s
+2026-12-19 15:32:02 noc_davis345 final_s0: done, 8 of 8 parts, 2306s
+2026-12-19 15:32:02 noc_sbd ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 cpu:27:8
+motion_test        final_s0                 N 232 tokens 67.7 pixels 65.7 best of 2 73.7 of 3 75.5 of 3 75.5 | predicted 66.6 | 3028s
+2026-12-19 15:46:17 one_motion_test final_s0: done, 8 of 8 parts, 3246s
+2026-12-19 15:46:17 ask_motion_test ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 cpu:36:8
+pinpub_val  part   final_s0                 N 1534 tokens 35.0 pixels 35.3 best of 2 42.3 of 3 47.2 of 10 56.0 | predicted 60.7 | 2027s
+  for kd in kinds: r = R[[str(q).startswith(kd) for q in gr]]; w = (np.mean([r[gr == c].mean(0) for c in np.unique(gr)], 0) if st.startswith(('fbms', 'motion')) else r.mean(0)) * 100; print(f'{st:12s}{kd:6s} {tag:24s} N {len(r)} tokens {w[0]:.1f} pixels {w[1]:.1f} best of 2 {w[2]:.1f} of 3 {w[3]:.1f} of {NM} {w[NM]:.1f} | predicted {w[-1]:.1f} | {time.time() - t0:.0f}s', flush=True)
+  ret = um.true_divide(
+pinpub_val  whole  final_s0                 N 0 tokens nan pixels nan best of 2 nan of 3 nan of 10 nan | predicted nan | 2027s
+2026-12-19 16:05:16 one_pinpub_val final_s0: done, 1 of 1 parts, 2039s
+noc_sbd final_s0: already scored or being scored
+2026-12-19 16:05:16 ask_spelke ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=552fb23414c3 gpu:50-55
+motion_test final_s0 62 objects | cut 69.9 68.8 69.6 68.5 | half 69.9 69.4 71.7 71.3 | random 69.9 67.6 67.8 68.1 | user 69.9 76.1 82.3 84.9 | set 69.9 77.0 80.1 82.5 | chance of yes 0.54 0.53 0.52 true 0.23 0.29 0.42 | 1220s
+2026-12-19 16:07:30 ask_motion_test final_s0: done, 8 of 8 parts, 1273s
+sbd        N 62 IoU@1 56.7 @2 67.0 @3 71.2 @5 73.3 @20 83.0 | NoC80 7.27 NoC85 9.53 NoC90 14.11 3026s
+2026-12-19 16:23:09 noc_sbd final_s0: done, 8 of 8 parts, 3067s
+spelke final_s0 528 objects | cut 66.7 71.6 73.9 75.5 | half 66.7 70.0 72.8 74.8 | random 66.7 69.3 69.2 70.6 | user 66.7 75.8 80.0 81.8 | set 66.7 72.7 77.0 80.0 | chance of yes 0.50 0.50 0.46 true 0.53 0.59 0.47 | 1225s
+2026-12-19 16:28:03 ask_spelke final_s0: done, 1 of 1 parts, 1368s
+2026-12-19 16:28:03 ask_davis345 ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=93d98c328ce1 gpu:50-55
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/ask9.py", line 18, in <module>
+    js = q[a:a + B]; s0 = m.start(I, im[js], [[C[j]] for j in js]); m.read(s0)
+                                                                    ^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/engine9.py", line 135, in read
+    gr = n9.Grown(u, l['th'], l['tw'], idx[:, :, 0], W, R, f=f, **(dict(idx=idx, sign=sg, valid=va) if many else {})); q = s.R.halt(gr, h=None if l['h'] is None else l['h'][i])[0]; w = reader9.flags(gr, l['edge'][:, None]); npos = ((sg > 0) & va).sum(-1); out.append(dict(shell=gr.shell[:, 0], R=gr.R[:, 0], ks=gr.ks, q=q[:, 0], z=s.R.halt.state[:, 0], w=w[:, 0], bar=(gr.ks[None] < npos)))
+                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/nets9.py", line 86, in forward
+    B, P, N = gr.shell.shape; K = gr.K; cur = (gr.curves() if s.use[0] else torch.zeros(B, P, K, gh.NF, device=gr.f.device)) if cur is None else cur; cur = torch.cat([cur, gr.contour()], -1) if s.bars else cur; lk = gr.ks.float().log()[:, None] * torch.arange(1, 9, device=cur.device) * 0.45
+                                               ^^^^^^^^^^^
+  File "<ROUND4>/research/gh.py", line 76, in curves
+    nx = torch.cat([lr[:, :, 1:], lr[:, :, -1:]], 2); c8 = (u[:, g['e8'][0]] * u[:, g['e8'][1]]).sum(-1); nb = s.cut(g['e8'], torch.ones_like(c8)); con = s.cut(g['e8'], 1 - c8) / nb.clamp_min(1)
+                                                            ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 70.00 MiB. GPU 0 has a total capacity of 15.89 GiB of which 7.44 MiB is free. Including non-PyTorch memory, this process has 1.63 GiB memory in use. Of the allocated memory 1.08 GiB is allocated by PyTorch, and 219.01 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-12-19 16:30:22 ask_davis345 final_s0: FAILED [1]
+ask_motion_test final_s0: already scored or being scored
+2026-12-19 16:57:17 ask_davis345 ours R_full_s0+final_s0 R_full_s0:089183c1f3b7 final_s0:a4dc294c8d59 CAP=256 code=93d98c328ce1 cpu:36:8
+davis345 final_s0 43 objects | cut 69.7 72.2 73.8 72.9 | half 69.7 71.8 73.6 73.1 | random 69.7 69.4 72.4 71.6 | user 69.7 75.9 76.9 81.0 | set 69.7 73.0 76.1 78.6 | chance of yes 0.54 0.50 0.48 true 0.79 0.67 0.47 | 836s
+2026-12-19 17:12:02 ask_davis345 final_s0: done, 8 of 8 parts, 884s

@@ -1,0 +1,6 @@
+"""Score a model on one of the stored sets.   usage: evset.py S READER STAGE2 SET [max] [part nparts]   env TOKEN=1: token borders; BS"""
+import sys, os, time; S, rd, s2, st = sys.argv[1:5]; mx = int(sys.argv[5]) if len(sys.argv) > 5 else 10 ** 9; part, nparts = (int(sys.argv[6]), int(sys.argv[7])) if len(sys.argv) > 7 else (0, 1)
+sys.path[:0] = [S + '/r5/code']; os.environ.setdefault('KK_ROOT', S + '/r3work'); import engine, looks, numpy as np
+eng = engine.Engine(S, rd, None if s2 == 'none' else s2, frac=float(os.environ.get('FRAC', .4))); imgs, im, cen, masks, grp, g0 = looks.base(S, st); n = len(im); sel = np.arange(n) if n <= mx else np.sort(np.random.default_rng(0).permutation(n)[:mx]); sel = sel[part::nparts]; t0 = time.time()
+r = eng.run(imgs, im[sel], cen[sel], gt=lambda j: masks(sel[j]), g0=g0, token=bool(int(os.environ.get('TOKEN', 0))), bs=int(os.environ.get('BS', 16)), verbose=False); tag = os.environ.get('TAG', f'{os.path.basename(rd)}+{os.path.basename(s2)}')
+np.savez(f'{S}/r5/ev_{st}_{tag}' + (f'_p{part}' if nparts > 1 else '') + '.npz', sel=sel, group=np.asarray(grp)[sel], img=im[sel], **{k: r[k] for k in ('iou', 'value', 'pick')}); print(st, tag, len(sel), 'IoU', r['iou'].mean(0).round(4), f'{time.time() - t0:.0f}s', flush=True)

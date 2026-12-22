@@ -1,0 +1,56 @@
+{
+ "device": "Tesla P100-PCIE-16GB",
+ "torch": "2.2.2+cu118",
+ "parameters": {
+  "frozen": 28683264,
+  "springs_and_reader": 1232804,
+  "across": 664833
+ },
+ "weights_MB": {
+  "frozen": 109.4,
+  "learned": 7.2
+ },
+ "looks_1": {
+  "ms": 72.4,
+  "peak_MB": 157.9
+ },
+ "looks_2": {
+  "ms": 107.1,
+  "peak_MB": 175.7
+ },
+ "looks_3": {
+  "ms": 144.7,
+  "peak_MB": 189.2
+ },
+ "looks_4": {
+  "ms": 186.3,
+  "peak_MB": 203.5
+ },
+ "two_looks_then": {
+  "answer_tokens": 5.9,
+  "answer_pixels": 36.0,
+  "alternatives_3": 114.0,
+  "question_and_reply": 8.4,
+  "next_click": 22.7
+ },
+ "decoder": {
+  "parameters": 1836805,
+  "weights_MB": 7.0,
+  "looks_1": {
+   "ms": 73.5,
+   "peak_MB": 155.8
+  },
+  "looks_2": {
+   "ms": 109.2,
+   "peak_MB": 162.7
+  },
+  "looks_3": {
+   "ms": 150.8,
+   "peak_MB": 163.9
+  },
+  "looks_4": {
+   "ms": 180.3,
+   "peak_MB": 163.9
+  }
+ }
+}

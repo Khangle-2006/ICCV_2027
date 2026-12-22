@@ -1,0 +1,36 @@
+2026-12-19 21:17:00 off_all dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a cpu:4:8
+dec_s0 all: 68 images 292 segments 10173s | AR 0.4822 [0.421, 0.541] | mIoU A 0.6464 [0.606, 0.683] | mIoU B 0.6368 [0.597, 0.674] | strict mIoU 0.6362 [0.597, 0.674] | strict AR 0.4790 [0.417, 0.538]
+2026-12-20 00:26:17 off_all dec_s0: done, 8 of 8 parts, 11357s
+2026-12-20 00:26:17 one_fbms_test dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a cpu:4:8
+fbms_test          dec_s0                   N 20 tokens 58.1 pixels 60.8 best of 2 65.4 of 3 67.6 of 3 67.6 | predicted 62.8 | 317s
+2026-12-20 00:31:51 one_fbms_test dec_s0: done, 8 of 8 parts, 333s
+2026-12-20 00:31:51 one_motion_test dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a cpu:4:8
+2026-12-20 01:09:38 one_davis345 dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a gpu:64-67
+davis345           dec_s0                   N 345 tokens 62.1 pixels 65.4 best of 2 68.9 of 3 72.3 of 3 72.3 | predicted 67.4 | 134s
+2026-12-20 01:12:00 one_davis345 dec_s0: done, 1 of 1 parts, 142s
+2026-12-20 01:12:00 one_pin_val dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a gpu:64-67
+pin_val     part   dec_s0                   N 1213 tokens 43.3 pixels 44.7 best of 2 51.3 of 3 55.5 of 10 60.8 | predicted 58.7 | 868s
+pin_val     whole  dec_s0                   N 399 tokens 55.1 pixels 56.6 best of 2 61.7 of 3 66.2 of 10 74.7 | predicted 63.1 | 868s
+2026-12-20 01:26:34 one_pin_val dec_s0: done, 1 of 1 parts, 874s
+2026-12-20 01:26:34 one_cocopan dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a gpu:64-67
+cocopan            dec_s0                   N 4461 tokens 35.2 pixels 36.7 best of 2 42.0 of 3 45.0 of 6 48.9 | predicted 53.7 | 1845s
+cocopan     thing  dec_s0                   N 2857 tokens 35.3 pixels 37.1 best of 2 42.3 of 3 45.4 of 6 49.1 | predicted 54.1 | 1845s
+cocopan     stuff  dec_s0                   N 1604 tokens 35.0 pixels 36.0 best of 2 41.5 of 3 44.3 of 6 48.6 | predicted 53.0 | 1845s
+2026-12-20 01:57:23 one_cocopan dec_s0: done, 1 of 1 parts, 1849s
+2026-12-20 01:57:23 one_sbd dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a gpu:64-67
+sbd                dec_s0                   N 500 tokens 49.3 pixels 51.4 best of 2 56.5 of 3 59.7 of 3 59.7 | predicted 58.1 | 336s
+2026-12-20 02:03:06 one_sbd dec_s0: done, 1 of 1 parts, 342s
+2026-12-20 02:03:06 one_grabcut dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a gpu:64-67
+grabcut            dec_s0                   N 50 tokens 69.1 pixels 71.8 best of 2 73.3 of 3 77.6 of 3 77.6 | predicted 69.5 | 29s
+2026-12-20 02:03:45 one_grabcut dec_s0: done, 1 of 1 parts, 40s
+2026-12-20 02:03:45 one_berkeley dec dec_s0 dec_s0:a759d279b826 CAP=256 code=46c5835e504a gpu:64-67
+berkeley           dec_s0                   N 100 tokens 62.5 pixels 65.3 best of 2 67.8 of 3 75.0 of 3 75.0 | predicted 66.7 | 47s
+2026-12-20 02:04:45 one_berkeley dec_s0: done, 1 of 1 parts, 60s
+motion_test        dec_s0                   N 232 tokens 69.7 pixels 69.0 best of 2 74.6 of 3 77.3 of 3 77.3 | predicted 62.4 | 5656s
+2026-12-20 02:28:10 one_motion_test dec_s0: done, 8 of 8 parts, 6979s
+one_grabcut dec_s0: already scored or being scored
+one_berkeley dec_s0: already scored or being scored
+one_davis345 dec_s0: already scored or being scored
+one_pin_val dec_s0: already scored or being scored
+one_cocopan dec_s0: already scored or being scored
+one_sbd dec_s0: already scored or being scored

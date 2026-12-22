@@ -1,0 +1,20 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+   100/1863 images 170s
+   200/1863 images 294s
+   300/1863 images 415s
+   400/1863 images 544s
+   500/1863 images 653s
+   600/1863 images 763s
+   700/1863 images 883s
+   800/1863 images 1005s
+   900/1863 images 1127s
+   1000/1863 images 1227s
+   1100/1863 images 1344s
+   1200/1863 images 1460s
+   1300/1863 images 1575s
+   1400/1863 images 1691s
+   1500/1863 images 1805s
+   1600/1863 images 1915s
+   1700/1863 images 2023s
+   1800/1863 images 2122s
+motion_test sam21_l 1863 pokes 1863 images | own choice 49.7 largest 41.7 best of 3 66.4 single 49.7 | 2185s peak 1.42 GiB

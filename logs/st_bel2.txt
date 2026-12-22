@@ -1,0 +1,5 @@
+mid_s0 dev read 3s | one look / four looks judged separately / best region: {'spelke_dev': [0.6268, 0.6491, 0.8387], 'coco_dev': [0.5087, 0.5412, 0.7655], 'davis_train': [0.4951, 0.516, 0.7737]}
+24000 training pokes 6s
+beliefs ready; true curves of training pokes are fitted with mean error 0.0155 mass 0.83 8s
+bel2_s0 smooth       held-out motion: predicted/true/best [0.864, 0.608, 0.749, 0.617, 0.573, 0.693] | spelke [0.6569] coco [0.5481] davis [0.5139, 0.4187] 140s params 665090
+bel2_s0 none         held-out motion: predicted/true/best [0.991, 0.594, 0.749, 0.577, 0.565, 0.693] | spelke [0.6399] coco [0.5375] davis [0.5136, 0.4211] 81s params 665090

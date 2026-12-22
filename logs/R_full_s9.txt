@@ -1,0 +1,8 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+dinov3_sp seed 9: clips 5676, anchors 11032, with motion 5471; load 11s
+31s at step 20, peak GiB 1.0
+R_full       {"step": 800, "sec": 923, "value": 0.0560000017285347, "regret": 0.21170000731945038, "order": 0.26010000705718994, "pen": 0.5764999985694885, "best": 0.7421000003814697}
+R_full       {"step": 1600, "sec": 1627, "value": 0.0348999984562397, "regret": 0.1451999992132187, "order": 0.2632000148296356, "pen": 0.580299973487854, "best": 0.7547000050544739}
+R_full       {"step": 2400, "sec": 2175, "value": 0.03139999881386757, "regret": 0.13580000400543213, "order": 0.2624000012874603, "pen": 0.5641000270843506, "best": 0.7562000155448914, "spelke_dev": [0.6297000050544739, 0.7685999870300293], "coco_dev": [0.4997999966144562, 0.6840000152587891], "davis_train": [0.5040000081062317, 0.6628000140190125]}
+done {'R_full': 1232933} peak GiB 1.06 2175s

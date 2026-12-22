@@ -1,0 +1,18 @@
+"""Twins: a copy of the thing that moved is pasted next to it (token-exact shift, perhaps mirrored, in front or behind). The copy is another thing: it does not move
+with the original. No label is used: the region comes from the motion evidence, its outline from the pixel growth of the method itself."""
+import math, torch, torch.nn.functional as F, gh, pixgrow as pg
+
+
+@torch.no_grad()
+def twins(I, m, V, pw, tid, p=.5, smax=220):
+    """I: b,3,n,n ; m: b,H,2,T,T motion ; V: b,H,T,T variance ; pw: b,T,T poke weights ; tid: b,T,T thing id -> the same with copies"""
+    b, _, n, _ = I.shape; T = V.shape[-1]; H = V.shape[1]; d = I.device; N = T * T; ps = n // T; w0 = pw.reshape(b, N); can = (w0.sum(1) > 0) & (torch.rand(b, device=d) < p); pk = torch.multinomial(w0 + 1e-12, 1); l, on = gh.evidence(m.permute(0, 1, 3, 4, 2).reshape(b, H, N, 2), V.reshape(b, H, N), pk); l = gh.connect(l, pk, T, T, it=max(48, 3 * T // 2))[:, 0].reshape(b, T, T); G = l > 0
+    cnt = G.sum((1, 2)); cols, rows = G.any(1), G.any(2); ar = torch.arange(T, device=d); x0 = torch.where(cols, ar, T).amin(1); x1 = torch.where(cols, ar, -1).amax(1); y0 = torch.where(rows, ar, T).amin(1); y1 = torch.where(rows, ar, -1).amax(1); wd, ht = x1 - x0 + 1, y1 - y0 + 1; can &= on[:, 0] & (cnt >= 4) & (cnt <= smax) & (wd <= T * .6) & (wd >= 2)
+    if not can.any(): return I, m, V, pw, tid
+    side = torch.where(torch.rand(b, device=d) < .5, 1, -1); sh = (wd * (.7 + .4 * torch.rand(b, device=d))).round().long().clamp_min(1); room = lambda s_: torch.where(s_ > 0, T - 1 - (x1 + sh), x0 - sh); side = torch.where(room(side) < -wd * .3, -side, side); can &= room(side) >= -wd * .5; dx = side * sh; dy = torch.randint(-2 * T // 32, 2 * T // 32 + 1, (b,), device=d); flip = torch.rand(b, device=d) < .5; front = torch.rand(b, device=d) < .5
+    r, c = torch.meshgrid(ar, ar, indexing='ij'); sr = r[None] - dy[:, None, None]; sc = c[None] - dx[:, None, None]; sc = torch.where(flip[:, None, None], (x0 + x1)[:, None, None] - sc, sc); inn = (sr >= 0) & (sr < T) & (sc >= 0) & (sc < T); src = (sr.clamp(0, T - 1) * T + sc.clamp(0, T - 1)).reshape(b, N)
+    up = F.interpolate(G.float()[:, None], (n, n), mode='bicubic', align_corners=False)[:, 0]; f0 = torch.sigmoid((up - .5) * 10); live = torch.ones_like(f0, dtype=torch.bool); M = (pg.grow_pixels(pg.lab(I), f0, f0 > .5, live, 2000., .01, max(ps, 6), iters=30)).clamp(0, 1); M = ((F.avg_pool2d(M[:, None], 3, 1, 1)[:, 0] - .5) * 3 + .5).clamp(0, 1)
+    a = torch.arange(n, device=d); R, C = torch.meshgrid(a, a, indexing='ij'); SR = R[None] - dy[:, None, None] * ps; SC = C[None] - dx[:, None, None] * ps; SC = torch.where(flip[:, None, None], ((x0 + x1 + 1) * ps - 1)[:, None, None] - SC, SC); ok = (SR >= 0) & (SR < n) & (SC >= 0) & (SC < n); ix = (SR.clamp(0, n - 1) * n + SC.clamp(0, n - 1)).reshape(b, n * n)
+    Mc = M.reshape(b, -1).gather(1, ix).reshape(b, n, n) * ok; Ic = I.reshape(b, 3, -1).gather(2, ix[:, None].expand(-1, 3, -1)).reshape(b, 3, n, n); Ic = (Ic * (1 + .16 * (torch.rand(b, 3, 1, 1, device=d) - .5)) + .06 * (torch.rand(b, 1, 1, 1, device=d) - .5)).clamp(0, 1)
+    al = torch.where(front[:, None, None], Mc, Mc * (1 - M)) * can[:, None, None]; J = I * (1 - al[:, None]) + Ic * al[:, None]; cov = F.avg_pool2d(al[:, None], ps)[:, 0]; new, mix = (cov > .5) & inn, (cov > .1) & (cov < .85)
+    g = lambda x: x.reshape(b, -1, N).gather(2, src[:, None].expand(-1, x.reshape(b, -1, N).shape[1], -1)).reshape(x.shape); m2, V2, p2 = g(m), g(V), g(pw); m = torch.where(new[:, None, None], m2, m); V = torch.where(new[:, None], V2, V); V = torch.where(mix[:, None], V.clamp_min(1e4), V); pw = torch.where(new, p2, pw) * ~mix; tid = torch.where(new, tid + 100, tid); return J, m, V, pw, tid

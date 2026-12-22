@@ -1,0 +1,1 @@
+grabcut sam_b 13 pokes 13 images | own choice 54.8 largest 80.7 best of 3 90.1 single 47.0 | 17s peak 0.00 GiB

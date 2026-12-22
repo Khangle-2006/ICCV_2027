@@ -1,0 +1,2 @@
+   100/100 images 311s
+pin_val sam_b 408 pokes 100 images | own choice 45.1 largest 38.4 best of 3 62.8 single 44.7 | 312s peak 0.00 GiB

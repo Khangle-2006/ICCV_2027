@@ -1,0 +1,36 @@
+2026-12-19 18:44:12 off_all sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+sam_b all: 91 images 418 segments 131s | AR 0.4832 [0.429, 0.536] | mIoU A 0.6162 [0.577, 0.655] | mIoU B 0.6101 [0.572, 0.649] | strict mIoU 0.6097 [0.571, 0.649] | strict AR 0.4826 [0.429, 0.536]
+2026-12-19 18:47:17 off_all sam_b: done, 6 of 6 parts, 184s
+2026-12-19 18:50:18 one_cocopan sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+cocopan            sam_b                    N 743 tokens 51.9 pixels 51.9 best of 2 63.5 of 3 69.4 of 6 69.4 | predicted 90.8 | 496s
+cocopan     thing  sam_b                    N 475 tokens 53.5 pixels 53.5 best of 2 65.8 of 3 72.7 of 6 72.7 | predicted 89.9 | 496s
+cocopan     stuff  sam_b                    N 268 tokens 49.1 pixels 49.1 best of 2 59.3 of 3 63.5 of 6 63.5 | predicted 92.4 | 496s
+2026-12-19 18:59:03 one_cocopan sam_b: done, 6 of 6 parts, 523s
+2026-12-19 18:59:03 noc_grabcut sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+grabcut    N 8 IoU@1 56.8 @2 86.8 @3 91.3 @5 93.9 @20 98.1 | NoC80 2.00 NoC85 2.25 NoC90 2.25 175s
+2026-12-19 19:02:24 noc_grabcut sam_b: done, 6 of 6 parts, 200s
+2026-12-19 19:02:25 noc_berkeley sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+berkeley   N 17 IoU@1 71.5 @2 85.3 @3 92.6 @5 94.6 @20 95.3 | NoC80 1.53 NoC85 1.71 NoC90 2.18 421s
+2026-12-19 19:10:27 noc_berkeley sam_b: done, 6 of 6 parts, 480s
+2026-12-19 19:10:27 noc_davis345 sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+davis345   N 58 IoU@1 55.2 @2 76.7 @3 86.1 @5 90.4 @20 92.1 | NoC80 3.48 NoC85 3.97 NoC90 5.02 1273s
+2026-12-19 19:33:24 noc_davis345 sam_b: done, 6 of 6 parts, 1375s
+2026-12-19 19:33:24 one_fbms_test sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+fbms_test          sam_b                    N 27 tokens 68.1 pixels 68.1 best of 2 77.7 of 3 83.9 of 3 83.9 | predicted 92.8 | 38s
+2026-12-19 19:34:17 one_fbms_test sam_b: done, 6 of 6 parts, 51s
+2026-12-19 19:34:17 one_pin_val sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+pin_val     part   sam_b                    N 212 tokens 40.6 pixels 40.6 best of 2 48.4 of 3 56.4 of 10 56.4 | predicted 91.0 | 293s
+pin_val     whole  sam_b                    N 57 tokens 57.0 pixels 57.0 best of 2 69.5 of 3 78.2 of 10 78.2 | predicted 92.0 | 293s
+2026-12-19 19:40:10 one_pin_val sam_b: done, 6 of 6 parts, 351s
+2026-12-19 19:40:10 noc_sbd sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+sbd        N 83 IoU@1 50.2 @2 72.5 @3 82.1 @5 86.6 @20 89.9 | NoC80 4.01 NoC85 5.35 NoC90 8.80 1544s
+2026-12-19 20:09:24 noc_sbd sam_b: done, 6 of 6 parts, 1752s
+2026-12-19 20:09:24 one_pinpub_val sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+pinpub_val  part   sam_b                    N 255 tokens 41.3 pixels 41.3 best of 2 50.3 of 3 56.2 of 10 56.2 | predicted 92.0 | 265s
+  for kd in kinds: r = R[[str(q).startswith(kd) for q in gr]]; w = (np.mean([r[gr == c].mean(0) for c in np.unique(gr)], 0) if st.startswith(('fbms', 'motion')) else r.mean(0)) * 100; print(f'{st:12s}{kd:6s} {tag:24s} N {len(r)} tokens {w[0]:.1f} pixels {w[1]:.1f} best of 2 {w[2]:.1f} of 3 {w[3]:.1f} of {NM} {w[NM]:.1f} | predicted {w[-1]:.1f} | {time.time() - t0:.0f}s', flush=True)
+  ret = um.true_divide(
+pinpub_val  whole  sam_b                    N 0 tokens nan pixels nan best of 2 nan of 3 nan of 10 nan | predicted nan | 265s
+2026-12-19 20:14:05 one_pinpub_val sam_b: done, 6 of 6 parts, 278s
+2026-12-19 20:14:05 one_motion_test sam sam_vit_b_01ec64 weights:ec2df6273261 first=max CAP=256 code=dcb0b13a2251 cpu:18:6
+motion_test        sam_b                    N 311 tokens 50.3 pixels 50.3 best of 2 61.9 of 3 68.5 of 3 68.5 | predicted 90.8 | 227s
+2026-12-19 20:19:20 one_motion_test sam_b: done, 6 of 6 parts, 313s

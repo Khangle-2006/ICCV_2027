@@ -1,0 +1,1 @@
+{"free": [{"spelke_dev": [0.6304], "coco_dev": [0.5174], "davis_train": [0.5136, 0.4494]}], "look": [{"spelke_dev": [0.6254], "coco_dev": [0.5077], "davis_train": [0.5131, 0.4523]}], "look_res": [{"spelke_dev": [0.6215], "coco_dev": [0.5127], "davis_train": [0.5072, 0.4383]}]}

@@ -1,0 +1,4 @@
+"""Where does the time of one object go (CPU)?   prof_cpu.py S READER STAGE2 SET n"""
+import sys, os, time, cProfile, pstats; S, rd, s2, st, n = sys.argv[1:6]; n = int(n); sys.path.insert(0, S + '/r5/code'); os.environ.setdefault('KK_ROOT', S + '/r3work'); import numpy as np, torch, engine9 as e9, looks; I, im, cen, masks, grp, g0 = looks.base(S, st); m = e9.Model(S, rd, s2); sel = np.sort(np.random.default_rng(3).permutation(len(im))[:n]); pr = cProfile.Profile(); t = time.time(); pr.enable()
+for j in sel: s = m.start(I, np.asarray(im)[[j]], [[(float(cen[j][0]), float(cen[j][1]), 1)]]); X, v = m.several(s, np.asarray(masks(j)[0]).shape, m=3); T, o = m.answer(s, np.asarray(masks(j)[0]).shape, token=True)
+pr.disable(); print(f'{(time.time() - t) / n:.2f}s per object'); pstats.Stats(pr).sort_stats('cumulative').print_stats(45)

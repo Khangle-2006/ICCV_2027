@@ -1,0 +1,12 @@
+2026-12-19 16:25:15 noc_grabcut ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:27:8
+grabcut    N 6 IoU@1 85.1 @2 81.9 @3 87.7 @5 90.2 @20 92.3 | NoC80 1.50 NoC85 2.67 NoC90 6.17 430s
+2026-12-19 16:34:16 noc_grabcut final_s1: done, 8 of 8 parts, 541s
+2026-12-19 16:34:16 noc_berkeley ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:27:8
+berkeley   N 12 IoU@1 75.2 @2 79.5 @3 79.0 @5 84.6 @20 91.4 | NoC80 4.00 NoC85 4.83 NoC90 10.33 637s
+2026-12-19 16:50:45 noc_berkeley final_s1: done, 8 of 8 parts, 988s
+2026-12-19 16:50:45 noc_davis345 ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:27:8
+davis345   N 43 IoU@1 67.8 @2 71.9 @3 77.0 @5 79.2 @20 86.0 | NoC80 6.42 NoC85 9.91 NoC90 15.60 2745s
+2026-12-19 17:50:18 noc_davis345 final_s1: done, 8 of 8 parts, 3573s
+2026-12-19 17:50:18 noc_sbd ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:27:8
+sbd        N 63 IoU@1 57.9 @2 67.0 @3 68.8 @5 73.6 @20 81.0 | NoC80 6.35 NoC85 8.89 NoC90 13.44 1955s
+2026-12-19 18:26:15 noc_sbd final_s1: done, 8 of 8 parts, 2157s

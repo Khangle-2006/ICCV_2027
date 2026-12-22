@@ -1,0 +1,3 @@
+#!/bin/bash
+# samlig.sh S SEED SET MAX "CORES" : LIGH's belief with SAM's masks, one process of one thread per core (CPU; SAM's embeddings from disk)
+S=$1; s=$2; st=$3; C=$5; n=$(echo $C | wc -w); R=${RES:-$S/r5/exp/sam}; L=${LOG:-$R}; cd <HOME>; i=0; for c in $(echo $C); do (taskset -c $c env CAP=256 BS=4 MAX=$4 RES=$R TAG=${TAG:-final_s$s} OPENBLAS_NUM_THREADS=1 $S/gvenv/bin/python -I -B $S/r5/code/oncpu.py 1 $S/r5/code/samlig.py $S R_full_s$s final_s$s $st $i $n 2>&1 | grep -v -i "warn\|hugg" | tail -1 | cut -c1-1500 > $L/log_samlig_${st}_s${s}_$i.txt) & i=$((i+1)); done; wait; echo "$st seed $s: $(ls $R/samlig_${st}_${TAG:-final_s$s}_p*.npz 2>/dev/null | wc -l) of $n parts $(date +%H:%M:%S)"

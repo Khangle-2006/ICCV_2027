@@ -1,0 +1,6 @@
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+motion_test final_s0 186 pokes | its own answer 66.0, predicted 66.5 | 9918s
+motion_test final_s1 186 pokes | its own answer 66.5, predicted 65.5 | 9918s
+motion_test final_s2 186 pokes | its own answer 64.8, predicted 64.5 | 9918s
+motion_test growth 186 pokes | its own answer 56.4, predicted 50.0 | 9919s
+backbone answers used again: 1116

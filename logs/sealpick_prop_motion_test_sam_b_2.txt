@@ -1,0 +1,5 @@
+   100/466 images 130s
+   200/466 images 204s
+   300/466 images 276s
+   400/466 images 389s
+motion_test sam_b 466 pokes 466 images | own choice 49.8 largest 39.9 best of 3 66.6 single 51.7 | 450s peak 0.00 GiB

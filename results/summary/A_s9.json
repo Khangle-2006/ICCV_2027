@@ -1,0 +1,1 @@
+{"reader": {"spelke_dev": [0.6297, 0.6513, 0.8372], "coco_dev": [0.4997, 0.5481, 0.7645], "davis_train": [0.504, 0.5479, 0.7665]}, "stage2": {"full": {"spelke_dev": [0.6613], "coco_dev": [0.5414], "davis_train": [0.5525, 0.475]}}}

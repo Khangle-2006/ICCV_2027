@@ -1,0 +1,8 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+Applying LoRA to UnSAMv2...
+Successfully applied LoRA to UnSAMv2.
+   100/400 images 148s
+   200/400 images 225s
+   300/400 images 300s
+   400/400 images 374s
+cocopan unsamv2p 4461 pokes 400 images | first: by granularity 17.3 27.1 29.2 31.5 33.6 34.9 35.4 35.4 33.4 30.5, most confident 56.1, best of ten 70.7 | refined: by granularity 14.9 25.8 27.8 30.1 32.3 33.9 35.3 36.3 37.0 38.6, most confident 52.4, best of ten 69.7 | 384s peak 1.77 GiB

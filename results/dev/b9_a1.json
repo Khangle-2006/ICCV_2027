@@ -1,0 +1,1 @@
+{"bce0": [{"spelke_dev": [0.6128], "coco_dev": [0.4955], "davis_train": [0.493, 0.4339]}], "jepa": [{"spelke_dev": [0.6168], "coco_dev": [0.5018], "davis_train": [0.496, 0.4376]}]}

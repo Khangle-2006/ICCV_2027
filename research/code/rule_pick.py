@@ -1,0 +1,3 @@
+"""thresholds for one to ten answers of the untrained rule, chosen on the mean of the three dev sets (greedy).   usage: rule_pick.py S none_dinov3_sp_25"""
+import sys, numpy as np; S, nm = sys.argv[1:3]; sets = ('spelke_dev', 'coco_dev', 'davis_train'); Z = [np.load(f'{S}/r5/rule_{nm}_{s}.npz') for s in sets]; I = [z['I'] for z in Z]; c = np.exp(Z[0]['c']); cur = [np.zeros(len(i)) for i in I]; got = []
+for m in range(10): v = np.stack([np.maximum(i, b[:, None]).mean(0) for i, b in zip(I, cur)]); j = int(v.mean(0).argmax()); got.append(round(float(c[j]), 4)); cur = [np.maximum(b, i[:, j]) for i, b in zip(I, cur)]; print(m + 1, 'answers: thresholds', got, ' '.join(f'{100 * x:.1f}' for x in v[:, j]))

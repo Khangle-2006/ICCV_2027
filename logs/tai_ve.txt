@@ -1,0 +1,11 @@
+-rw-rw-r-- 1 <USER> <USER> 7244412 Dec 19 04:25 <LIGH_BIG>/dl/berkeley/Berkeley.zip
+-rw-rw-r-- 1 <USER> <USER> 11445224 Dec 19 04:25 <LIGH_BIG>/dl/grabcut/GrabCut.zip
+-rw-rw-r-- 1 <USER> <USER> 44671639 Dec 19 04:26 <LIGH_BIG>/dl/davis345/DAVIS.zip
+-rw-rw-r-- 1 <USER> <USER> 86362376 Dec 19 04:26 <LIGH_BIG>/weights/dinov3_vits16.safetensors
+-rw-rw-r-- 1 <USER> <USER> 87946528 Dec 19 04:27 <LIGH_BIG>/weights/pe_spatial_s16.safetensors
+-rw-rw-r-- 1 <USER> <USER> 114750056 Dec 19 04:27 <LIGH_BIG>/weights/dinov3_vitsplus16.safetensors
+-rw-rw-r-- 1 <USER> <USER> 342579728 Dec 19 04:28 <LIGH_BIG>/weights/dinov3_vitb16.safetensors
+-rw-rw-r-- 1 <USER> <USER> 346344168 Dec 19 04:29 <LIGH_BIG>/weights/dinov2_vitb14_reg4.safetensors
+-rw-rw-r-- 1 <USER> <USER> 345275112 Dec 19 04:29 <LIGH_BIG>/weights/tipsv2_b14.safetensors
+-rw-rw-r-- 1 <USER> <USER> 1419539633 Dec 19 06:21 <LIGH_BIG>/dl/sbd/benchmark.tgz
+xong

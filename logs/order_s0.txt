@@ -1,0 +1,10 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+spelke_dev 639 best cut {'similarity': 63.5, 'similarity, connected': 72.3, 'one step': 69.2, 'springs': 76.8, 'trained springs': 77.7}
+coco_dev 1200 best cut {'similarity': 61.0, 'similarity, connected': 65.8, 'one step': 61.3, 'springs': 68.5, 'trained springs': 69.3}
+davis_train 904 best cut {'similarity': 56.7, 'similarity, connected': 59.8, 'one step': 52.8, 'springs': 63.8, 'trained springs': 67.0}
+similarity               best cut 63.5 61.0 56.7 mean 60.4 | one threshold 0.68: 46.6 37.4 41.1 mean 41.7
+similarity, connected    best cut 72.3 65.8 59.8 mean 66.0 | one threshold 0.66: 55.5 42.8 43.4 mean 47.2
+one step                 best cut 69.2 61.3 52.8 mean 61.1 | one threshold -10.70: 52.8 40.3 40.3 mean 44.5
+springs                  best cut 76.8 68.5 63.8 mean 69.7 | one threshold -1.49: 60.1 47.4 45.5 mean 51.0
+trained springs          best cut 77.7 69.3 67.0 mean 71.3 | one threshold -0.61: 59.0 47.0 47.2 mean 51.1

@@ -1,0 +1,30 @@
+2026-12-20 02:05:15 off_all dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+dec_s2 all: 547 images 2504 segments 666s | AR 0.4585 [0.438, 0.480] | mIoU A 0.6384 [0.625, 0.652] | mIoU B 0.6308 [0.617, 0.644] | strict mIoU 0.6305 [0.617, 0.644] | strict AR 0.4578 [0.437, 0.479]
+2026-12-20 02:16:34 off_all dec_s2: done, 1 of 1 parts, 679s
+2026-12-20 02:16:34 one_fbms_test dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+fbms_test          dec_s2                   N 162 tokens 64.8 pixels 68.4 best of 2 71.4 of 3 74.6 of 3 74.6 | predicted 65.1 | 82s
+2026-12-20 02:18:07 one_fbms_test dec_s2: done, 1 of 1 parts, 93s
+2026-12-20 02:18:07 one_motion_test dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+motion_test        dec_s2                   N 1863 tokens 70.0 pixels 69.5 best of 2 75.2 of 3 78.0 of 3 78.0 | predicted 62.4 | 712s
+2026-12-20 02:30:09 one_motion_test dec_s2: done, 1 of 1 parts, 722s
+2026-12-20 02:30:09 one_davis345 dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+davis345           dec_s2                   N 345 tokens 62.5 pixels 66.1 best of 2 69.1 of 3 72.0 of 3 72.0 | predicted 67.5 | 130s
+2026-12-20 02:32:25 one_davis345 dec_s2: done, 1 of 1 parts, 136s
+2026-12-20 02:32:25 one_pin_val dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+pin_val     part   dec_s2                   N 1213 tokens 43.7 pixels 45.1 best of 2 51.5 of 3 55.6 of 10 60.7 | predicted 58.0 | 828s
+pin_val     whole  dec_s2                   N 399 tokens 58.2 pixels 59.9 best of 2 65.3 of 3 69.3 of 10 75.0 | predicted 62.2 | 828s
+2026-12-20 02:46:16 one_pin_val dec_s2: done, 1 of 1 parts, 832s
+2026-12-20 02:46:16 one_cocopan dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+cocopan            dec_s2                   N 4461 tokens 35.0 pixels 36.4 best of 2 41.6 of 3 44.4 of 6 48.0 | predicted 52.9 | 1435s
+cocopan     thing  dec_s2                   N 2857 tokens 34.9 pixels 36.6 best of 2 41.7 of 3 44.7 of 6 48.3 | predicted 53.9 | 1435s
+cocopan     stuff  dec_s2                   N 1604 tokens 35.0 pixels 35.9 best of 2 41.2 of 3 43.8 of 6 47.4 | predicted 51.2 | 1435s
+2026-12-20 03:10:14 one_cocopan dec_s2: done, 1 of 1 parts, 1437s
+2026-12-20 03:10:14 one_sbd dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+sbd                dec_s2                   N 500 tokens 50.3 pixels 52.5 best of 2 58.7 of 3 61.8 of 3 61.8 | predicted 57.8 | 193s
+2026-12-20 03:13:29 one_sbd dec_s2: done, 1 of 1 parts, 195s
+2026-12-20 03:13:29 one_grabcut dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+grabcut            dec_s2                   N 50 tokens 69.4 pixels 72.2 best of 2 75.3 of 3 80.0 of 3 80.0 | predicted 68.1 | 20s
+2026-12-20 03:13:52 one_grabcut dec_s2: done, 1 of 1 parts, 23s
+2026-12-20 03:13:52 one_berkeley dec dec_s2 dec_s2:7acb9afed4fc CAP=256 code=46c5835e504a gpu:64-67
+berkeley           dec_s2                   N 100 tokens 63.4 pixels 66.5 best of 2 71.2 of 3 75.9 of 3 75.9 | predicted 65.7 | 30s
+2026-12-20 03:14:24 one_berkeley dec_s2: done, 1 of 1 parts, 32s

@@ -1,0 +1,12 @@
+spelke_dev   CAP 128 N 400 tokens 65.60 pixels 67.64 | 167s
+coco_dev     CAP 128 N 400 tokens 50.62 pixels 51.12 | 178s
+davis_train  CAP 128 N 400 tokens 57.59 pixels 60.23 | 164s
+spelke_dev   CAP 168 N 400 tokens 65.88 pixels 67.57 | 168s
+coco_dev     CAP 168 N 400 tokens 53.05 pixels 53.59 | 193s
+davis_train  CAP 168 N 400 tokens 57.87 pixels 59.96 | 180s
+spelke_dev   CAP 256 N 400 tokens 64.72 pixels 65.65 | 157s
+coco_dev     CAP 256 N 400 tokens 54.48 pixels 54.08 | 169s
+davis_train  CAP 256 N 400 tokens 56.07 pixels 57.78 | 168s
+spelke_dev   CAP 0 N 400 tokens 64.72 pixels 65.65 | 165s
+coco_dev     CAP 0 N 400 tokens 54.48 pixels 54.08 | 158s
+davis_train  CAP 0 N 400 tokens 51.58 pixels 51.96 | 160s

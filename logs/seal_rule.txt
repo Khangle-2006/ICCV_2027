@@ -1,0 +1,343 @@
+2026-12-19 12:44:04 off_all rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=7c221ca67cbc cpu:14:22
+2026-12-19 12:53:38 one_fbms_test rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=7c221ca67cbc cpu:36:14
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 31, in <module>
+    sys.dont_write_bytecode = True; sys.meta_path.insert(0, OnlyOurs()); sys.argv = sys.argv[2:]; sys.path.insert(0, DIRS[0]); g = {'__name__': '__main__', '__file__': script}; exec(compile(port(open(script).read()), script, 'exec'), g)
+                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/rule_one.py", line 33, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  File "<LIGH_BIG>/sealed_code/oncpu.py", line 30, in <lambda>
+    import runpy; runpy.run_path = lambda p, run_name='<run_path>': exec(compile(port(open(p).read()), p, 'exec'), {'__name__': run_name, '__file__': p})      # rule_one and dec_one start the scorers this way
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 17, in <module>
+    I, im, M, cen, grp = data(); n = len(M)
+                         ^^^^^^
+  File "<LIGH_BIG>/sealed_code/score9.py", line 11, in data
+    if st.startswith('fbms'): import fbms; L = []; I, M, K, C = fbms.load('Trainingset' if st.endswith('train') else 'Testset', 3, L); assert not L and len(set(C)) == (29 if st.endswith('train') else 30), (L[:5], len(set(C))); return I, K[:, 0], M, None, C
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 27, in load
+    sc, fr = parse(d[0]); q = [fr[i] for i in sorted({int(round(x)) for x in np.linspace(0, len(fr) - 1, per)})]
+             ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/fbms.py", line 7, in parse
+    t = open(p, 'rb').read().decode('latin1').replace('\r', '\n'); n = int(re.search(r'number of regions:\s*(\d+)', t).group(1)); sc = {int(a): int(b) for a, b in re.findall(r'Scale of region (\d+):\s*(\d+)', t)}; fr = [(int(a), b.strip(), c.strip()) for a, b, c in re.findall(r'Frame number:\s*(\d+)\s*File name:\s*(\S+)\s*Input file name:\s*(\S+)', t)]; return [sc[i] for i in range(n)], fr
+                                                                                                                                                                                                                                                                                                                                                                            ~~^^^
+KeyError: 2
+2026-12-19 12:53:43 one_fbms_test rule: FAILED [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+2026-12-19 12:53:43 noc_grabcut rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=7c221ca67cbc cpu:36:14
+grabcut    N 3 IoU@1 60.3 @2 84.5 @3 90.3 @5 85.3 @20 89.4 | NoC80 2.33 NoC85 2.33 NoC90 5.33 184s
+2026-12-19 12:57:51 noc_grabcut rule: done, 14 of 14 parts, 248s
+2026-12-19 12:57:51 noc_berkeley rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=7c221ca67cbc cpu:36:14
+2026-12-19 12:58:13 one_fbms_test rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=ad18febb1471 cpu:0:5
+berkeley   N 7 IoU@1 45.9 @2 81.3 @3 86.2 @5 86.4 @20 90.1 | NoC80 2.29 NoC85 3.00 NoC90 5.29 451s
+2026-12-19 13:07:42 noc_berkeley rule: done, 14 of 14 parts, 590s
+2026-12-19 13:07:42 noc_davis345 rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=ad18febb1471 cpu:36:14
+fbms_test          rule                     N 32 tokens 63.5 pixels 65.4 best of 2 71.0 of 3 79.3 of 3 79.3 | predicted 50.0 | 1073s
+2026-12-19 13:17:39 one_fbms_test rule: done, 5 of 5 parts, 1166s
+davis345   N 24 IoU@1 66.3 @2 74.7 @3 82.8 @5 84.1 @20 80.4 | NoC80 3.79 NoC85 6.08 NoC90 12.00 1009s
+2026-12-19 13:26:23 noc_davis345 rule: done, 14 of 14 parts, 1122s
+one_motion_test rule: already scored or being scored
+2026-12-19 13:26:23 noc_sbd rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=ad18febb1471 cpu:36:14
+rule all: 25 images 104 segments 1175s | AR 0.3649 [0.265, 0.463] | mIoU A 0.5686 [0.506, 0.631] | mIoU B 0.5658 [0.502, 0.629] | strict mIoU 0.5657 [0.502, 0.629] | strict AR 0.3643 [0.264, 0.463]
+2026-12-19 13:32:09 off_all rule: done, 22 of 22 parts, 2884s
+2026-12-19 13:32:09 one_cocopan rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=ad18febb1471 cpu:14:22
+2026-12-19 13:37:49 one_cocopan rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=ad18febb1471 cpu:18:9
+sbd        N 36 IoU@1 54.2 @2 66.3 @3 75.1 @5 77.9 @20 82.7 | NoC80 6.86 NoC85 8.69 NoC90 14.44 1689s
+2026-12-19 13:58:59 noc_sbd rule: done, 14 of 14 parts, 1956s
+2026-12-19 14:00:02 one_motion_test rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=552fb23414c3 cpu:36:8
+2026-12-19 14:13:08 off_all rule: part 20 of 22 scored again with code 552fb23414c3
+motion_test        rule                     N 232 tokens 53.0 pixels 53.0 best of 2 55.7 of 3 69.3 of 3 69.3 | predicted 50.0 | 2778s
+2026-12-19 14:51:54 one_motion_test rule: done, 8 of 8 parts, 3113s
+cocopan            rule                     N 496 tokens 39.0 pixels 40.0 best of 2 42.5 of 3 52.7 of 6 58.3 | predicted 50.0 | 9459s
+cocopan     thing  rule                     N 303 tokens 35.1 pixels 36.3 best of 2 37.7 of 3 49.6 of 6 56.8 | predicted 50.0 | 9459s
+cocopan     stuff  rule                     N 193 tokens 45.2 pixels 45.8 best of 2 50.0 of 3 57.5 of 6 60.6 | predicted 50.0 | 9459s
+2026-12-19 16:23:48 one_cocopan rule: done, 9 of 9 parts, 9959s
+2026-12-19 16:23:48 one_pin_val rule fx_s0@0.1653,0.055,0.3329,0.0183,0.4966,0.1108,0.2466,0.4066,0.0821,0.0369 fx_s0:6ee86b38663f CAP=256 code=93d98c328ce1 cpu:18:9
+pin_val     part   rule                     N 147 tokens 32.3 pixels 33.1 best of 2 35.0 of 3 52.4 of 10 64.3 | predicted 50.0 | 6087s
+pin_val     whole  rule                     N 32 tokens 68.2 pixels 68.5 best of 2 72.2 of 3 78.2 of 10 80.8 | predicted 50.0 | 6087s
+2026-12-19 18:08:48 one_pin_val rule: done, 9 of 9 parts, 6300s

@@ -1,0 +1,7 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+   100/500 images 99s
+   200/500 images 155s
+   300/500 images 210s
+   400/500 images 266s
+   500/500 images 323s
+sbd sam21_l 500 pokes 500 images | own choice 73.9 largest 73.5 best of 3 82.5 single 73.4 | 324s peak 1.42 GiB

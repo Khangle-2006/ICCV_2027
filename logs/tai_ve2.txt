@@ -1,0 +1,5 @@
+-rw-rw-r-- 1 <USER> <USER> 401372602 Dec 19 04:44 <LIGH_BIG>/dl/fbms/FBMS_Testset.zip
+-rw-rw-r-- 1 <USER> <USER> 493963199 Dec 19 04:45 <LIGH_BIG>/dl/fbms/FBMS_Trainingset.zip
+-rw-rw-r-- 1 <USER> <USER> 401372777 Dec 19 04:45 <LIGH_BIG>/dl/mvp/mvp-data.zip
+-rw-rw-r-- 1 <USER> <USER> 209209384 Dec 19 04:54 <LIGH_BIG>/dl/segtrack/SegTrackv2.zip
+xong

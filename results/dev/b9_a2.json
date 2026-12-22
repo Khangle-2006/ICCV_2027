@@ -1,0 +1,1 @@
+{"mse0": [{"spelke_dev": [0.6133], "coco_dev": [0.4971], "davis_train": [0.4984, 0.4372]}], "jepareg": [{"spelke_dev": [0.6246], "coco_dev": [0.5127], "davis_train": [0.514, 0.451]}]}

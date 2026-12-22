@@ -1,0 +1,1 @@
+c100 frames 2933 of 2933 | not the same picture 0 | mean difference at 256 px 1.15 grey levels, 99 % 2.25 | short side at least 512: 0.0 280s

@@ -1,0 +1,1 @@
+c102 frames 2915 of 2915 | not the same picture 0 | mean difference at 256 px 1.12 grey levels, 99 % 2.27 | short side at least 512: 0.0 306s

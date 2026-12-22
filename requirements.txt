@@ -1,0 +1,6 @@
+# code/: inference (tested with torch 2.2 to 2.16, timm 1.0.32, numpy 1.26 and 2.5, OpenCV 4.10 to 5.1)
+torch
+timm>=1.0.20
+numpy
+opencv-python
+# research/code also needs: scipy h5py matplotlib torchvision Pillow, and the ffmpeg program

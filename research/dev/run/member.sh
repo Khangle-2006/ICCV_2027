@@ -1,0 +1,3 @@
+#!/bin/bash
+# member.sh S SEED SET N "CORES" : the belief test of one seed on one sealed set, N processes of one thread each on the CPU (frozen weights; the script only reads what the system believes)
+S=$1; s=$2; st=$3; n=$4; L=<LIGH_BIG>/log; R=$S/r5/exp/member; cd <HOME>; i=0; for c in $5; do [ $i -lt $n ] || break; (taskset -c $c env SEALED=open CAP=256 BS=4 MAX=${MAX:-1000000000} RES=$R TAG=final_s$s OPENBLAS_NUM_THREADS=1 $S/gvenv/bin/python -I -B $S/r5/code/oncpu.py 1 $S/r5/code/member9.py $S R_full_s$s final_s$s $st $i $n 2>&1 | grep -v -i "warn\|hugg" | tail -1 | cut -c1-300 >> $L/member_s${s}_$st.txt) & i=$((i+1)); done; wait; echo "$st seed $s: $(ls $R/member_${st}_final_s${s}_p*.npz 2>/dev/null | wc -l) of $n parts $(date +%H:%M:%S)"

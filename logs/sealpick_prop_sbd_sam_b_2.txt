@@ -1,0 +1,2 @@
+   100/125 images 153s
+sbd sam_b 125 pokes 125 images | own choice 56.1 largest 65.8 best of 3 78.7 single 48.0 | 209s peak 0.00 GiB

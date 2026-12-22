@@ -1,0 +1,3 @@
+"""size of what moved for every poke of sam_tokens.py motion_fit (share of the image), in the same order"""
+import sys, os, re; S = sys.argv[1]; sys.path.insert(0, S + '/r5/code'); os.environ.setdefault('KK_ROOT', S + '/r3work'); src = open(S + '/r5/code/sam_tokens.py').read(); a, b = src.index('@torch.no_grad()\ndef fit_set'), src.index("I, im, M, C, grp = fit_set()")
+import numpy as np, torch; torch.set_num_threads(4); PER = 4; exec(src[a:b]); I, im, M, C, K = fit_set(); np.save(S + '/r5/exp/refit/size_motion_fit.npy', np.array([(m == 1).mean() for m in M])); print(len(I), len(M), np.percentile([(m == 1).mean() for m in M], [10, 50, 90]).round(3), np.mean([(m == -1).mean() for m in M]).round(3))

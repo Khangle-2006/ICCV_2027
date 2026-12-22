@@ -1,0 +1,8 @@
+"""Click simulation on a set.   usage: noc.py S READER STAGE2 SET N_CLICKS [max objects] [part nparts]     SET: davis_train / spelke_dev / coco_dev (dev) or a standard set"""
+import sys, os, time; S, rd, s2, st, n = sys.argv[1:6]; n = int(n); mx = int(sys.argv[6]) if len(sys.argv) > 6 else {'sbd': 1500}.get(st, 10 ** 9); part, np_ = (int(sys.argv[7]), int(sys.argv[8])) if len(sys.argv) > 8 else (0, 1); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); OUT = os.environ.get('RES', S + '/r5'); os.environ.setdefault('KK_ROOT', S + '/r3work')
+import numpy as np, torch, engine9 as e9, sets5; torch.cuda.set_per_process_memory_fraction(float(os.environ.get('FRAC', '.35'))); t0 = time.time()
+DEVS = ('davis_train', 'spelke_dev', 'coco_dev')
+if st in DEVS: import looks; imgs, im, cen, masks, grp, g0 = looks.base(S, st); sel = np.sort(np.random.default_rng(3).permutation(len(im))[:mx]); import cv2; M = [(np.asarray(masks(j)[0]) > 0).astype(np.int8) for j in sel]; I = [imgs[im[j]] if imgs[im[j]].shape[:2] == m.shape else cv2.resize(imgs[im[j]], m.shape[::-1], interpolation=cv2.INTER_CUBIC) for j, m in zip(sel, M)]
+else:
+    assert os.environ.get('SEALED') == 'open', 'sealed set'; I, M, N = sets5.load(st, mx)
+N = [str(q[0] if isinstance(q, tuple) else q) for q in (sel if st in DEVS else N)][part::np_]; I, M = I[part::np_], M[part::np_]; m = e9.Model(S, rd, None if s2 == 'none' else s2); c = e9.interact(m, I, M, n=n, bs=int(os.environ.get('BS', 12)), token=bool(int(os.environ.get('TOKEN', 0)))); tag = os.environ.get('TAG', f'{rd}+{s2}'); np.savez(f'{OUT}/noc_{st}_{tag}_p{part}.npz', c=c, name=np.array(N)); print(e9.report(c, st), f'{time.time() - t0:.0f}s', flush=True)

@@ -1,0 +1,5 @@
+mid_s0 davis_train 500 detail 72 | each look alone [52.2, 55.8, 54.4, 47.0] | four looks 56.9 | best region per look [66.5, 69.8, 70.1, 62.9] all 75.5
+mid_s0 davis_train 500 detail 108 | each look alone [52.3, 55.6, 54.5, 46.8] | four looks 57.4 | best region per look [66.9, 70.7, 71.3, 64.4] all 77.2
+mid_s0 spelke_dev 639 detail 128 | each look alone [63.3, 62.2, 57.3, 43.9] | four looks 67.0 | best region per look [76.8, 78.0, 75.9, 66.7] all 82.7
+mid_s0 spelke_dev 639 detail 192 | each look alone [63.6, 61.6, 57.4, 44.1] | four looks 66.1 | best region per look [77.1, 78.5, 76.4, 67.1] all 83.5
+mid_s0 spelke_dev 639 detail 256 | each look alone [62.7, 61.0, 56.9, 43.3] | four looks 64.9 | best region per look [77.1, 78.8, 76.9, 67.6] all 83.9

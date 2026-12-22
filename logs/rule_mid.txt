@@ -1,0 +1,6 @@
+mid_s0                 look 1               own threshold per set 56.2 45.9 45.4 | one threshold R > 0.61: 56.1 45.9 45.4 mean 49.15
+mid_s0                 look 1.5             own threshold per set 58.9 46.5 49.1 | one threshold R > 0.45: 58.6 46.5 48.8 mean 51.33
+mid_s0                 look 2               own threshold per set 57.4 46.4 50.0 | one threshold R > 0.33: 57.4 46.4 49.5 mean 51.10
+mid_s0                 look 3               own threshold per set 51.5 44.0 48.8 | one threshold R > 0.25: 50.9 43.8 48.0 mean 47.57
+mid_s0                 closest uncut look   own threshold per set 53.7 45.4 48.8 | one threshold R > 0.33: 53.5 45.2 48.5 mean 49.06
+mid_s0                 best look (oracle)   own threshold per set 71.1 60.9 62.3 | one threshold R > 0.45: 70.9 60.9 62.0 mean 64.60

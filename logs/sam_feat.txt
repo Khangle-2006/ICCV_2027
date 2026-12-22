@@ -1,0 +1,20 @@
+spelke_off: 547 images, 399 new | 339s, peak 1.71 GiB
+ready spelke
+cocopan: 400 images, 400 new | 330s, peak 1.71 GiB
+ready cocopan
+grabcut: 50 images, 50 new | 40s, peak 1.71 GiB
+ready grabcut
+berkeley: 100 images, 79 new | 65s, peak 1.71 GiB
+ready berkeley
+davis345: 345 images, 334 new | 259s, peak 1.71 GiB
+ready davis345
+fbms_test: 90 images, 90 new | 85s, peak 1.71 GiB
+ready fbms
+pin_val: 400 images, 400 new | 408s, peak 1.71 GiB
+ready pin
+sbd: 500 images, 447 new | 438s, peak 1.71 GiB
+ready sbd
+pinpub_val: 400 images, 32 new | 36s, peak 1.71 GiB
+ready pinpub
+motion_test: 1863 images, 1863 new | 2100s, peak 1.71 GiB
+ready motion

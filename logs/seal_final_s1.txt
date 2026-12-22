@@ -1,0 +1,157 @@
+2026-12-19 16:25:15 noc_grabcut ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:27:8
+2026-12-19 16:25:15 off_all ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 gpu:50-55
+grabcut    N 6 IoU@1 85.1 @2 81.9 @3 87.7 @5 90.2 @20 92.3 | NoC80 1.50 NoC85 2.67 NoC90 6.17 430s
+2026-12-19 16:34:16 noc_grabcut final_s1: done, 8 of 8 parts, 541s
+2026-12-19 16:34:16 noc_berkeley ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:27:8
+final_s1 all: 547 images 2504 segments 1182s | AR 0.5325 [0.511, 0.554] | mIoU A 0.6842 [0.672, 0.697] | mIoU B 0.6777 [0.664, 0.691] | strict mIoU 0.6773 [0.664, 0.690] | strict AR 0.5316 [0.510, 0.553]
+2026-12-19 16:45:10 off_all final_s1: done, 1 of 1 parts, 1195s
+2026-12-19 16:45:10 one_fbms_test ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 gpu:50-55
+fbms_test          final_s1                 N 162 tokens 65.8 pixels 67.0 best of 2 73.8 of 3 76.8 of 3 76.8 | predicted 70.3 | 126s
+2026-12-19 16:47:27 one_fbms_test final_s1: done, 1 of 1 parts, 136s
+2026-12-19 16:47:27 one_cocopan ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 gpu:50-55
+berkeley   N 12 IoU@1 75.2 @2 79.5 @3 79.0 @5 84.6 @20 91.4 | NoC80 4.00 NoC85 4.83 NoC90 10.33 637s
+2026-12-19 16:50:45 noc_berkeley final_s1: done, 8 of 8 parts, 988s
+2026-12-19 16:50:45 noc_davis345 ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:27:8
+davis345   N 43 IoU@1 67.8 @2 71.9 @3 77.0 @5 79.2 @20 86.0 | NoC80 6.42 NoC85 9.91 NoC90 15.60 2745s
+2026-12-19 17:50:18 noc_davis345 final_s1: done, 8 of 8 parts, 3573s
+2026-12-19 17:50:18 noc_sbd ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:27:8
+cocopan            final_s1                 N 4461 tokens 38.1 pixels 38.5 best of 2 44.1 of 3 47.9 of 6 52.9 | predicted 55.1 | 4192s
+cocopan     thing  final_s1                 N 2857 tokens 36.4 pixels 36.9 best of 2 43.0 of 3 46.5 of 6 51.5 | predicted 56.3 | 4192s
+cocopan     stuff  final_s1                 N 1604 tokens 41.2 pixels 41.4 best of 2 46.1 of 3 50.6 of 6 55.4 | predicted 52.9 | 4192s
+2026-12-19 17:57:31 one_cocopan final_s1: done, 1 of 1 parts, 4204s
+2026-12-19 17:57:31 one_pin_val ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 gpu:50-55
+2026-12-19 18:09:00 ask_spelke ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:36:8
+sbd        N 63 IoU@1 57.9 @2 67.0 @3 68.8 @5 73.6 @20 81.0 | NoC80 6.35 NoC85 8.89 NoC90 13.44 1955s
+2026-12-19 18:26:15 noc_sbd final_s1: done, 8 of 8 parts, 2157s
+spelke final_s1 66 objects | cut 66.7 69.2 71.8 72.9 | half 66.7 68.1 71.0 73.4 | random 66.7 67.5 68.6 71.1 | user 66.7 72.6 74.7 79.0 | set 66.7 70.4 73.7 77.1 | chance of yes 0.49 0.49 0.44 true 0.59 0.61 0.53 | 1221s
+2026-12-19 18:31:54 ask_spelke final_s1: done, 8 of 8 parts, 1374s
+2026-12-19 18:31:54 ask_davis345 ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:36:8
+pin_val     part   final_s1                 N 1213 tokens 42.2 pixels 42.4 best of 2 50.6 of 3 53.6 of 10 60.6 | predicted 61.6 | 2418s
+pin_val     whole  final_s1                 N 399 tokens 66.4 pixels 67.9 best of 2 73.7 of 3 78.1 of 10 82.6 | predicted 66.6 | 2418s
+2026-12-19 18:38:05 one_pin_val final_s1: done, 1 of 1 parts, 2434s
+2026-12-19 18:38:05 one_motion_test ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 gpu:50-55
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/backbones.py", line 38, in forward
+    if not s.px: return s.tokens(x)
+                        ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/backbones.py", line 45, in tokens
+    n = len(s.vit.blocks) - 1; L = s.vit.forward_intermediates(x, indices=[*s.extra, n], norm=True, output_fmt='NLC', intermediates_only=True)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORK>/gvenv/lib/python3.12/site-packages/timm/models/eva.py", line 1091, in forward_intermediates
+    x = blk(x, rope=rot_pos_embed, attn_mask=attn_mask, is_causal=is_causal)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORK>/gvenv/lib/python3.12/site-packages/timm/models/eva.py", line 450, in forward
+    x_attn = self.attn(self.norm1(x), rope=rope, attn_mask=attn_mask, is_causal=is_causal)
+                       ^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORK>/gvenv/lib/python3.12/site-packages/timm/layers/norm.py", line 89, in forward
+    x = F.layer_norm(x, self.normalized_shape, self.weight, self.bias, self.eps)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/functional.py", line 2546, in layer_norm
+    return torch.layer_norm(input, normalized_shape, weight, bias, eps, torch.backends.cudnn.enabled)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 15.89 GiB of which 5.44 MiB is free. Including non-PyTorch memory, this process has 542.00 MiB memory in use.
+2026-12-19 18:38:48 one_motion_test final_s1: FAILED [1]
+2026-12-19 18:38:48 one_pinpub_val ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 gpu:50-55
+    if not s.px: return s.tokens(x)
+                        ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/backbones.py", line 45, in tokens
+    n = len(s.vit.blocks) - 1; L = s.vit.forward_intermediates(x, indices=[*s.extra, n], norm=True, output_fmt='NLC', intermediates_only=True)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORK>/gvenv/lib/python3.12/site-packages/timm/models/eva.py", line 1091, in forward_intermediates
+    x = blk(x, rope=rot_pos_embed, attn_mask=attn_mask, is_causal=is_causal)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORK>/gvenv/lib/python3.12/site-packages/timm/models/eva.py", line 454, in forward
+    x_mlp = self.mlp(self.norm2(x))
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORK>/gvenv/lib/python3.12/site-packages/timm/layers/mlp.py", line 160, in forward
+    x = self.act(x_gate) * x
+        ^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/activation.py", line 393, in forward
+    return F.silu(input, inplace=self.inplace)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/functional.py", line 2075, in silu
+    return torch._C._nn.silu(input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 15.89 GiB of which 11.44 MiB is free. Including non-PyTorch memory, this process has 534.00 MiB memory in use. Of the allocated memory 177.68 MiB is allocated by PyTorch, and 20.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is larg
+2026-12-19 18:39:12 one_pinpub_val final_s1: FAILED [1]
+ask_spelke final_s1: already scored or being scored
+ask_davis345 final_s1: already scored or being scored
+2026-12-19 18:39:12 ask_motion_test ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 gpu:50-55
+Traceback (most recent call last):
+  File "<LIGH_BIG>/sealed_code/ask9.py", line 18, in <module>
+    js = q[a:a + B]; s0 = m.start(I, im[js], [[C[j]] for j in js]); m.read(s0)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/engine9.py", line 103, in start
+    u, f = s.R.bb(torch.from_numpy(X).to(dev).permute(0, 3, 1, 2).float() / 255); W, rho, h = s.R.springs(u, f, th, tw); fac = torch.linalg.cholesky(n9.system(W, rho)); i = torch.from_numpy(inv).to(dev)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<VENV>/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/backbones.py", line 38, in forward
+    if not s.px: return s.tokens(x)
+                        ^^^^^^^^^^^
+  File "<LIGH_BIG>/sealed_code/backbones.py", line 42, in tokens
+    x = (x.clamp(0, 1) - s.mean) / s.std
+         ~~~~~~~~~~~~~~^~~~~~~~
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 36.00 MiB. GPU 0 has a total capacity of 15.89 GiB of which 3.44 MiB is free. Including non-PyTorch memory, this process has 494.00 MiB memory in use. Of the allocated memory 193.60 MiB is allocated by PyTorch, and 16.40 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-12-19 18:39:32 ask_motion_test final_s1: FAILED [1]
+davis345 final_s1 43 objects | cut 65.0 68.6 71.0 72.8 | half 65.0 67.9 69.6 71.0 | random 65.0 67.4 69.4 69.3 | user 65.0 71.5 74.2 75.3 | set 65.0 69.4 72.6 75.7 | chance of yes 0.52 0.46 0.46 true 0.77 0.65 0.44 | 1608s
+2026-12-19 19:06:01 ask_davis345 final_s1: done, 8 of 8 parts, 2047s
+2026-12-19 20:21:29 ask_motion_test ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=93d98c328ce1 cpu:36:6
+motion_test final_s1 83 objects | cut 66.1 68.1 70.8 71.5 | half 66.1 67.5 67.7 69.9 | random 66.1 65.7 67.7 68.4 | user 66.1 73.0 81.0 80.8 | set 66.1 72.4 77.7 81.1 | chance of yes 0.53 0.48 0.54 true 0.33 0.42 0.40 | 4580s
+2026-12-19 21:51:12 ask_motion_test final_s1: done, 6 of 6 parts, 5383s
+2026-12-19 22:11:56 one_motion_test ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=46c5835e504a cpu:36:8
+motion_test        final_s1                 N 232 tokens 67.4 pixels 65.3 best of 2 72.1 of 3 76.4 of 3 76.4 | predicted 65.5 | 7705s
+2026-12-20 00:33:34 one_motion_test final_s1: done, 8 of 8 parts, 8498s
+2026-12-20 00:34:34 one_pinpub_val ours R_full_s1+final_s1 R_full_s1:b5459d966195 final_s1:6b6b66276e10 CAP=256 code=46c5835e504a cpu:36:8
+pinpub_val  part   final_s1                 N 192 tokens 36.4 pixels 36.4 best of 2 43.3 of 3 48.4 of 10 58.2 | predicted 59.6 | 4743s
+  for kd in kinds: r = R[[str(q).startswith(kd) for q in gr]]; w = (np.mean([r[gr == c].mean(0) for c in np.unique(gr)], 0) if st.startswith(('fbms', 'motion')) else r.mean(0)) * 100; print(f'{st:12s}{kd:6s} {tag:24s} N {len(r)} tokens {w[0]:.1f} pixels {w[1]:.1f} best of 2 {w[2]:.1f} of 3 {w[3]:.1f} of {NM} {w[NM]:.1f} | predicted {w[-1]:.1f} | {time.time() - t0:.0f}s', flush=True)
+  ret = um.true_divide(
+pinpub_val  whole  final_s1                 N 0 tokens nan pixels nan best of 2 nan of 3 nan of 10 nan | predicted nan | 4743s
+2026-12-20 02:20:15 one_pinpub_val final_s1: done, 8 of 8 parts, 6341s

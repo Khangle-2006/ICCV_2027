@@ -1,0 +1,2 @@
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+motion_pin2val final_s2 82 objects | cut 44.2 51.2 56.3 60.0 | mid 44.2 46.0 51.8 56.2 | random 44.2 47.8 52.3 56.3 | user 44.2 58.1 64.5 67.4 | set 44.2 52.8 60.7 65.9 | chance of yes 0.51 0.51 0.46 true 0.52 0.54 0.51 | 1175s

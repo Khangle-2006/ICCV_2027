@@ -1,0 +1,2 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+motion_test unsamv20 final_s0 187 pokes | cut 65.5 66.3 66.1 65.5 | half 65.5 66.4 66.0 66.7 | random 65.5 67.6 67.5 67.9 | own 55.1 52.9 51.4 55.0 | flat 59.8 60.3 57.8 58.4 | set 65.5 72.6 75.4 77.1 | yes 0.52, true 0.31, gain expected 5.1 | 26s

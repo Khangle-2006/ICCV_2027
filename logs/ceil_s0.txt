@@ -1,0 +1,7 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+trained on motion only                               spelke_dev 65.3 coco_dev 54.5 davis_train 56.1
+best region                                          spelke_dev 83.8 coco_dev 76.5 davis_train 77.0
++ human masks, value error, 300 steps                spelke_dev 68.0 coco_dev 57.3 davis_train 60.5
++ human masks, fine-tuned, 300 steps                 spelke_dev 69.5 coco_dev 59.0 davis_train 60.2
++ human masks, value error, 800 steps                spelke_dev 67.7 coco_dev 59.3 davis_train 62.0
+CAP=256 FRAC=.25 $S/r4/gpy 0-3 $S/r5/code/ceil9.py $S dev_A_s0 final_s0  2090.69s user 661.06s system 100% cpu 45:48.13 total

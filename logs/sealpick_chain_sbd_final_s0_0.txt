@@ -1,0 +1,9 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+   202/500 129s
+   401/500 273s
+sbd final_s0 500 pokes | its own answer 56.2, predicted 63.2 | 429s peak 1.20 GiB
+sbd final_s1 500 pokes | its own answer 56.5, predicted 62.2 | 429s peak 1.20 GiB
+sbd final_s2 500 pokes | its own answer 56.6, predicted 61.7 | 429s peak 1.20 GiB
+sbd growth 500 pokes | its own answer 54.4, predicted 50.0 | 429s peak 1.20 GiB
+backbone answers used again: 1968

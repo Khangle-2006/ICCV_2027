@@ -1,0 +1,3 @@
+saved <ROOT>/weights/ligh_s1.pt 7.28 MiB; learned parameters 1897637
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+largest difference of the value / smallest IoU of the masks: first click 0.0 1.0 | three answers 1.0 | after click 2 0.0 1.0 | after click 3 0.0 1.0

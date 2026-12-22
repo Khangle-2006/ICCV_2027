@@ -1,0 +1,3 @@
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+motion_test k1_s1 55 objects | cut 68.5 75.9 77.6 80.4 | mid 68.5 77.6 78.9 80.5 | random 68.5 69.6 70.6 72.3 | chance of yes 0.54 0.46 0.37 true 0.53 0.55 0.44 | 709s
+asked, of these about undecided points: {'value': [147, 0], 'mid': [165, 0], 'random': [165, 0]}

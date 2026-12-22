@@ -1,0 +1,13 @@
+"""What kind of mistakes are left? Every chosen region with IoU < .5 is either a part of the target, the target with more around it, or something else.
+usage: err9.py S DEVFILE STAGE2 (runs on the CPU)"""
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from paths import HERE, ROOT, BIG
+import sys, os; S, df, s2 = sys.argv[1:4]; sys.path.insert(0, HERE); _a = sys.argv; sys.argv = [_a[0], S, 'x', '0', 'x']; import numpy as np, torch; torch.cuda.is_available = lambda: False
+torch.cuda.set_per_process_memory_fraction = lambda *a, **k: None; import stage9, nets9; sys.argv = _a; stage9.dev = 'cpu'; torch.set_num_threads(12); torch.set_grad_enabled(False)
+c = torch.load(f'{stage9.OUT}/{s2}.pt', map_location='cpu', weights_only=False); sd, a = c['sd'], c['args']; net = stage9.Across(int(a['d']), int(a['layers']), drop=0., din=sd['st.weight'].shape[1], own='own.0.weight' in sd, twoheads='qi.0.weight' in sd).eval(); net.load_state_dict(sd); D = torch.load(f'{stage9.OUT}/{df}.pt', map_location='cpu', weights_only=False)
+import json; J = {}
+for st, d in D.items():
+    n = len(d['q']); q = torch.cat([net({k: d[k][i:i + 64].float() for k in ('z', 'q', 'w')}, torch.ones(len(d['q'][i:i + 64]), 4, dtype=torch.bool), d['ks'], d['zoom'].float()) for i in range(0, n, 64)]).reshape(n, -1); I = d['iou'][:, :, 0].reshape(n, -1).float().numpy(); b = q.argmax(1).numpy(); g = np.arange(n); K = d['iou'].shape[-1]; z = d['zoom'].numpy()[b // K]; size = d['ks'].numpy()[b // K, b % K] / z ** 2
+    tot = np.load(f'{S}/r4/looks/{st}_z1.npz')['tot'][:, 0] / d['zoom'].numpy()[0] ** 2; i_ = I[g, b]; inter = i_ * (size + tot) / (1 + i_); pr, rc = inter / size, inter / tot; bad = i_ < .5; part, more = bad & (pr > .7), bad & (pr <= .7) & (rc > .7); o = bad & ~part & ~more; best = I.max(1)
+    J[st] = dict(iou=100 * float(i_.mean()), right=100 * float((~bad).mean()), part=100 * float(part.mean()), more=100 * float(more.mean()), other=100 * float(o.mean()), best=100 * float(best.mean()), lost=100 * float((best - i_).mean()), badbest=100 * float(best[bad].mean()))
+    print(f'{st:12s} mean IoU {100 * i_.mean():.1f} | IoU >= .5: {100 * (~bad).mean():.0f} % | part of the target {100 * part.mean():.0f} % | target and more {100 * more.mean():.0f} % | other {100 * o.mean():.0f} % | best region when the choice is bad {100 * best[bad].mean():.1f} | looks chosen', np.bincount(b // K, minlength=4) / n, '| median size ratio', round(float(np.median(size / tot)), 2), '| points lost: part %.1f more %.1f other %.1f, good ones %.1f' % tuple(100 * ((best - i_) * m).mean() for m in (part, more, o, ~bad)))
+json.dump(J, open(f'{stage9.OUT}/err_{s2}.json', 'w'), indent=1)

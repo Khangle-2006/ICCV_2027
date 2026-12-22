@@ -1,0 +1,4 @@
+[W Context.cpp:237] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+   200/446 62s
+   400/446 65s
+cocopan sam21_l0 final_s0 446 pokes | cut 53.1 60.1 60.6 60.9 | half 53.1 58.4 62.5 64.5 | random 53.1 58.3 61.7 64.0 | own 62.7 66.7 67.2 67.7 | flat 57.5 65.4 71.8 71.8 | set 53.1 67.7 73.2 73.2 | yes 0.29, true 0.31, gain expected 2.1 | 66s

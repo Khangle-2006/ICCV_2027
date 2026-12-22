@@ -1,0 +1,11 @@
+one look, zoom 1                         spelke_dev     coco_dev  davis_train
+argmax value (ours)                            63.2         50.6         50.8
+most probable stop                             62.5         49.5         49.6
+average map > 0.3                              61.0         48.5         51.0
+average map > 0.5                              62.2         49.6         50.6
+average map > 0.7                              57.9         47.0         46.5
+RankIoU on the average map                     62.2         48.3         51.3
+RankDice on the average map                    62.2         48.3         51.3
+Otsu on the average map                        62.8         48.8         51.6
+one fixed size (chosen on this set)            44.6         33.5         41.0
+best stop (oracle)                             77.1         68.3         66.2
